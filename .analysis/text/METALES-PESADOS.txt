@@ -1,0 +1,195 @@
+
+
+===== PÁGINA 1 =====
+METALES PESADOS  
+ 
+Cadmio Total 
+ 
+ 
+ 
+ 
+ 
+PRECIO: 60 soles 
+ 
+Método: Extracción USEPA 3050 - EAA.  
+¿Qué evalúa? Determina el contenido total de cadmio en el suelo. 
+Unidad: mg/kg (ppm) 
+Importancia para el usuario: 
+• 
+Identifica contaminación ambiental. 
+• 
+Apoya procesos de certificación y exportación. 
+• 
+Fundamental para monitoreo de suelos agrícolas.  
+ 
+Cadmio Soluble 
+ 
+ 
+ 
+ 
+ 
+PRECIO: 30 soles 
+ 
+Método: Lectura directa mediante espectrofotometría de absorción atómica.  
+¿Qué evalúa? Mide la fracción soluble de cadmio disponible para las plantas. 
+Unidad: mg/kg (ppm) 
+Importancia para el usuario: 
+• 
+Evalúa el riesgo de absorción por los cultivos. 
+• 
+Ayuda en la gestión de suelos contaminados. 
+• 
+Contribuye a la seguridad alimentaria.  
+ 
+Cadmio Disponible (Cd)  
+ 
+ 
+ 
+PRECIO: 30 soles 
+ 
+Método técnico: Extracción con EDTA y determinación por Espectrofotometría de Absorción Atómica 
+(EAA). 
+¿Qué evalúa? Determina la fracción de cadmio disponible para ser absorbida por las plantas. 
+Unidad: mg/kg (ppm) 
+Importancia para el usuario: 
+• 
+Evalúa el riesgo de absorción por los cultivos. 
+• 
+Permite monitorear la inocuidad agrícola. 
+• 
+Ayuda a cumplir requisitos de exportación. 
+• 
+Identifica fuentes potenciales de contaminación. 
+ 
+Plomo Disponible (Pb) 
+ 
+ 
+ 
+ 
+PRECIO: 30 soles 
+ 
+Método técnico: Extracción con EDTA y determinación por Espectrofotometría de Absorción Atómica 
+(EAA). 
+¿Qué evalúa? Determina la cantidad de plomo biodisponible para las plantas. 
+Unidad: mg/kg (ppm) 
+Importancia para el usuario: 
+• 
+Evalúa el riesgo de transferencia a los cultivos. 
+• 
+Permite monitorear la calidad ambiental del suelo. 
+• 
+Ayuda a prevenir riesgos para la salud humana. 
+• 
+Facilita la toma de decisiones de manejo y remediación. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 2 =====
+Plomo Total (Pb) 
+ 
+ 
+ 
+ 
+ 
+PRECIO: 60 soles 
+Método técnico: Digestión ácida USEPA 3050B y determinación por EAA. 
+¿Qué evalúa? Determina la concentración total de plomo presente en el suelo. 
+Unidad: mg/kg (ppm) 
+Importancia para el usuario: 
+• 
+Identifica acumulación histórica de contaminación. 
+• 
+Permite evaluar riesgos ambientales. 
+• 
+Apoya estudios de calidad de suelo. 
+• 
+Facilita el cumplimiento de normativas ambientales. 
+ 
+Arsénico Total (As)  
+ 
+ 
+ 
+ 
+PRECIO: 100 soles 
+ 
+Método técnico: Digestión ácida USEPA 3050B y determinación por ICP-OES o EAA-HG. 
+¿Qué evalúa? Determina la concentración total de arsénico presente en el suelo. 
+Unidad: mg/kg (ppm) 
+Importancia para el usuario: 
+• 
+Detecta contaminación por actividades mineras o industriales. 
+• 
+Evalúa riesgos para la producción agrícola. 
+• 
+Permite monitorear la inocuidad de los cultivos. 
+• 
+Contribuye a la gestión ambiental sostenible. 
+ 
+Cromo Total (Cr) 
+ 
+ 
+ 
+ 
+ 
+PRECIO: 100 soles 
+Método técnico: Digestión ácida USEPA 3050B y determinación por ICP-OES o EAA. 
+¿Qué evalúa? Determina el contenido total de cromo en el suelo. 
+Unidad: mg/kg (ppm) 
+Importancia para el usuario: 
+• 
+Detecta contaminación por actividades industriales. 
+• 
+Permite evaluar riesgos ambientales. 
+• 
+Ayuda a identificar limitaciones para uso agrícola. 
+• 
+Contribuye al control de calidad del suelo. 
+ 
+Níquel Total (Ni) 
+ 
+ 
+ 
+ 
+ 
+PRECIO: 100 soles 
+Método técnico: Digestión ácida USEPA 3050B y determinación por ICP-OES o EAA. 
+¿Qué evalúa? Determina la concentración total de níquel presente en el suelo. 
+Unidad: mg/kg (ppm) 
+Importancia para el usuario: 
+• 
+Permite identificar contaminación por metales pesados. 
+• 
+Evalúa riesgos para los cultivos. 
+• 
+Apoya estudios ambientales y agrícolas. 
+• 
+Facilita el monitoreo de la calidad del suelo. 
+ 
+Mercurio Total (Hg)  
+ 
+ 
+ 
+ 
+ 
+PRECIO: 100 soles 
+ 
+Método técnico: Digestión ácida y determinación por Absorción Atómica con Generación de Vapor 
+Frío (CV-AAS). 
+¿Qué evalúa? Determina la concentración total de mercurio presente en el suelo. 
+Unidad: mg/kg (ppm) 
+Importancia para el usuario: 
+• 
+Detecta contaminación asociada a minería y actividades industriales. 
+• 
+Permite evaluar riesgos para la salud humana y ambiental. 
+• 
+Contribuye al monitoreo de la calidad del suelo. 
+• 
+Facilita la toma de decisiones para recuperación de áreas contaminadas. 
+ 

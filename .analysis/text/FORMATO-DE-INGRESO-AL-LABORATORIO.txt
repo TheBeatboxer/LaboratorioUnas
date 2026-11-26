@@ -1,0 +1,6 @@
+
+
+===== HOJA: Hoja1 =====
+A1=UNIVERSIDAD NACIONAL AGRARIA DE LA SELVA
+A2=LABORATORIO DE ANÁLISIS DE SUELOS, AGUA Y ECOTOXICOLOGIA
+A3=n° | B3=FECHA | E3=APELLIDO MATERNO | F3=APELLIDO PATERNO | G3=NOMBRES | I3=N° DNI | J3=CODIGO DE MATRICULA | K3=FACULTAD | L3=Indicar si es alumno de pregrado, posgrado, tesista, practicante, visitante | M3=Motivo de la visita al laboratorio | N3=Firma

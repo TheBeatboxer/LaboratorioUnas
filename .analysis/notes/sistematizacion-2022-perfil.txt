@@ -1,0 +1,105 @@
+ARCHIVO: SISTEMATIZACION 2022.xlsx
+HOJAS: ['MATERIAL', 'REACTIVO', 'EQUIPOS E INSTRUMENTOS']
+
+
+########## HOJA: MATERIAL | dims=A1:N204 | max_row=204 | max_col=14
+FILAS CON DATOS: 78
+POSIBLE ENCABEZADO (fila 1): ['ITEM', 'NOMBRE', 'MODELO', 'TIPO', 'CAPACIDAD ml', 'DIAMETRO mm', 'MARCA', 'PROCEDENCIA', 'COLOR', 'CERTIFICACION', 'REFERENCIA', 'ESTADO', 'RESTRICCIÓN', 'CANTIDAD']
+
+PRIMERAS 6 FILAS:
+  ITEM | NOMBRE | MODELO | TIPO | CAPACIDAD ml | DIAMETRO mm | MARCA | PROCEDENCIA | COLOR | CERTIFICACION | REFERENCIA | ESTADO | RESTRICCIÓN | CANTIDAD
+   | matraz | erlenmeyer | vidrio | 50 |  | NORMAX | PORTUGAL |  |  |  | bueno |  | 1
+   | matraz | erlenmeyer | vidrio | 100 |  | SCHOTT DURAN | ALEMANIA |  |  |  | bueno |  | 1
+   | matraz | erlenmeyer | vidrio | 125 |  | evelyn |  |  |  |  | bueno |  | 22
+   | matraz | erlenmeyer | vidrio | 125 |  | HJLABS |  |  |  |  | bueno |  | 1
+   | matraz | erlenmeyer | vidrio | 125 |  | LBT |  |  |  |  | bueno |  | 28
+
+ÚLTIMAS 3 FILAS:
+   | probeta | graduadas | vidrio | 1000 |  | NORMAX | PORTUGAL |  |  |  | bueno |  | 7
+   | probeta | graduadas | vidrio | 1000 |  | NORMAX | PORTUGAL |  |  |  | roto |  | 1
+   | probeta | graduadas | vidrio | 1000 |  | THERMOLAB |  |  |  |  | bueno |  | 50
+
+PERFIL DE COLUMNAS (14 columnas):
+  [2] 'NOMBRE': 77 valores, 2 únicos. Top: [('probeta', 39), ('matraz', 38)]
+  [3] 'MODELO': 77 valores, 4 únicos. Top: [('graduadas', 37), ('erlenmeyer', 35), ('kitasato', 3), ('bouyoucos', 2)]
+  [4] 'TIPO': 77 valores, 2 únicos. Top: [('vidrio', 75), ('polietileno', 2)]
+  [5] 'CAPACIDAD ml': 77 valores, 13 únicos. Top: [('1000', 18), ('250', 13), ('500', 10), ('100', 8), ('125', 7), ('200', 5), ('50', 4), ('25', 4)]
+  [7] 'MARCA': 77 valores, 22 únicos. Top: [('NORMAX', 9), ('KIMAX', 8), ('PYREX', 7), ('HLALAB', 6), ('KYNTEL', 6), ('SIN MARCA', 6), ('ERGON', 5), ('PYROVER', 4)]
+  [8] 'PROCEDENCIA': 37 valores, 5 únicos. Top: [('ALEMANIA', 13), ('PORTUGAL', 8), ('MEXICO', 7), ('CHINA', 6), ('ITALIA', 3)]
+  [12] 'ESTADO': 77 valores, 2 únicos. Top: [('bueno', 69), ('roto', 8)]
+  [14] 'CANTIDAD': 77 valores, 28 únicos. Top: [('1', 28), ('2', 13), ('5', 4), ('3', 3), ('22', 2), ('4', 2), ('8', 2), ('9', 2)]
+
+AÑOS DETECTADOS: [('2000', 2)]
+
+
+########## HOJA: REACTIVO | dims=A1:V434 | max_row=434 | max_col=22
+FILAS CON DATOS: 434
+POSIBLE ENCABEZADO (fila 1): ['ITEM', 'CODLAB', 'NOMBRE INGLES', 'NOMBRE ESPAÑOL', 'PUREZA', 'GRADO', 'PM', 'FORMULA', '# ENV', 'CAP ENV', 'TIPO ENV', 'COLOR ENV', 'COLOR TAPA', 'MARCA', 'PROCEDENCIA', 'FECHA VENC', 'REFERENCIA', 'APLICACIÓN', 'RESTRICCIÓN', 'TIPO RESTRICCION', 'peso bruto', 'cantidad aproximada']
+
+PRIMERAS 6 FILAS:
+  ITEM | CODLAB | NOMBRE INGLES | NOMBRE ESPAÑOL | PUREZA | GRADO | PM | FORMULA | # ENV | CAP ENV | TIPO ENV | COLOR ENV | COLOR TAPA | MARCA | PROCEDENCIA | FECHA VENC | REFERENCIA | APLICACIÓN | RESTRICCIÓN | TIPO RESTRICCION | peso bruto | cantidad aproximada
+  NO | 1 | STARKE LOSLICH | ALMIDON SOLUBLE | 2 | PARA ANALISIS |  | (C6H10O5) | 1 | 250 G | PLASTICO | BLANCO | PLOMO | MERCK | ALEMANIA | NO INDICA |  |  | NINGUNO | NINGUNO |  | 
+  NO | 1 | STARKE LOSLICH | ALMIDON SOLUBLE | 2 | PARA ANALISIS |  | (C6H10O5) | 1 | 1 KG | PLASTICO | MA | AZUL | RIEDEL DE HAEN | ALEMANIA | NO INDICA |  |  | NINGUNO | NINGUNO |  | 
+  SI | 2 | BORIC ACID | ACIDO BORICO | 99.5 | PARA ANALISIS | 61.83 | H3BO3) | 1 | 1 KG | PLASTICO | BLANCO | BLANCO | SPECTUM | EEUU | 2018-07-01 00:00:00 | 2-0-0 |  | NINGUNO | NINGUNO |  | 
+  NO | 3 | AURINTRICARBONSAURE (AMMONIUMSALZ) | ACIDO AURINE TRICARBOXILICO SAL AMONIALCAL |  | PARA ANALISIS | 473.4 | C22H11O9(NH4)3 | 1 | 10 G | VIDRIO | AMBAR | NEGRO | RIEDEL DE HAEN | ALEMANIA | NO INDICA | REFRIGERADO | El ácido aurintricarboxílico (ATA) es un inhibidor de la síntesis de proteínas que tiene diversas actividades biológicas. | NINGUNO | NINGUNO |  | 
+  NO | 4 | SODIUM AZIDE | AZIDA DE SODIO |  | PARA SINTESIS | 65.01 | NaN3 | 1 | 50 G | METAL | DORADO | DORADO | MERCK | ALEMANIA | NO INDICA | NO ALMACENAR CON ACIDOS | Se utiliza en los laboratorios de investigación química para sintetizar varios tipos de compuestos y en los laboratorios bioquímicos para estudios con bacterias, hongos o células de mamíferos o humanas. En algunos laboratorios se usa para esterilizar materiales o equipos, pero ciertos tipos de microorganismos resisten su acción biocida. También se ha empleado en agricultura para eliminar parásitos del suelo o en la industria maderera para evitar que la madera de pino se manche con hongos. | NINGUNO | NINGUNO |  | 
+
+ÚLTIMAS 3 FILAS:
+  NO | 164 | POTASSIUM HIDROXY | HIDROXIDO DE POTASIO | 86 | PARA ANALISIS | 56.11 | KOH | 1 | 1 KG | PLASTICO | BLANCO | BLANCO | J.T. BAKER | MEXICO | 2026-12-01 00:00:00 |  |  |  |  |  | 
+  NO | 164 | POTASSIUM HIDROXY | HIDROXIDO DE POTASIO | 86 | PARA ANALISIS | 56.11 | KOH | 1 | 1 KG | PLASTICO | BLANCO | BLANCO | J.T. BAKER | MEXICO | 2026-12-01 00:00:00 |  |  |  |  |  | 
+  NO | 165 | SODIUM DICHROMATE DIHYDRATE | DICROMATO DE SODIO DIHIDRATO | 99.5 | PARA ANALISIS | 298 | Na2Cr2O7 2H2O | 1 | 250 G | PLASTICO | BLANCO | PLOMO | MERCK | ALEMANIA | NO INDICA |  |  |  |  |  | 
+
+PERFIL DE COLUMNAS (22 columnas):
+  [1] 'ITEM': 433 valores, 2 únicos. Top: [('NO', 219), ('SI', 214)]
+  [2] 'CODLAB': 433 valores, 165 únicos. Top: [('45', 26), ('6', 17), ('96', 13), ('122', 11), ('21', 10), ('159', 10), ('20', 9), ('102', 9)]
+  [3] 'NOMBRE INGLES': 433 valores, 165 únicos. Top: [('ACETIC ACID ANHYDROUS', 26), ('PERCHLORIC ACID', 17), ('SODIUM IODIDE', 13), ('SODIUM HIDROGEN CARBONATE', 12), ('POTASSIUM DICHROMATE', 10), ('AMMONIUM ACETATE', 10), ('HYDROXYLAMMONIUM CHLORIDE', 9), ('HYDROGEN PEROXIDE', 9)]
+  [4] 'NOMBRE ESPAÑOL': 433 valores, 164 únicos. Top: [('ACIDO ACETICO ANHIDRO GLACIAL', 26), ('ACIDO PERCLORICO', 17), ('IODURO DE SODIO', 13), ('BICARBONATO DE SODIO', 12), ('DICROMATO DE POTASIO', 10), ('ACETATO DE AMONIO', 10), ('CLORURO HIDROXIL AMONIO (HIDROXILAMINA)', 9), ('PEROXIDO DE HIDROGENO', 9)]
+  [5] 'PUREZA': 331 valores, 36 únicos. Top: [('99', 141), ('99.5', 34), ('98', 32), ('100', 19), ('70-72', 15), ('32', 11), ('96', 8), ('99.7', 7)]
+  [6] 'GRADO': 431 valores, 18 únicos. Top: [('PARA ANALISIS', 308), ('INDICADOR', 33), ('ESTANDAR', 32), ('PARA SINTESIS', 18), ('ESTÁNDAR', 9), ('USP', 6), ('CRISTAL', 6), ('GRADO TECNICO', 3)]
+  [7] 'PM': 370 valores, 127 únicos. Top: [('60.05', 26), ('100.46', 17), ('149.89', 13), ('84', 12), ('294.19', 10), ('77.08', 10), ('69.49', 9), ('34.01', 9)]
+  [8] 'FORMULA': 410 valores, 147 únicos. Top: [('CH3COOH', 26), ('HClO4', 17), ('NaI', 13), ('NaHCO3', 12), ('K2Cr2O7', 10), ('NH4CH3COO', 10), ('H4ClNO', 9), ('H2O2', 9)]
+  [9] '# ENV': 430 valores, 1 únicos. Top: [('1', 430)]
+  [10] 'CAP ENV': 432 valores, 20 únicos. Top: [('1 KG', 119), ('500 G', 69), ('1 L', 49), ('500 ML', 37), ('250 G', 29), ('2.5 L', 27), ('100 G', 22), ('4 L', 17)]
+  [11] 'TIPO ENV': 433 valores, 5 únicos. Top: [('PLASTICO', 299), ('VIDRIO', 126), ('BOLSA', 4), ('METAL', 3), ('LAMINA', 1)]
+  [12] 'COLOR ENV': 433 valores, 11 únicos. Top: [('BLANCO', 212), ('AMBAR', 123), ('TRANSPARENTE', 77), ('NEGRO', 9), ('MARRON', 5), ('PLOMO', 2), ('MA', 1), ('DORADO', 1)]
+  [13] 'COLOR TAPA': 433 valores, 14 únicos. Top: [('NEGRO', 128), ('AZUL', 103), ('BLANCO', 70), ('PLOMO', 67), ('TRANSPARENTE', 29), ('CELESTE', 13), ('ROJO', 12), ('MARRON', 4)]
+  [14] 'MARCA': 433 valores, 41 únicos. Top: [('MERCK', 129), ('RIEDEL DE HAEN', 81), ('CDH', 27), ('J.T. BAKER', 21), ('RPE REAGENTE PURO ERBA', 19), ('SIN MARCA', 19), ('ALFA EASAR', 16), ('MALLICKRODT', 14)]
+  [15] 'PROCEDENCIA': 433 valores, 11 únicos. Top: [('ALEMANIA', 245), ('EEUU', 77), ('INDIA', 50), ('NO INDICA', 19), ('PERU', 15), ('ESPAÑA', 12), ('MEXICO', 10), ('ARGENTINA', 2)]
+  [16] 'FECHA VENC': 432 valores, 60 únicos. Top: [('NO INDICA', 283), ('2022-12-01 00:00:00', 14), ('2024-06-01 00:00:00', 12), ('2022-04-01 00:00:00', 10), ('2024-10-01 00:00:00', 8), ('2023-06-01 00:00:00', 7), ('2023-05-01 00:00:00', 5), ('2017-06-01 00:00:00', 5)]
+  [17] 'REFERENCIA': 23 valores, 13 únicos. Top: [('CONTROLADO SUNAT', 6), ('CHEM. REIN, N.F. Ph. Franc', 2), ('0.3% Na', 2), ('Chem. Reim, DAB, Ph. Eur, B.P., Ph. Franc., U.S.P.', 2), ('Ph. Eur, B.P., USP', 2), ('ACS ISO', 2), ('2-0-0', 1), ('REFRIGERADO', 1)]
+  [18] 'APLICACIÓN': 3 valores, 3 únicos. Top: [('El ácido aurintricarboxílico (ATA) es un inhibidor de la síntesis de proteínas que tiene diversas actividades biológicas.', 1), ('Se utiliza en los laboratorios de investigación química para sintetizar varios tipos de compuestos y en los laboratorios bioquímicos para estudios con bacterias, hongos o células de mamíferos o humanas. En algunos laboratorios se usa para esterilizar materiales o equipos, pero ciertos tipos de microorganismos resisten su acción biocida. También se ha empleado en agricultura para eliminar parásitos del suelo o en la industria maderera para evitar que la madera de pino se manche con hongos.', 1), ('El sodio de cianuro o cianuro sódico es la sal sódica del ácido cianhídrico. Consiste en un compuesto sólido e incoloro que hidroliza fácilmente en presencia de agua y óxido de carbono para dar carbonato de sodio y ácido cianhídrico:\nEl sodio de cianuro se usa más que todo en minería para extraer el oro y la plata de la roca madre. Es muy útil en Galvanoplastia como medio complejante de iones metálicos, como el oro, níquel, y cinc. Es usado también en la fabricación de pigmentos cianotipos como el azul de Prusia. \nEl sodio de cianuro, al igual que otras sales de cianuro solubles es altamente toxico, es uno de los que actúan más rápido de todos los venenos conocidos. Pues es un potente inhibidor de la respiración, que actúa sobre el citocromo oxidasa mitocondrial y por ende sobre el bloqueo del transporte de electrones. Esto termina en una disminución del metabolismo oxidativo y en la utilización de oxígeno. La acidosis láctica se produce entonces como resultado del metabolismo anaeróbico.', 1)]
+  [19] 'RESTRICCIÓN': 14 valores, 2 únicos. Top: [('CONTROLADO', 8), ('NINGUNO', 6)]
+  [20] 'TIPO RESTRICCION': 14 valores, 2 únicos. Top: [('SUNAT', 8), ('NINGUNO', 6)]
+
+AÑOS DETECTADOS: [('2022', 31), ('2023', 26), ('2024', 20), ('2018', 9), ('2025', 9), ('2017', 8), ('2019', 7), ('2012', 6), ('2008', 6), ('2026', 5), ('2021', 4), ('2014', 3), ('2015', 3), ('2011', 3), ('2013', 3), ('2009', 2), ('2016', 2), ('2020', 1), ('2002', 1), ('2000', 1)]
+
+
+########## HOJA: EQUIPOS E INSTRUMENTOS | dims=A1:K52 | max_row=52 | max_col=11
+FILAS CON DATOS: 52
+POSIBLE ENCABEZADO (fila 1): ['ITEM', 'NOMBRE', 'TIPO', 'MARCA', 'MODELO', 'SERIE', 'CONT PATRI', 'PROCEDENCIA', 'ESTADO', 'CERTIFICACION', 'REFERENCIA']
+
+PRIMERAS 6 FILAS:
+  ITEM | NOMBRE | TIPO | MARCA | MODELO | SERIE | CONT PATRI | PROCEDENCIA | ESTADO | CERTIFICACION | REFERENCIA
+  EJEMPLO | ESPECTROFOTOMETRO DE ABSORCION ATOMICA |  | VARIAN | SPECTRAA 55B | EL05113732 | .002239530012-07 | AUSTRIA | REGULAR | SI | ALTA GAMA
+  1 | BALANZA DE MESA | ELECTRONICA | OPALUX | ACS-40 |  |  | CHINA | REGULAR |  | CAPACIDAD 40 Kg; SENSIBILIDAD 1g
+  2 | BALANZA DE MESA | ELECTRONICA | OPALUX | ACS-40 |  |  | CHINA | REGULAR |  | CAPACIDAD 40 Kg; SENSIBILIDAD 1g
+  3 | BALANZA DE MESA | ELECTRONICA | OPALUX | ACS-40 |  |  | CHINA | REGULAR |  | CAPACIDAD 40 Kg; SENSIBILIDAD 1g
+  4 | BALANZA DE MESA | ELECTRONICA | OPALUX | ACS-40 |  |  | CHINA | REGULAR |  | CAPACIDAD 40 Kg; SENSIBILIDAD 1g
+
+ÚLTIMAS 3 FILAS:
+  48 |  |  |  |  |  |  |  |  |  | 
+  49 |  |  |  |  |  |  |  |  |  | 
+  50 |  |  |  |  |  |  |  |  |  | 
+
+PERFIL DE COLUMNAS (11 columnas):
+  [1] 'ITEM': 51 valores, 51 únicos. Top: [('EJEMPLO', 1), ('1', 1), ('2', 1), ('3', 1), ('4', 1), ('5', 1), ('6', 1), ('7', 1)]
+  [2] 'NOMBRE': 16 valores, 4 únicos. Top: [('FLOCULADOR', 6), ('BALANZA DE MESA', 5), ('BALANZA DE PRECISION', 4), ('ESPECTROFOTOMETRO DE ABSORCION ATOMICA', 1)]
+  [3] 'TIPO': 15 valores, 2 únicos. Top: [('ELECTRONICA', 9), ('AGITADOR AEREO', 6)]
+  [4] 'MARCA': 16 valores, 5 únicos. Top: [('EFE CLAVE', 6), ('OPALUX', 4), ('DIGITAL PRECISION', 4), ('VARIAN', 1), ('FERRAWYY', 1)]
+  [5] 'MODELO': 16 valores, 6 únicos. Top: [('EC-11', 6), ('ACS-40', 4), ('DP500-2C', 2), ('DP3000-1', 2), ('SPECTRAA 55B', 1), ('FWYY-40', 1)]
+  [6] 'SERIE': 1 valores, 1 únicos. Top: [('EL05113732', 1)]
+  [7] 'CONT PATRI': 1 valores, 1 únicos. Top: [('.002239530012-07', 1)]
+  [8] 'PROCEDENCIA': 16 valores, 3 únicos. Top: [('CHINA', 9), ('PERU', 6), ('AUSTRIA', 1)]
+  [9] 'ESTADO': 16 valores, 1 únicos. Top: [('REGULAR', 16)]
+  [10] 'CERTIFICACION': 1 valores, 1 únicos. Top: [('SI', 1)]
+  [11] 'REFERENCIA': 16 valores, 5 únicos. Top: [('11 POSICIONES', 6), ('CAPACIDAD 40 Kg; SENSIBILIDAD 1g', 5), ('CAPACIDAD 500 g ; SENSIBILIDAD 0.01g', 2), ('CAPACIDAD 3000 g ; SENSIBILIDAD 0.1g', 2), ('ALTA GAMA', 1)]

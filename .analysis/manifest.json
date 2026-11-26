@@ -1,0 +1,641 @@
+[
+  {
+    "file": "07_guia-para-el-muestreo-de-suelos-final.pdf",
+    "ext": ".pdf",
+    "bytes": 23982203,
+    "sha256": "8ecb2f92c9864a005a0e9469154c7c8b951496d5ef51461ea809c26d2ee40d81",
+    "text_file": ".analysis/text/07_guia-para-el-muestreo-de-suelos-final.txt",
+    "chars": 129627,
+    "words": 19680,
+    "pages": 72,
+    "empty_pages": [
+      2,
+      3,
+      6,
+      12,
+      14,
+      30,
+      34,
+      36,
+      42,
+      54,
+      69,
+      70,
+      71
+    ],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "1430728-anexos-1-y-2-del-ds-268-2019-ef-y-norma-modificatoria.pdf",
+    "ext": ".pdf",
+    "bytes": 184340,
+    "sha256": "5c1b9f8bc9749af8c3c955c67f79dad4726c60150fdbbd3d099206accf01049c",
+    "text_file": ".analysis/text/1430728-anexos-1-y-2-del-ds-268-2019-ef-y-norma-modificatoria.txt",
+    "chars": 6710,
+    "words": 897,
+    "pages": 4,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "ANALISIS FISICO DE SUELOS.pdf",
+    "ext": ".pdf",
+    "bytes": 71001,
+    "sha256": "f9014b124f2d73d5f06ceb2ec9ef73b23b8e3628b0966113caefb2538374146e",
+    "text_file": ".analysis/text/ANALISIS-FISICO-DE-SUELOS.txt",
+    "chars": 3747,
+    "words": 518,
+    "pages": 2,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "ANALISIS FISICO-QUIMICO DE SUELOS UNAS 2015.pdf",
+    "ext": ".pdf",
+    "bytes": 3657741,
+    "sha256": "48569ecbe5abcfb090fd49e4fdfe5d83b52585d1cf433b6929c4c0abfbb97acd",
+    "text_file": ".analysis/text/ANALISIS-FISICO-QUIMICO-DE-SUELOS-UNAS-2015.txt",
+    "chars": 167768,
+    "words": 24589,
+    "pages": 192,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "Analisis de suelo - Celia Cruz.pdf",
+    "ext": ".pdf",
+    "bytes": 7742472,
+    "sha256": "f482c9953c0f5e109db4810a43239d1388cdd50896be4055d9161a638b2c37ec",
+    "text_file": ".analysis/text/Analisis-de-suelo---Celia-Cruz.txt",
+    "chars": 471,
+    "words": 40,
+    "pages": 20,
+    "empty_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "Anexos 1 y 2 del DS 268-2019-EF y Norma Modificatoria.pdf",
+    "ext": ".pdf",
+    "bytes": 165116,
+    "sha256": "cc9bcd452c269ee44d68f6d5900527db38a5c9746fa9cef5f8695271d178b233",
+    "text_file": ".analysis/text/Anexos-1-y-2-del-DS-268-2019-EF-y-Norma-Modificatoria.txt",
+    "chars": 6714,
+    "words": 897,
+    "pages": 4,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "BAZAN.pdf",
+    "ext": ".pdf",
+    "bytes": 1117408,
+    "sha256": "ef3ffcebb1b76f6924dcc9973dc55a09428cea7591f9998dfd9ba0ec48970572",
+    "text_file": ".analysis/text/BAZAN.txt",
+    "chars": 201018,
+    "words": 32731,
+    "pages": 92,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "CARACTERIZACIÓN DE SUELO.pdf",
+    "ext": ".pdf",
+    "bytes": 125981,
+    "sha256": "26b8caea4c411fc30dc369468571787ed091ebf5b9d62c58f928f0f0d507ea58",
+    "text_file": ".analysis/text/CARACTERIZACIO-N-DE-SUELO.txt",
+    "chars": 10579,
+    "words": 1451,
+    "pages": 4,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "Convenio_Colaboracion_CLEIBA_UNAS_Laboratorio_Suelos (1).docx",
+    "ext": ".docx",
+    "bytes": 639754,
+    "sha256": "fb4006da9eb3138b8bd327877e6957913bea00e6da203b9b6a3a8dd073729e05",
+    "text_file": ".analysis/text/Convenio_Colaboracion_CLEIBA_UNAS_Laboratorio_Suelos-1.txt",
+    "chars": 6773,
+    "words": 965,
+    "pages": null,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": 1
+  },
+  {
+    "file": "Cuenta Corriente del Banco de la Nación.pdf",
+    "ext": ".pdf",
+    "bytes": 162429,
+    "sha256": "9fff86a049991b7cc5683e045c2bbc726d42fa01ec6da2eaabc121ea92649c1d",
+    "text_file": ".analysis/text/Cuenta-Corriente-del-Banco-de-la-Nacio-n.txt",
+    "chars": 225,
+    "words": 30,
+    "pages": 1,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "Decreto Legislativo N 1103.pdf.pdf",
+    "ext": ".pdf",
+    "bytes": 13973,
+    "sha256": "abafa8f269dd50b837cd41dc9c023274024d2c7c8bb10ce2dc3b2257e6ee16b8",
+    "text_file": ".analysis/text/Decreto-Legislativo-N-1103-pdf.txt",
+    "chars": 144,
+    "words": 21,
+    "pages": 1,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "EPP.pdf",
+    "ext": ".pdf",
+    "bytes": 107940,
+    "sha256": "46e0f411ac2f6393a218a3f6b735bb2aa086e82e52c4452e23e4a569fbdb61d6",
+    "text_file": ".analysis/text/EPP.txt",
+    "chars": 380,
+    "words": 43,
+    "pages": 1,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "FORMATO DE ABASTECIMIENTO DE AGUA DESTILADA.xlsx",
+    "ext": ".xlsx",
+    "bytes": 37091,
+    "sha256": "77bfb31435e3e868a895f6f00bdb7328514a74cebbe43ff889a6e07bb391b091",
+    "text_file": ".analysis/text/FORMATO-DE-ABASTECIMIENTO-DE-AGUA-DESTILADA.txt",
+    "chars": 329,
+    "words": 51,
+    "pages": null,
+    "empty_pages": [],
+    "sheets": [
+      {
+        "sheet": "Hoja1",
+        "rows_with_data": 4,
+        "cells": 13
+      }
+    ],
+    "tables": null
+  },
+  {
+    "file": "FORMATO DE ABASTECIMIENTO DE REACTIVOS.xlsx",
+    "ext": ".xlsx",
+    "bytes": 36965,
+    "sha256": "f6803369bd6381d47ade72bb229b7444337293c6ae07ff935f0b8661687b8fc0",
+    "text_file": ".analysis/text/FORMATO-DE-ABASTECIMIENTO-DE-REACTIVOS.txt",
+    "chars": 339,
+    "words": 51,
+    "pages": null,
+    "empty_pages": [],
+    "sheets": [
+      {
+        "sheet": "Hoja1",
+        "rows_with_data": 4,
+        "cells": 14
+      }
+    ],
+    "tables": null
+  },
+  {
+    "file": "FORMATO DE INGRESO AL LABORATORIO.xlsx",
+    "ext": ".xlsx",
+    "bytes": 36966,
+    "sha256": "ff5e05c7acda45605450174fa5c77f54c53c950c38fb22d789f9be25212aee68",
+    "text_file": ".analysis/text/FORMATO-DE-INGRESO-AL-LABORATORIO.txt",
+    "chars": 386,
+    "words": 59,
+    "pages": null,
+    "empty_pages": [],
+    "sheets": [
+      {
+        "sheet": "Hoja1",
+        "rows_with_data": 3,
+        "cells": 13
+      }
+    ],
+    "tables": null
+  },
+  {
+    "file": "FORMATO DE PRESTAMO DE MATERIALES E INSTRUMENTOS DE LABORATORIO .xlsx",
+    "ext": ".xlsx",
+    "bytes": 36913,
+    "sha256": "72a15b4af95ca147e8863416429afdbb0f5fdec5db6dc090e1d49bb4d5f2e19c",
+    "text_file": ".analysis/text/FORMATO-DE-PRESTAMO-DE-MATERIALES-E-INSTRUMENTOS-DE-LABORATORIO.txt",
+    "chars": 378,
+    "words": 57,
+    "pages": null,
+    "empty_pages": [],
+    "sheets": [
+      {
+        "sheet": "Hoja1",
+        "rows_with_data": 4,
+        "cells": 14
+      }
+    ],
+    "tables": null
+  },
+  {
+    "file": "FORMATO DE VISITAS GUIADAS AL LABORATORIO.xlsx",
+    "ext": ".xlsx",
+    "bytes": 36977,
+    "sha256": "f424a7a89946a56388cf3a8338e34abb60101148fde1d1421e9534eb71504549",
+    "text_file": ".analysis/text/FORMATO-DE-VISITAS-GUIADAS-AL-LABORATORIO.txt",
+    "chars": 306,
+    "words": 47,
+    "pages": null,
+    "empty_pages": [],
+    "sheets": [
+      {
+        "sheet": "Hoja1",
+        "rows_with_data": 4,
+        "cells": 12
+      }
+    ],
+    "tables": null
+  },
+  {
+    "file": "Inventario.xlsx",
+    "ext": ".xlsx",
+    "bytes": 14459,
+    "sha256": "1a3a56854c4765310614787b3a278acf59f8d13bf05e0a45aade43eb93ca14fc",
+    "text_file": ".analysis/text/Inventario.txt",
+    "chars": 8379,
+    "words": 1445,
+    "pages": null,
+    "empty_pages": [],
+    "sheets": [
+      {
+        "sheet": "HOJA 1",
+        "rows_with_data": 40,
+        "cells": 240
+      },
+      {
+        "sheet": "HOJA 1 (2)",
+        "rows_with_data": 65,
+        "cells": 387
+      },
+      {
+        "sheet": "HOJA 1 (3)",
+        "rows_with_data": 10,
+        "cells": 60
+      },
+      {
+        "sheet": "HOJA 1 (4)",
+        "rows_with_data": 2,
+        "cells": 9
+      }
+    ],
+    "tables": null
+  },
+  {
+    "file": "MASCARILLAS.pdf",
+    "ext": ".pdf",
+    "bytes": 123753,
+    "sha256": "39f59a0a09154a03a01e14cc910712a6b5e76561c1d36edd29d0fa78eca27eb8",
+    "text_file": ".analysis/text/MASCARILLAS.txt",
+    "chars": 787,
+    "words": 107,
+    "pages": 1,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "METALES PESADOS.pdf",
+    "ext": ".pdf",
+    "bytes": 71772,
+    "sha256": "4ebbbe1866c9297880c8d9f141ce73a59448c27b15b77a4abf7e7e2bb1b71fae",
+    "text_file": ".analysis/text/METALES-PESADOS.txt",
+    "chars": 4211,
+    "words": 562,
+    "pages": 2,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "METODOLOGIA SUELOS.pdf",
+    "ext": ".pdf",
+    "bytes": 226377,
+    "sha256": "6d96394a4efc8d327eb06b4d5d1c4fc283fe78a7fc3641b16bad5a19202feceb",
+    "text_file": ".analysis/text/METODOLOGIA-SUELOS.txt",
+    "chars": 23,
+    "words": 2,
+    "pages": 1,
+    "empty_pages": [
+      1
+    ],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "METODOLOGIA.pdf",
+    "ext": ".pdf",
+    "bytes": 226377,
+    "sha256": "6d96394a4efc8d327eb06b4d5d1c4fc283fe78a7fc3641b16bad5a19202feceb",
+    "text_file": ".analysis/text/METODOLOGIA.txt",
+    "chars": 23,
+    "words": 2,
+    "pages": 1,
+    "empty_pages": [
+      1
+    ],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "METODOS ANALÍTICOS  Foliar_VIA HUMEDA.pdf",
+    "ext": ".pdf",
+    "bytes": 85940,
+    "sha256": "ced5e7382bdc64402f872fbde284a293cb1b2163a368f1e3201e866fa2652705",
+    "text_file": ".analysis/text/METODOS-ANALI-TICOS-Foliar_VIA-HUMEDA.txt",
+    "chars": 958,
+    "words": 134,
+    "pages": 1,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "METODOS ANALÍTICOS  Foliar_VIA SECA.pdf",
+    "ext": ".pdf",
+    "bytes": 109408,
+    "sha256": "7cdeead1dd98336fd9386654c3b664ff504cead8deb0e64792a68332ffea0671",
+    "text_file": ".analysis/text/METODOS-ANALI-TICOS-Foliar_VIA-SECA.txt",
+    "chars": 1305,
+    "words": 151,
+    "pages": 2,
+    "empty_pages": [
+      2
+    ],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "MICRONUTRIENTES DE SUELO.pdf",
+    "ext": ".pdf",
+    "bytes": 105624,
+    "sha256": "4f246b7452254819c445cac5e9eebf260a5d046f9964f2c02885ac7223b3265f",
+    "text_file": ".analysis/text/MICRONUTRIENTES-DE-SUELO.txt",
+    "chars": 6388,
+    "words": 862,
+    "pages": 3,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "MODELO DE ETIQUETA DE RECEPCIÓN DE MUESTRAS.pdf",
+    "ext": ".pdf",
+    "bytes": 4100422,
+    "sha256": "25a5b4e26babbf0c94f90242560ae856867e75e8d680a194a6d2d05e7c5df835",
+    "text_file": ".analysis/text/MODELO-DE-ETIQUETA-DE-RECEPCIO-N-DE-MUESTRAS.txt",
+    "chars": 4106,
+    "words": 407,
+    "pages": 3,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "Manual para el análisis de suelos agrícols  y agua para riego (1).pdf",
+    "ext": ".pdf",
+    "bytes": 19271844,
+    "sha256": "3715d6434abc06c32065d2fd422552140efb0955e7633243cca6e4e5cee09da5",
+    "text_file": ".analysis/text/Manual-para-el-ana-lisis-de-suelos-agri-cols-y-agua-para-riego-1.txt",
+    "chars": 208874,
+    "words": 35050,
+    "pages": 75,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "Metodos_analisis_P_fertilizantes_VistosoAntilen2018.pdf",
+    "ext": ".pdf",
+    "bytes": 2265166,
+    "sha256": "e265068fb7dd9690d4a0bb501f0b4c944323c05b91010300eec7d3d8a45a5103",
+    "text_file": ".analysis/text/Metodos_analisis_P_fertilizantes_VistosoAntilen2018.txt",
+    "chars": 60511,
+    "words": 10509,
+    "pages": 70,
+    "empty_pages": [
+      2,
+      3,
+      6
+    ],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "Muestreo de hojas y raíces de café en vivero.pdf",
+    "ext": ".pdf",
+    "bytes": 133738,
+    "sha256": "09447bb2f77aeca22e1f03ae9f77485334e61ee63b4ef340f6c49dcf863bfa73",
+    "text_file": ".analysis/text/Muestreo-de-hojas-y-rai-ces-de-cafe-en-vivero.txt",
+    "chars": 5969,
+    "words": 761,
+    "pages": 7,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "PRECIOS DE SUELOS2026.xlsx",
+    "ext": ".xlsx",
+    "bytes": 22129,
+    "sha256": "96de8145de7c2439f6f950eaa8f1af3d20ceafee20b1e0917cb685256a546714",
+    "text_file": ".analysis/text/PRECIOS-DE-SUELOS2026.txt",
+    "chars": 13424,
+    "words": 2451,
+    "pages": null,
+    "empty_pages": [],
+    "sheets": [
+      {
+        "sheet": "SUELO",
+        "rows_with_data": 56,
+        "cells": 277
+      },
+      {
+        "sheet": "FOLIAR",
+        "rows_with_data": 35,
+        "cells": 167
+      },
+      {
+        "sheet": "AGUA",
+        "rows_with_data": 34,
+        "cells": 161
+      },
+      {
+        "sheet": "ABONOS",
+        "rows_with_data": 40,
+        "cells": 160
+      },
+      {
+        "sheet": "ENMIENDAS Y FERTILIZANTES",
+        "rows_with_data": 27,
+        "cells": 104
+      }
+    ],
+    "tables": null
+  },
+  {
+    "file": "PREPARACION DE SOLUCIONES APLICADO A SUELOS (NEIRA).pdf",
+    "ext": ".pdf",
+    "bytes": 469071,
+    "sha256": "215682de141242a404d4341c56df48132a2bd8a5167628f02063a7bf6ccfa07e",
+    "text_file": ".analysis/text/PREPARACION-DE-SOLUCIONES-APLICADO-A-SUELOS-NEIRA.txt",
+    "chars": 2762,
+    "words": 378,
+    "pages": 6,
+    "empty_pages": [
+      6
+    ],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "PROTOCOLO ANALÍTICO INTEGRAL PARA ESTIÉRCOL DE VACUNO Y GALLINAZA.pdf",
+    "ext": ".pdf",
+    "bytes": 251246,
+    "sha256": "82d486d8bb91efc281fe9708aabb8962f2b2d2d990dc76ecd95c9ec9fe855d08",
+    "text_file": ".analysis/text/PROTOCOLO-ANALI-TICO-INTEGRAL-PARA-ESTIE-RCOL-DE-VACUNO-Y-GALLINAZA.txt",
+    "chars": 6208,
+    "words": 888,
+    "pages": 12,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "PROTOCOLO.pdf",
+    "ext": ".pdf",
+    "bytes": 190083,
+    "sha256": "87b80a4ad3a45331b989cf9a473f0e8e37ea34fc4a8462db428eddd5ad8d3f58",
+    "text_file": ".analysis/text/PROTOCOLO.txt",
+    "chars": 4816,
+    "words": 756,
+    "pages": 10,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": null
+  },
+  {
+    "file": "Registro para el Control de los Bienes Fiscalizado.docx",
+    "ext": ".docx",
+    "bytes": 74780,
+    "sha256": "18cb85d01c8c0344f57ae23b471937896c4e0c0d643a3538cd4c0d0b06daee97",
+    "text_file": ".analysis/text/Registro-para-el-Control-de-los-Bienes-Fiscalizado.txt",
+    "chars": 3141,
+    "words": 490,
+    "pages": null,
+    "empty_pages": [],
+    "sheets": null,
+    "tables": 0
+  },
+  {
+    "file": "SISTEMATIZACION 2022 (1).xlsx",
+    "ext": ".xlsx",
+    "bytes": 70258,
+    "sha256": "19a4de3de97ad0b9aab638656b8a05f96b4e2b5db3aaa6fde7599afb3b0ca8cb",
+    "text_file": ".analysis/text/SISTEMATIZACION-2022-1.txt",
+    "chars": 118914,
+    "words": 20095,
+    "pages": null,
+    "empty_pages": [],
+    "sheets": [
+      {
+        "sheet": "MATERIAL",
+        "rows_with_data": 78,
+        "cells": 590
+      },
+      {
+        "sheet": "REACTIVO",
+        "rows_with_data": 434,
+        "cells": 6809
+      },
+      {
+        "sheet": "EQUIPOS E INSTRUMENTOS",
+        "rows_with_data": 52,
+        "cells": 176
+      }
+    ],
+    "tables": null
+  },
+  {
+    "file": "SISTEMATIZACION 2022.xlsx",
+    "ext": ".xlsx",
+    "bytes": 70258,
+    "sha256": "19a4de3de97ad0b9aab638656b8a05f96b4e2b5db3aaa6fde7599afb3b0ca8cb",
+    "text_file": ".analysis/text/SISTEMATIZACION-2022.txt",
+    "chars": 118914,
+    "words": 20095,
+    "pages": null,
+    "empty_pages": [],
+    "sheets": [
+      {
+        "sheet": "MATERIAL",
+        "rows_with_data": 78,
+        "cells": 590
+      },
+      {
+        "sheet": "REACTIVO",
+        "rows_with_data": 434,
+        "cells": 6809
+      },
+      {
+        "sheet": "EQUIPOS E INSTRUMENTOS",
+        "rows_with_data": 52,
+        "cells": 176
+      }
+    ],
+    "tables": null
+  },
+  {
+    "file": "protocolo roca.pdf",
+    "ext": ".pdf",
+    "bytes": 211300,
+    "sha256": "c781fc493b97792789a9d4630bffe9c2b2e8ce7d1dcc71d709397e3cb37d8d94",
+    "text_file": ".analysis/text/protocolo-roca.txt",
+    "chars": 6608,
+    "words": 950,
+    "pages": 13,
+    "empty_pages": [
+      13
+    ],
+    "sheets": null,
+    "tables": null
+  }
+]

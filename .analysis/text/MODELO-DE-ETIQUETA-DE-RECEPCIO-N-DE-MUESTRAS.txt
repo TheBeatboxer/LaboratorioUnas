@@ -1,0 +1,201 @@
+
+
+===== PÁGINA 1 =====
+UNIVERSIDAD NACIONAL AGRARIA DE LA SELVA (UNAS) 
+TINGO MARÍA 
+ 
+LABORATORIO DE ANÁLISIS DE SUELOS, AGUA Y ECOTOXICOLOGÍA 
+ 
+ETIQUETA DE IDENTIFICACIÓN DE MUESTRA 
+DATOS DEL CLIENTE 
+Nombre o Razón Social: __________________________________________ 
+Responsable: _________________________________________________ 
+DNI/RUC: ___________________________________________________ 
+Teléfono: _________________________________________________ 
+Correo Electrónico: ___________________________________________ 
+Dirección: _________________________________________________ 
+ 
+PROCEDENCIA DE LA MUESTRA 
+Departamento: ______________________________________________ 
+Provincia: _________________________________________________ 
+Distrito: _________________________________________________ 
+Sector/Caserío/Fundo: ________________________________________ 
+Coordenadas UTM o GPS (Opcional): 
+Este: _______________ 
+Norte: _______________ 
+Altitud (msnm): ___________ 
+ 
+TIPO DE MUESTRA 
+☐ Suelo 
+☐ Tejido Vegetal 
+☐ Agua para Riego 
+☐ Agua Superficial 
+☐ Agua Subterránea 
+☐ Agua Potable 
+☐ Compost 
+☐ Bocashi 
+☐ Humus 
+☐ Guano 
+☐ Fertilizante Orgánico 
+☐ Enmienda Agrícola 
+☐ Sedimento 
+☐ Biol 
+☐ Otro: ______________ 
+ 
+INFORMACIÓN DE LA MUESTRA 
+Código del Campo o Parcela: ____________________________ 
+Profundidad de Muestreo: 
+☐ 0-20 cm 
+☐ 20-40 cm 
+☐ 40-60 cm 
+☐ Otra: __________ cm 
+Área Representada (ha): __________________________ 
+Fecha de Muestreo: ____ / ____ / ______ 
+Cultivo Actual: __________________________________ 
+Cultivo Anterior: _________________________________ 
+Edad del Cultivo: _________________________________ 
+ 
+
+
+===== PÁGINA 2 =====
+INFORMACIÓN ESPECÍFICA SEGÚN MUESTRA 
+Para Suelos 
+Textura Aparente: 
+☐ Arenoso 
+☐ Franco 
+☐ Arcilloso 
+☐ Desconocido 
+ 
+Problema observado: 
+☐ Bajo rendimiento 
+☐ Amarillamiento 
+☐ Marchitez 
+☐ Deficiencia nutricional 
+☐ Problemas de drenaje 
+☐ Salinidad 
+☐ Otro: _______________________ 
+ 
+Para Tejidos Vegetales 
+Especie: __________________________________ 
+ 
+Órgano Muestreado: 
+☐ Hoja 
+☐ Peciolo 
+☐ Fruto 
+☐ Raíz 
+☐ Tallo 
+☐ Flor 
+☐ Otro: 
+___________________ 
+ 
+Estado Fenológico: 
+☐ Vegetativo 
+☐ Floración 
+☐ Fructificación 
+☐ Cosecha
+ 
+ 
+Para Agua 
+Fuente: 
+☐ Río 
+☐ Quebrada 
+☐ Pozo 
+☐ Reservorio 
+☐ Canal 
+☐ Manantial 
+☐ Agua Potable 
+☐ Otro: _____________ 
+ 
+Uso del Agua: 
+☐ Riego 
+☐ Consumo Animal 
+☐ Consumo Humano 
+☐ Acuicultura 
+☐ Industrial 
+☐ Ambiental 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 3 =====
+Para Enmiendas, Compost o Fertilizantes 
+ 
+Tipo de Material: 
+ 
+☐ Compost 
+☐ Bocashi 
+☐ Humus 
+☐ Guano 
+☐ Cal Agrícola 
+☐ Yeso Agrícola 
+☐ Fertilizante Orgánico 
+☐ Otro: ______________ 
+Tiempo de Elaboración: 
+____________________ 
+ 
+ANÁLISIS SOLICITADOS 
+ 
+Suelos 
+☐ Fertilidad Completa 
+☐ Caracterización Física 
+☐ Textura 
+☐ Metales Pesados 
+☐ Micronutrientes 
+☐ Carbono Orgánico 
+☐ Azufre Disponible 
+☐ Silicio Disponible 
+☐ Otro: _____________ 
+ 
+Tejidos Vegetales 
+☐ Análisis Nutricional Completo 
+☐ Macronutrientes 
+☐ Micronutrientes 
+☐ Metales Pesados 
+☐ Otro: ___________________ 
+ 
+Agua 
+☐ Calidad para Riego 
+☐ Calidad Fisicoquímica 
+☐ Metales Pesados 
+☐ Conductividad Eléctrica 
+☐ pH 
+☐ Otro: ___________________ 
+ 
+OBSERVACIONES 
+ 
+ 
+RECOMENDACIONES PARA EL ENVÍO DE MUESTRAS 
+Suelos 
+• 
+Enviar entre 500 g y 1 kg de suelo. 
+• 
+Colocar en bolsa hermética correctamente identificada. 
+• 
+Evitar contaminación con fertilizantes o materia extraña. 
+Tejidos Vegetales 
+• 
+Enviar entre 200 g y 500 g de muestra fresca. 
+• 
+Utilizar bolsas de papel o material ventilado. 
+• 
+Identificar especie, órgano y estado fenológico. 
+Agua 
+• 
+Enviar mínimo 1 litro en envase plástico limpio. 
+• 
+Mantener refrigerada (4°C). 
+• 
+Para metales pesados usar envases previamente lavados con ácido. 
+Compost, Bocashi y Enmiendas 
+• 
+Enviar entre 500 g y 1 kg de muestra homogénea. 
+• 
+Colocar en bolsa limpia y rotulada. 
+ 
+LABORATORIO DE ANÁLISIS DE SUELOS, AGUA Y ECOTOXICOLOGÍA  
+Universidad Nacional Agraria de la Selva - Tingo María, Huánuco, Perú 
+"Resultados confiables para una agricultura sostenible"    
+WhatsApp 944407531 
+ 

@@ -1,0 +1,36 @@
+﻿codigo,documento,hallazgo,requisito,prioridad,seccion
+T-01,MODELO DE ETIQUETA DE RECEPCION DE MUESTRAS.pdf,15 tipos de muestra; datos por matriz; analisis solicitados; cantidades minimas,RF-LAB-03; RF-LAB-05; RF-LAB-06,Alta,4.2
+T-02,FORMATO DE INGRESO AL LABORATORIO.xlsx,"Control de acceso por DNI, tipo de usuario y facultad",RF-LAB-01,Alta,4.2
+T-03,FORMATO DE PRESTAMO DE MATERIALES E INSTRUMENTOS.xlsx,Prestamo sin devolucion ni control de stock,RF-LAB-40; RF-LAB-41,Alta,4.5
+T-04,FORMATO DE ABASTECIMIENTO DE AGUA DESTILADA.xlsx,Consumo por litros sin saldo ni costo,RF-LAB-42,Media,4.6
+T-05,FORMATO DE ABASTECIMIENTO DE REACTIVOS.xlsx,Consumo de reactivo con implicancia SUNAT,RF-LAB-43; RF-LAB-61,Alta,4.6
+T-06,FORMATO DE VISITAS GUIADAS AL LABORATORIO.xlsx,"Visita grupal por institucion, no individual",RF-LAB-50,Media,4.7
+T-07,PRECIOS DE SUELOS2026.xlsx,172 servicios en 5 hojas; tramos por volumen; muestreo; interpretacion; EAA; tubos,RF-LAB-10; RF-LAB-11; RF-LAB-12; RF-LAB-13; RF-LAB-14,Alta,7
+T-08,Registro para el Control de los Bienes Fiscalizado.docx,"RCBF gratuito, vigencia 2 anos, registro diario y consolidado mensual",RF-LAB-60; RF-LAB-62; RF-LAB-63; RF-LAB-64,Alta,3.3
+T-09,Convenio_Colaboracion_CLEIBA_UNAS_Laboratorio_Suelos.docx,Convenio sin transferencia de dinero; 3 anos; confidencialidad,RF-LAB-16; RF-LAB-51; RF-LAB-52,Baja,3.4
+T-10,Cuenta Corriente del Banco de la Nacion.pdf,Cuenta recaudadora institucional para pagos,RF-LAB-15,Media,3.1
+T-11,Inventario.xlsx,4 hojas inconsistentes; unidad contiene cantidad; sin ubicacion ni responsable,RF-LAB-30; RF-LAB-37,Alta,4.9
+T-12,SISTEMATIZACION 2022.xlsx,433 envases; 165 codigos; 283 sin vencimiento; 14 marcados SUNAT; 8 fiscalizados sin marca (3 DL 1103 + 5 DS 268),RF-LAB-31; RF-LAB-32; RF-LAB-33; RF-LAB-34,Alta,4.9
+T-13,ANALISIS FISICO-QUIMICO DE SUELOS UNAS 2015.pdf,20 capitulos; metodos; QC cada 30 muestras; tablas de interpretacion,RF-LAB-20; RF-LAB-21; RF-LAB-22; RF-LAB-27,Alta,8.1
+T-14,Manual para el analisis de suelos agricolas y agua para riego.pdf,Muestreo; metodos; tabla 20; calidad de agua,RF-LAB-03; RF-LAB-21,Alta,8.4
+T-15,BAZAN.pdf,Seguridad; SI; metodos; agua de riego,RF-LAB-21; RNF-LAB-02,Media,8.4
+T-16,07_guia-para-el-muestreo-de-suelos-final.pdf,Plan; profundidades; etiquetado; cadena de custodia; preservacion,RF-LAB-03; RF-LAB-05; RF-LAB-06,Alta,4.2
+T-17,Analisis de suelo - Celia Cruz.pdf,Interpretacion cafe; mineralizacion; disponibilidad; eficiencia de fertilizantes,RF-LAB-27; RF-LAB-28,Media,8.9
+T-18,PROTOCOLO ANALITICO INTEGRAL PARA ESTIERCOL DE VACUNO Y GALLINAZA.pdf,Humedad; ceniza; pH; CE; N; P; K; micro; QC; rangos de referencia,RF-LAB-20; RF-LAB-23,Alta,8.5
+T-19,protocolo roca.pdf,Ca por EAA; P por metavanadato; QC; rangos Bayovar,RF-LAB-20; RF-LAB-23,Media,8.5
+T-20,PROTOCOLO.pdf,Dolomita por EDTA; QC <=5%; CaO+MgO 40-55%,RF-LAB-20; RF-LAB-23,Media,8.5
+T-21,METALES PESADOS.pdf,Cd; Pb; As; Hg; Cr; Mo; precios y metodos,RF-LAB-10; RF-LAB-21,Alta,8.6
+T-22,MICRONUTRIENTES DE SUELO.pdf,Fe; Cu; Zn; Mn; B; S; Si; precios y metodos,RF-LAB-10; RF-LAB-21,Alta,8.7
+T-23,ANALISIS FISICO DE SUELOS.pdf,Da; Dr; porosidad; CC; PMP; humedad,RF-LAB-10; RF-LAB-21,Media,8.2
+T-24,CARACTERIZACION DE SUELO.pdf,Paquete 70 S/; 21 parametros; N por MO x 0.05,RF-LAB-10; C-01,Alta,11.1
+T-25,METODOLOGIA.pdf,Lista de 16 metodos analiticos,RF-LAB-21,Media,8.1
+T-26,METODOS ANALITICOS Foliar_VIA HUMEDA.pdf,Digestion HNO3-HClO4; EAA; metavanadato,RF-LAB-21,Media,8.3
+T-27,METODOS ANALITICOS Foliar_VIA SECA.pdf,Digestion HCl; EAA,RF-LAB-21,Media,8.3
+T-28,Muestreo de hojas y raices de cafe en vivero.pdf,20-30 plantas; 50-100 hojas; 100-200 g raices; ficha de muestreo,RF-LAB-03; RF-LAB-05,Media,8.3
+T-29,PREPARACION DE SOLUCIONES APLICADO A SUELOS NEIRA.pdf,Calculo de patrones; pureza; capacidad de campo,RF-LAB-21,Baja,8.1
+T-30,EPP.pdf,Equipo de proteccion personal (imagenes),RNF-LAB-02,Baja,8.5
+T-31,MASCARILLAS.pdf,Mascarillas y respiradores (imagenes),RNF-LAB-02,Baja,8.5
+T-32,Decreto Legislativo N 1103.pdf,Lista complementaria de insumos fiscalizados,RF-LAB-60,Media,3.3
+T-33,Anexos 1 y 2 del DS 268-2019-EF y Norma Modificatoria.pdf,34 sustancias fiscalizadas + 8 combustibles,RF-LAB-60; RF-LAB-61,Alta,3.3
+T-34,Metodos_analisis_P_fertilizantes_VistosoAntilen2018.pdf,Metodos de fosforo en fertilizantes,RF-LAB-21,Baja,8.5
+T-35,docs/09-mvp-implementado.md,Inventario y ambientes implementados; sin muestras ni stock,Seccion 10,Alta,10

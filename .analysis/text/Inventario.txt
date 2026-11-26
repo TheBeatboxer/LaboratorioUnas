@@ -1,0 +1,129 @@
+
+
+===== HOJA: HOJA 1 =====
+A1=producto | B1=tipo | C1=marca | D1=capacidad | E1=estado | F1=unidad
+A2=matraz | B2=erlenmeyer | C2=eurolab | D2=250 | E2=bueno | F2=241
+A3=matraz | B3=kitasato | C3=pyrex | D3=2000 | E3=bueno | F3=8
+A4=matraz | B4=kitasato | C4=ergon | D4=1000 | E4=bueno | F4=3
+A5=matraz | B5=kitasato | C5=pyrex | D5=500 | E5=bueno | F5=1
+A6=matraz | B6=erlenmeyer | C6=hlalab | D6=250 | E6=bueno | F6=39
+A7=matraz | B7=erlenmeyer | C7=pyrex | D7=250 | E7=bueno | F7=51
+A8=matraz | B8=erlenmeyer | C8=Kyntel | D8=250 | E8=bueno | F8=43
+A9=matraz | B9=erlenmeyer | C9=duran | D9=250 | E9=bueno | F9=4
+A10=matraz | B10=erlenmeyer | C10=ilmabor | D10=200 | E10=bueno | F10=2
+A11=matraz | B11=erlenmeyer | C11=kimax | D11=250 | E11=bueno | F11=2
+A12=matraz | B12=erlenmeyer | C12=normax | D12=125 | E12=bueno | F12=12
+A13=matraz | B13=erlenmeyer | C13=hjlabs | D13=125 | E13=bueno | F13=1
+A14=matraz | B14=erlenmeyer | C14=lasany | D14=250 | E14=bueno | F14=1
+A15=matraz | B15=erlenmeyer | C15=lbt | D15=250 | E15=bueno | F15=2
+A16=matraz | B16=erlenmeyer | C16=normax | D16=250 | E16=bueno | F16=1
+A17=matraz | B17=erlenmeyer | C17=ergon | D17=200 | E17=bueno | F17=1
+A18=matraz | B18=erlenmeyer | C18=pyrover | D18=200 | E18=bueno | F18=5
+A19=matraz | B19=erlenmeyer | C19=pyrover | D19=200 | E19=roto | F19=1
+A20=matraz | B20=erlenmeyer | C20=Kyntel | D20=2000 | E20=bueno | F20=2
+A21=matraz | B21=erlenmeyer | C21=kimax | D21=1000 | E21=bueno | F21=1
+A22=matraz | B22=erlenmeyer | C22=ergon | D22=1000 | E22=bueno | F22=2
+A23=matraz | B23=erlenmeyer | C23=ergon | D23=750 | E23=bueno | F23=1
+A24=matraz | B24=erlenmeyer | C24=pyrover | D24=300 | E24=bueno | F24=2
+A25=matraz | B25=erlenmeyer | C25=superior | D25=500 | E25=bueno | F25=1
+A26=matraz | B26=erlenmeyer | C26=boeco | D26=500 | E26=bueno | F26=1
+A27=matraz | B27=erlenmeyer | C27=normax | D27=500 | E27=bueno | F27=2
+A28=matraz | B28=erlenmeyer | C28=pyrover | D28=750 | E28=bueno | F28=1
+A29=matraz | B29=erlenmeyer | C29=ergon | D29=500 | E29=bueno | F29=3
+A30=matraz | B30=erlenmeyer | C30=pyrex | D30=500 | E30=bueno | F30=18
+A31=matraz | B31=erlenmeyer | C31=duran | D31=100 | E31=bueno | F31=1
+A32=matraz | B32=erlenmeyer | C32=normax | D32=50 | E32=bueno | F32=1
+A33=matraz | B33=erlenmeyer | C33=normax | D33=125 | E33=bueno | F33=80
+A34=matraz | B34=erlenmeyer | C34=normax | D34=125 | E34=roto | F34=21
+A35=matraz | B35=erlenmeyer | C35=lbt | D35=125 | E35=bueno | F35=28
+A36=matraz | B36=erlenmeyer | C36=pyrex | D36=125 | E36=bueno | F36=13
+A37=matraz | B37=erlenmeyer | C37=miguel | D37=125 | E37=bueno | F37=63
+A38=matraz | B38=erlenmeyer | C38=evelyn | D38=125 | E38=bueno | F38=22
+A39=matraz | B39=erlenmeyer | C39=kimax | D39=500 | E39=bueno | F39=1
+A40=matraz | B40=erlenmeyer | C40=duran | D40=500 | E40=bueno | F40=1
+
+
+===== HOJA: HOJA 1 (2) =====
+A1=producto | B1=tipo | C1=marca | D1=capacidad | E1=estado | F1=unidad
+A2=probeta | B2=graduadas | C2=thermoLab | D2=1000 | E2=bueno | F2=50
+A3=matraz | B3=kitasato | C3=pyrex | D3=2000 | E3=bueno | F3=6
+A4=matraz | B4=kitasato | C4=ergon | D4=1000 | E4=bueno | F4=3
+A5=matraz | B5=kitasato | C5=pyrex | D5=500 | E5=bueno | F5=1
+A6=probeta | B6=graduadas | C6=kyntel | D6=1000 | E6=bueno | F6=130
+A7=probeta | B7=graduadas | C7=eurolab | D7=1000 | E7=bueno | F7=68
+A8=probeta | B8=graduadas | C8=isolab | D8=1000 | E8=bueno | F8=2
+A9=probeta | B9=graduadas | C9=normax | D9=1000 | E9=roto | F9=1
+A10=matraz | B10=erlenmeyer | C10=ilmabor | D10=200 | E10=bueno | F10=2
+A11=probeta | B11=graduadas | C11=hlalab | D11=1000 | E11=roto | F11=4
+A12=matraz | B12=erlenmeyer | C12=normax | D12=125 | E12=bueno | F12=12
+A13=matraz | B13=erlenmeyer | C13=boeco
+A14=matraz | B14=erlenmeyer | C14=hjlabs | D14=125 | E14=bueno | F14=1
+A15=probeta | B15=graduadas | C15=hlalab | D15=1000 | E15=bueno | F15=8
+A16=probeta | B16=graduadas | C16=normax | D16=1000 | E16=bueno | F16=7
+A17=probeta | B17=graduadas | C17=lbt | D17=1000 | E17=bueno | F17=2
+A18=matraz | B18=erlenmeyer | C18=ergon | D18=200 | E18=bueno | F18=1
+A19=matraz | B19=erlenmeyer | C19=pyrover | D19=200 | E19=bueno | F19=4
+A20=matraz | B20=erlenmeyer | C20=pyrover | D20=200 | E20=roto | F20=1
+A21=matraz | B21=erlenmeyer | C21=Kyntel | D21=2000 | E21=bueno | F21=2
+A22=matraz | B22=erlenmeyer | C22=kimax | D22=1000 | E22=bueno | F22=1
+A23=matraz | B23=erlenmeyer | C23=ergon | D23=1000 | E23=bueno | F23=2
+A24=matraz | B24=erlenmeyer | C24=ergon | D24=750 | E24=bueno | F24=1
+A25=matraz | B25=erlenmeyer | C25=pyrover | D25=300 | E25=bueno | F25=2
+A26=matraz | B26=erlenmeyer | C26=superior | D26=500 | E26=bueno | F26=1
+A27=matraz | B27=erlenmeyer | C27=boeco | D27=500 | E27=bueno | F27=1
+A28=matraz | B28=erlenmeyer | C28=normax | D28=500 | E28=bueno | F28=1
+A29=matraz | B29=erlenmeyer | C29=pyrover | D29=750 | E29=bueno | F29=1
+A30=matraz | B30=erlenmeyer | C30=ergon | D30=500 | E30=bueno | F30=2
+A31=matraz | B31=erlenmeyer | C31=pyrex | D31=500 | E31=bueno | F31=17
+A32=matraz | B32=erlenmeyer | C32=duran | D32=100 | E32=bueno | F32=1
+A33=matraz | B33=erlenmeyer | C33=normax | D33=50 | E33=bueno | F33=1
+A34=matraz | B34=erlenmeyer | C34=normax | D34=125 | E34=bueno | F34=80
+A35=matraz | B35=erlenmeyer | C35=normax | D35=125 | E35=roto | F35=21
+A36=matraz | B36=erlenmeyer | C36=lbt | D36=125 | E36=bueno | F36=28
+A37=matraz | B37=erlenmeyer | C37=pyrex | D37=125 | E37=bueno | F37=13
+A38=matraz | B38=erlenmeyer | C38=miguel | D38=125 | E38=bueno | F38=63
+A39=matraz | B39=erlenmeyer | C39=evelyn | D39=125 | E39=bueno | F39=22
+A40=probeta | B40=graduadas | C40=giardino | D40=1000 | E40=roto | F40=1
+A41=probeta | B41=bouyoucos | C41=Kimax | D41=1000 | E41=bueno | F41=3
+A42=probeta | B42=graduadas | C42=kyntel | D42=1000 | E42=roto | F42=3
+A43=probeta | B43=graduadas | C43=lasany | D43=1000 | E43=bueno | F43=2
+A44=probeta | B44=graduadas | C44=hlalab | D44=100 | E44=bueno | F44=6
+A45=probeta | B45=graduadas | C45=giardino | D45=50 | E45=bueno | F45=2
+A46=probeta | B46=graduadas | C46=eurolab | D46=25 | E46=bueno | F46=16
+A47=probeta | B47=graduadas | C47=kimax | D47=5 | E47=bueno | F47=8
+A48=probeta | B48=graduadas | C48=eurolab | D48=50 | E48=bueno | F48=24
+A49=probeta | B49=graduadas | C49=giardino | D49=100 | E49=bueno | F49=8
+A50=probeta | B50=graduadas | C50=termolab | D50=100 | E50=bueno | F50=14
+A51=probeta | B51=graduadas | C51=premiere | D51=250 | E51=bueno | F51=2
+A52=probeta | B52=graduadas | C52=kyntel | D52=250 | E52=bueno | F52=9
+A53=probeta | B53=graduadas | C53=S/N | D53=10 | E53=bueno | F53=7
+A54=probeta | B54=graduadas | C54=normax | D54=250 | E54=bueno | F54=1
+A55=probeta | B55=graduadas | C55=pyrex | D55=100 | E55=bueno | F55=1
+A56=probeta | B56=graduadas | C56=giardino | D56=50 | E56=bueno | F56=1
+A57=probeta | B57=graduadas | C57=pyrex | D57=25 | E57=bueno | F57=1
+A58=probeta | B58=graduadas | C58=kymax | D58=100 | E58=bueno | F58=1
+A59=probeta | B59=graduadas | C59=normax | D59=100 | E59=bueno | F59=5
+A60=probeta | B60=graduadas | C60=S/N | D60=250 | E60=bueno | F60=2
+A61=probeta | B61=polietileno | C61=S/N | D61=100 | E61=bueno | F61=1
+A62=probeta | B62=polietileno | C62=S/N | D62=1000 | E62=bueno | F62=1
+A63=probeta | B63=graduadas | C63=S/N | D63=200 | E63=bueno | F63=1
+A64=probeta | B64=graduadas | C64=kimax | D64=500 | E64=roto | F64=1
+A65=probeta | B65=graduadas | C65=S/N | D65=500 | E65=bueno | F65=1
+
+
+===== HOJA: HOJA 1 (3) =====
+A1=producto | B1=tipo | C1=marca | D1=modelo | E1=capacidad | F1=sencibilidad
+A2=balanza | B2=electronica | C2=price | D2=ACS-40 | E2=40 kg | F2=1 gr
+A3=matraz | B3=kitasato | C3=pyrex | D3=2000 | E3=bueno | F3=6
+A4=matraz | B4=kitasato | C4=ergon | D4=1000 | E4=bueno | F4=3
+A5=matraz | B5=kitasato | C5=pyrex | D5=500 | E5=bueno | F5=1
+A6=balanza | B6=electronica | C6=ferrawyy | D6=YY50 | E6=50 kg | F6=1gr
+A7=balanza | B7=electronica de precision | C7=digital precision | D7=DP500-2C | E7=510 gr | F7=0.01 gr
+A8=balanza | B8=electronica de precision | C8=digital precision | D8=DP500-2C | E8=510 gr | F8=0.01 gr
+A9=balanza | B9=electronica de precision | C9=digital precision | D9=DP30001 | E9=3000 gr | F9=0.1 gr
+A10=balanza | B10=electronica de precision | C10=digital precision | D10=DP30001 | E10=3000 gr | F10=0.1 gr
+
+
+===== HOJA: HOJA 1 (4) =====
+A1=producto | B1=tipo | C1=marca | D1=capacidad | E1=unidad
+A2=floculador | C2=EFE Clave | D2=11 viales | E2=6

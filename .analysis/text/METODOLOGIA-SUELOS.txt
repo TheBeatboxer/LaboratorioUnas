@@ -1,0 +1,142 @@
+
+
+===== PÁGINA 1 =====
+
+
+########## TEXTO OCR (páginas escaneadas) ##########
+
+===== PÁGINA 1 [OCR] =====
+METODOS ANALÍTICOS
+01. pH método del potenciómetro, relación suelo - agua 1:1
+02. C.E: Conductimetro - Extracto Acuoso
+03. Materia orgánica: Método de Walkey y Black
+04. Nitrógeno Total: Micro Kjeldahl
+05.
+Fosforo disponible: Método de Olsen modificado. Extracto de NHCOs 0.5M, pH 8.5
+06.
+Potasio Disponible: Método de acetato de amonio 1N. pH 7.0
+07. Capacidad de Intercambio Catiónico (CIC): Método de acetato de amonio 1N. pH 7.0
+08. C.I.C efectiva: Desplazamiento con KCI 1N (Suelos en pH < 5.5)
+Aluminio más Hidrógeno: Método de Yuan.
+09. Densidad Aparente, Densidad Real, Porcentaje de Porosidad: Metodo de la Probeta
+10. Humedad Relativa, Capacidad de Campo: Metodo de la Probeta
+11.1
+Determinación de elementos menores Hierro, Cobre, Zinc y Manganeso: Método Melich III - EAA
+12. Determinación del Boro: Método de la Azometina - H
+13. Cadmio y Plomo disponible: Método EDTA - EAA
+14. Cadmio Total: Extracción USEPA 3050 - EAA
+15.
+16.
+Cadmio Soluble: Lectura directa de la solución en el espectrofotómetro de Absorción Atómica.
+Determinación colorimétrica de molibdeno
+Según Scheffer y
+Schachtschabel
+Extremadamente ácido
+Fuertemente ácido
+Medianamente ácido
+Ligeramente ácido
+Neutro
+Ligeramente alcalino
+Mediana alcalino
+Fuertemente alcalino
+Extremadamente alcalino
+Interpretación de
+Salinidad
+No salino
+Muy ligeramente salino
+Ligeramente salino
+Moderadamente salino
+Fuertemente salino
+Rango (dS/m)
+0-2
+2-4
+4-8
+8-16
+> 16
+taso dispondie
+Bajo
+Medio
+Alto
+Rango (Kg K20/ha)
+Rango (ppm)
+Andlisis de
+≤ 300
+300-600
+> 600
+< 100
+100-240
+> 240
+Suelos y
+Plantas
+Laboratorio
+GRACIAS POR LA CONFIANZA Y PREFERENCIA
+INTERPRETACIÓN DEL pH
+pH en KCI
+UNALM
+< 4.0
+4.0 - 4.9
+5.0 - 5.9
+6.0 - 6.9
+Fuertemente acido
+Moderadamente acido
+Ligeramente acido
+Neutro
+Ligeramente alcalino
+7.1 - 8.0
+Moderadamente alcalino
+8.1 - 9.0
+Fuertemente alcalino
+9.1 - 10
+> 10
+Interpretación de
+Carbonato de
+Calcio
+Bajo
+Medio
+Alto
+Muy alto
+Interpretación de
+Materia Orgánica
+Bajo
+Medio
+Alto
+Interpretación de
+Nitrógeno Total
+Bajo
+Medio
+Alto
+Interpretación de
+Fósforo
+Disponible
+Bajo
+Medio
+Alto
+pH en agua
+< 5.5
+5.5 - 6.0
+6.1 - 6.5
+7.0
+7.2- 7.8
+7.9- 8.4
+> 8.5
+Rango
+(%)
+<1
+1-5
+5-15
+> 15
+Rango
+(%)
+< 2
+2-4
+> 4
+Rango
+(%)
+< 0.1
+0.1-0.2
+>02
+Rango
+(ppm)
+< 7
+7.14
+> 14

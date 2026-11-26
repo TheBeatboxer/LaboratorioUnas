@@ -1,0 +1,372 @@
+
+
+===== PÁGINA 1 =====
+CARACTERIZACIÓN DE SUELO        PRECIO POR PAQUETE POR MUESTRA: 70 soles 
+ 
+1. Determinación de pH del suelo 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 20 soles  
+ 
+Método: Potenciómetro (relación suelo:agua 1:1).  
+¿Qué evalúa? Mide el grado de acidez o alcalinidad del suelo. 
+Importancia para el usuario: 
+• 
+Influye directamente en la disponibilidad de nutrientes. 
+• 
+Permite identificar problemas de toxicidad por aluminio o deficiencias nutricionales. 
+• 
+Ayuda a definir programas de encalado y fertilización.  
+ 
+2. Conductividad Eléctrica (CE)  
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 20 soles 
+Método: Conductímetro en extracto acuoso.  
+¿Qué evalúa? Determina la concentración de sales solubles presentes en el suelo. 
+Importancia para el usuario: 
+• 
+Detecta problemas de salinidad. 
+• 
+Permite evaluar riesgos para el crecimiento de los cultivos. 
+• 
+Facilita la toma de decisiones en riego y manejo de suelos.  
+ 
+3. Materia Orgánica 
+ 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método: Walkley & Black.  
+¿Qué evalúa? Cuantifica el contenido de materia orgánica del suelo. 
+Importancia para el usuario: 
+• 
+Mejora la fertilidad y estructura del suelo. 
+• 
+Incrementa la retención de agua. 
+• 
+Favorece la actividad biológica y la disponibilidad de nutrientes.  
+ 
+4. Nitrógeno Total (N) 
+ 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método técnico: Estimación a partir del contenido de Materia Orgánica mediante factor de conversión 
+0.05. 
+Fórmula utilizada: Nitrógeno Total (%) = Materia Orgánica (%) × 0.05 
+¿Qué evalúa? Estima la reserva total de nitrógeno contenida en la materia orgánica del suelo, el cual 
+constituye una de las principales fuentes de este nutriente para los cultivos. 
+Importancia para el usuario: 
+• 
+Permite conocer el potencial de suministro de nitrógeno del suelo. 
+• 
+Ayuda a planificar programas de fertilización nitrogenada. 
+• 
+Contribuye a mejorar el crecimiento vegetativo de los cultivos. 
+• 
+Facilita la evaluación de la fertilidad natural del suelo. 
+• 
+Complementa la interpretación de la materia orgánica y del carbono orgánico. 
+ 
+5. Carbono Orgánico (CO)  
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método técnico: Cálculo a partir de la Materia Orgánica determinada por el método de Walkley & 
+Black. 
+Fórmula utilizada:                               Carbono Orgánico (%) =
+Materia Orga
+ˊ nica (%)
+1.724
+ 
+¿Qué evalúa? 
+Determina la cantidad de carbono almacenado en la materia orgánica del suelo, siendo un indicador 
+fundamental de la calidad y salud del suelo. 
+Importancia para el usuario: 
+• 
+Permite evaluar el nivel de fertilidad natural del suelo. 
+• 
+Está relacionado con la capacidad de retención de agua y nutrientes. 
+• 
+Favorece la actividad microbiológica del suelo. 
+• 
+Contribuye al mejoramiento de la estructura y estabilidad de los agregados. 
+• 
+Es un indicador clave para la agricultura sostenible y el secuestro de carbono. 
+ 
+
+
+===== PÁGINA 2 =====
+6. Fósforo Disponible 
+ 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método: Olsen Modificado (extracto de bicarbonato de sodio 0.5 M, pH 8.5).  
+¿Qué evalúa? Mide la cantidad de fósforo disponible para las plantas. 
+Importancia para el usuario: 
+• 
+Favorece el desarrollo radicular. 
+• 
+Mejora la floración y fructificación. 
+• 
+Permite optimizar la fertilización fosfatada.  
+ 
+7. Potasio Disponible 
+ 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método: Acetato de amonio 1N, pH 7.0. El Potasio se determina por absorción atómica 
+¿Qué evalúa? Determina el potasio disponible para el cultivo. 
+Importancia para el usuario: 
+• 
+Mejora la resistencia a enfermedades y estrés hídrico. 
+• 
+Favorece la calidad y producción de frutos. 
+• 
+Permite ajustar las dosis de fertilización.  
+ 
+8. Capacidad de Intercambio Catiónico (CIC) PRECIO INDIVIDUAL POR MUESTRA: 40 soles 
+Método: Acetato de amonio 1N, pH 7.0. Determinación de Ca, Mg, K y Na por absorción atómica.  
+¿Qué evalúa? Mide la capacidad del suelo para retener y suministrar nutrientes. 
+Importancia para el usuario: 
+• 
+Indica la fertilidad potencial del suelo. 
+• 
+Ayuda a optimizar programas de fertilización. 
+• 
+Permite evaluar la capacidad de retención de nutrientes.  
+ 
+9. CIC Efectiva y Acidez Intercambiable 
+PRECIO INDIVIDUAL POR MUESTRA: 40 soles 
+Método: Desplazamiento con KCl 1N y método de Yuan para Al + H.  
+¿Qué evalúa? Determina la acidez intercambiable en suelos ácidos. 
+Importancia para el usuario: 
+• 
+Identifica toxicidad por aluminio. 
+• 
+Ayuda a calcular necesidades de encalado. 
+• 
+Fundamental para cultivos establecidos en suelos ácidos.  
+ 
+10. Clase Textural del Suelo 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método técnico: Método del Hidrómetro de Bouyoucos. 
+¿Qué evalúa? Determina la proporción de arena, limo y arcilla para clasificar el suelo según el triángulo 
+textural USDA. 
+Importancia para el usuario: 
+• 
+Permite conocer la capacidad de retención de agua. 
+• 
+Ayuda a determinar la disponibilidad de nutrientes. 
+• 
+Facilita la selección de cultivos y estrategias de manejo. 
+• 
+Base para programas de fertilización y riego. 
+ 
+11. Porcentaje de Arena (%) 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método técnico: Método del Hidrómetro de Bouyoucos. 
+¿Qué evalúa? Determina la fracción de partículas de arena presentes en el suelo. 
+Importancia para el usuario: 
+• 
+Indica la capacidad de drenaje. 
+• 
+Permite evaluar la aireación del suelo. 
+• 
+Ayuda a estimar la frecuencia de riego requerida. 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 3 =====
+12. Porcentaje de Limo (%) 
+ 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método técnico: Método del Hidrómetro de Bouyoucos. 
+¿Qué evalúa? Cuantifica la proporción de partículas de limo. 
+Importancia para el usuario: 
+• 
+Influye en la retención de humedad. 
+• 
+Afecta la susceptibilidad a la erosión. 
+• 
+Contribuye a la disponibilidad de nutrientes. 
+ 
+13. Porcentaje de Arcilla (%) 
+ 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método técnico: Método del Hidrómetro de Bouyoucos. 
+¿Qué evalúa? Determina la cantidad de partículas finas de arcilla presentes. 
+Importancia para el usuario: 
+• 
+Relacionada con la capacidad de intercambio catiónico (CIC). 
+• 
+Incrementa la retención de agua y nutrientes. 
+• 
+Permite prever problemas de compactación. 
+ 
+14. Calcio Cambiable (Ca²⁺) 
+ 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método técnico: Extracción con Acetato de Amonio 1N pH 7.0 y lectura por Absorción Atómica. 
+¿Qué evalúa? Determina el calcio disponible en el complejo de intercambio del suelo. 
+Importancia para el usuario: 
+• 
+Favorece el crecimiento radicular. 
+• 
+Mejora la estructura del suelo. 
+• 
+Contribuye a la absorción equilibrada de nutrientes. 
+ 
+15. Magnesio Cambiable (Mg²⁺)  
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método técnico: Extracción con Acetato de Amonio 1N pH 7.0 y lectura por Absorción Atómica. 
+¿Qué evalúa? Cuantifica el magnesio disponible para los cultivos. 
+Importancia para el usuario: 
+• 
+Componente esencial de la clorofila. 
+• 
+Fundamental para la fotosíntesis. 
+• 
+Influye en el rendimiento y calidad de los cultivos. 
+ 
+16. Sodio Cambiable (Na⁺) 
+ 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método técnico: Extracción con Acetato de Amonio 1N pH 7.0 y lectura por Absorción Atómica. 
+¿Qué evalúa? Determina la concentración de sodio adsorbido en el suelo. 
+Importancia para el usuario: 
+• 
+Detecta riesgos de sodicidad. 
+• 
+Permite prevenir problemas de infiltración y estructura. 
+• 
+Fundamental para el manejo de suelos degradados. 
+ 
+17. Potasio Cambiable (K⁺) 
+ 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método técnico: Extracción con Acetato de Amonio 1N pH 7.0 y lectura por Absorción Atómica. 
+¿Qué evalúa? Cuantifica el potasio disponible en el complejo de intercambio. 
+Importancia para el usuario: 
+• 
+Mejora la resistencia a plagas y enfermedades. 
+• 
+Favorece la formación y calidad de frutos. 
+• 
+Incrementa la eficiencia en el uso del agua. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 4 =====
+18. Aluminio Intercambiable (Al³⁺) 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método técnico: Extracción con KCl 1N y determinación por titulación. 
+¿Qué evalúa? Determina la cantidad de aluminio retenido en el complejo de intercambio del suelo y 
+potencialmente disponible para afectar el crecimiento de las plantas. 
+Importancia para el usuario: 
+• 
+Identifica riesgos de toxicidad por aluminio. 
+• 
+Permite evaluar limitaciones para el desarrollo radicular. 
+• 
+Ayuda a determinar requerimientos de encalado. 
+• 
+Fundamental para el manejo de suelos ácidos. 
+• 
+Contribuye a optimizar la disponibilidad de nutrientes para los cultivos. 
+ 
+19. Hidrógeno Intercambiable (H⁺) 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 30 soles 
+Método técnico: Extracción con KCl 1N y determinación por titulación. 
+¿Qué evalúa? Cuantifica la concentración de hidrógeno adsorbido en los sitios de intercambio del suelo, 
+asociado al nivel de acidez. 
+Importancia para el usuario: 
+• 
+Permite conocer la intensidad de la acidez del suelo. 
+• 
+Ayuda a estimar las necesidades de corrección mediante encalado. 
+• 
+Contribuye a mejorar la eficiencia de los fertilizantes aplicados. 
+• 
+Facilita la toma de decisiones para el manejo agronómico. 
+• 
+Favorece un mejor desarrollo y productividad de los cultivos. 
+ 
+20. Saturación de Bases (%) 
+ 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 40 soles 
+Método técnico: Cálculo a partir de la Capacidad de Intercambio Catiónico (CIC). 
+¿Qué evalúa? Determina el porcentaje de la CIC ocupado por calcio, magnesio, potasio y sodio. 
+Importancia para el usuario: 
+• 
+Indica el nivel de fertilidad del suelo. 
+• 
+Permite evaluar el balance nutricional. 
+• 
+Ayuda a formular recomendaciones de fertilización y encalado. 
+ 
+21. Acidez Cambiable (%)  
+ 
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 40 soles 
+Método técnico: Extracción con Cloruro de Potasio (KCl 1N). 
+¿Qué evalúa? Determina la proporción de hidrógeno y aluminio retenidos en los sitios de intercambio. 
+Importancia para el usuario: 
+• 
+Identifica problemas de acidez. 
+• 
+Ayuda a calcular requerimientos de cal. 
+• 
+Permite mejorar la disponibilidad de nutrientes. 
+ 
+22. Saturación de Aluminio (%)  
+ 
+ 
+PRECIO INDIVIDUAL POR MUESTRA: 40 soles 
+Método técnico: Cálculo basado en Al³⁺ intercambiable y CIC efectiva. 
+¿Qué evalúa? Determina el porcentaje de los sitios de intercambio ocupados por aluminio. 
+Importancia para el usuario: 
+• 
+Identifica toxicidad por aluminio. 
+• 
+Fundamental para cultivos sensibles a la acidez. 
+• 
+Permite establecer programas de corrección mediante encalado. 
+• 
+Mejora el desarrollo radicular y la productividad agrícola. 
+ 
+ 

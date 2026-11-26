@@ -1,0 +1,466 @@
+
+
+===== PÁGINA 1 =====
+PROTOCOLO DETALLADO PARA LA DETERMINACIÓN DE CALCIO POR 
+ABSORCIÓN ATÓMICA Y FÓSFORO POR METAVANADATO EN ROCA FOSFÓRICA 
+Matriz: Roca fosfórica natural molida 
+Método 
+de 
+Ca: 
+Espectrofotometría 
+de 
+Absorción 
+Atómica 
+(AAS) 
+Método de P: Colorimetría con vanadomolibdato (metavanadato de amonio) 
+Aplicación: Control de calidad de roca fosfórica, fosforita y materias primas para 
+fertilizantes. 
+ 
+1. FUNDAMENTO 
+La roca fosfórica está constituida principalmente por fosfatos de calcio (apatitas). 
+Mediante digestión ácida se solubilizan completamente el fósforo y el calcio. 
+Determinación de fósforo 
+El ortofosfato reacciona con molibdato de amonio y metavanadato de amonio en 
+medio nítrico formando un complejo amarillo denominado: 
+Ácido vanadomolibdofosfórico 
+La intensidad del color amarillo es proporcional a la concentración de fósforo y se 
+mide a: 
+400 −430 𝑛𝑚 
+ 
+Generalmente: 
+420 𝑛𝑚 
+ 
+ 
+Determinación de calcio 
+Los átomos de calcio son atomizados en una llama aire-acetileno. 
+La absorbancia medida a: 
+422.7 𝑛𝑚 
+ 
+es proporcional a la concentración de calcio presente en la muestra. 
+ 
+ 
+ 
+
+
+===== PÁGINA 2 =====
+2. EQUIPOS 
+Para digestión 
+• 
+Balanza analítica (0.0001 g) 
+• 
+Placa calefactora 
+• 
+Campana extractora 
+• 
+Matraces aforados de 100, 250 y 500 mL 
+• 
+Pipetas volumétricas 
+Para fósforo 
+• 
+Espectrofotómetro UV-Visible 
+• 
+Cubetas de 1 cm 
+Para calcio 
+• 
+Espectrofotómetro de Absorción Atómica 
+• 
+Lámpara de cátodo hueco de calcio 
+• 
+Sistema aire-acetileno 
+ 
+3. REACTIVOS 
+• Ácido clorhídrico concentrado (HCl) 37 % 
+• Ácido nítrico concentrado (HNO₃) 65 % 
+• Ácido perclórico (HClO₄) 70 % 
+• Agua desionizada Conductividad < 0.1 µS/cm 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 3 =====
+4. REACTIVO METAVANADATO-MOLIBDATO 
+Solución A 
+Disolver: 
+25𝑔 
+ 
+de molibdato de amonio 
+(𝑁𝐻4)6𝑀𝑜7𝑂24 ⋅4𝐻2𝑂 
+ 
+en: 
+400𝑚𝐿 
+ 
+de agua destilada. 
+ 
+Solución B 
+Disolver: 
+1.25𝑔 
+ 
+de metavanadato de amonio 
+𝑁𝐻4𝑉𝑂3 
+ 
+en: 
+300𝑚𝐿 
+ 
+de agua caliente. 
+Agregar: 
+250𝑚𝐿 
+ 
+de HNO₃ concentrado. 
+Mezclar A + B y aforar a: 
+1000𝑚𝐿 
+Almacenar en frasco ámbar. 
+
+
+===== PÁGINA 4 =====
+5. SOLUCIÓN PATRÓN DE FÓSFORO 
+Secar KH₂PO₄ a 105 °C. 
+Pesar: 
+0.4393𝑔 
+ 
+de KH₂PO₄. 
+Aforar a: 
+1000𝑚𝐿 
+ 
+Equivale a: 
+100 𝑝𝑝𝑚 𝑃 
+ 
+6. SOLUCIÓN PATRÓN DE CALCIO 
+Utilizar patrón certificado para absorción atómica: 
+1000 𝑚𝑔/𝐿 𝐶𝑎 
+ 
+o preparar a partir de carbonato de calcio grado analítico. 
+ 
+7. PREPARACIÓN DE LA MUESTRA 
+Secar la roca fosfórica: 
+105∘𝐶 
+ 
+durante 2 horas. 
+Moler hasta: 
+< 0.15 𝑚𝑚 
+ 
+(100 mallas). 
+Homogeneizar. 
+ 
+ 
+ 
+
+
+===== PÁGINA 5 =====
+8. DIGESTIÓN DE LA MUESTRA 
+Pesada 
+Pesar: 
+0.5000𝑔 
+ 
+de roca fosfórica. 
+Transferir a vaso de 250 mL. 
+Ataque ácido 
+Agregar: 
+10𝑚𝐿 𝐻𝐶𝑙 
+ 
+concentrado. 
+Luego: 
+5𝑚𝐿 𝐻𝑁𝑂3 
+ 
+concentrado. 
+Cubrir con vidrio reloj. 
+Calentar suavemente. 
+Cuando disminuya la reacción: 
+Agregar: 5𝑚𝐿 𝐻𝐶𝑙𝑂4 
+Continuar calentando hasta obtener solución transparente. 
+No llevar a sequedad. 
+Dilución 
+Enfriar. 
+Transferir cuantitativamente a matraz aforado: 250𝑚𝐿 
+ 
+Completar volumen. 
+Filtrar si fuera necesario. 
+Esta es la: 
+Solución madre. 
+
+
+===== PÁGINA 6 =====
+DETERMINACIÓN DE FÓSFORO 
+9. PREPARACIÓN DE CURVA DE CALIBRACIÓN 
+A matraces de 100 mL agregar: 
+Patrón (mL) ppm P 
+0 
+0 
+2 
+2 
+5 
+5 
+10 
+10 
+20 
+20 
+30 
+30 
+Agregar: 
+20𝑚𝐿 
+ 
+de reactivo metavanadato-molibdato. 
+Completar a volumen. 
+Esperar: 
+10 𝑚𝑖𝑛𝑢𝑡𝑜𝑠 
+ 
+10. LECTURA 
+Longitud de onda: 
+420 𝑛𝑚 
+ 
+Realizar la curva: 
+𝐴𝑏𝑠𝑜𝑟𝑏𝑎𝑛𝑐𝑖𝑎= 𝑓(𝑃) 
+ 
+Debe obtenerse: 
+𝑅2 ≥0.995 
+ 
+ 
+ 
+
+
+===== PÁGINA 7 =====
+11. MUESTRA 
+Tomar: 
+1.0 𝑚𝐿 
+ 
+de la solución madre. 
+Transferir a matraz de: 
+100 𝑚𝐿 
+ 
+Agregar: 
+20 𝑚𝐿 
+ 
+de reactivo metavanadato. 
+Aforar. 
+Esperar 10 minutos. 
+Leer a: 420 𝑛𝑚 
+ 
+12. CÁLCULO DEL FÓSFORO 
+De la curva obtener: 
+𝐶= 𝑚𝑔/𝐿 𝑃 
+ 
+Luego: 
+%𝑃= 𝐶× 𝑉𝑓× 𝐹𝐷
+10000 × 𝑊 
+ 
+Donde: 
+• 
+C = mg/L de P 
+• 
+Vf = volumen final (L) 
+• 
+FD = factor de dilución 
+• 
+W = peso de muestra (g) 
+ 
+ 
+
+
+===== PÁGINA 8 =====
+CONVERSIÓN A P₂O₅ 
+𝑃2𝑂5 = 𝑃× 2.291 
+ 
+ 
+DETERMINACIÓN DE CALCIO POR AAS 
+13. PREPARACIÓN DE ESTÁNDARES 
+A partir del patrón de: 
+1000𝑚𝑔/𝐿 
+ 
+preparar: 
+mg/L Ca 
+0 
+2 
+5 
+10 
+15 
+20 
+Todos deben contener lantano. 
+14. SOLUCIÓN DE LANTANO 
+Disolver: 
+58.6𝑔 
+ 
+de óxido de lantano. 
+Adicionar HCl. 
+Aforar a: 
+1000𝑚𝐿 
+ 
+Concentración final: 
+5% 
+ 
+
+
+===== PÁGINA 9 =====
+¿POR QUÉ SE AGREGA LANTANO? 
+En rocas fosfóricas existe mucho: 
+• 
+Fosfato 
+• 
+Aluminio 
+• 
+Hierro 
+Estos elementos forman compuestos refractarios con Ca. 
+Ejemplo: 
+𝐶𝑎3(𝑃𝑂4)2 
+ 
+La adición de lantano elimina estas interferencias. 
+ 
+15. PREPARACIÓN DE LA MUESTRA PARA AAS 
+Tomar: 5𝑚𝐿 
+de solución madre. 
+Agregar: 10𝑚𝐿 
+ 
+de solución de lantano al 5%. 
+Aforar a: 100𝑚𝐿 
+ 
+16. CONDICIONES DEL EQUIPO 
+Calcio 
+Longitud de onda:422.7 𝑛𝑚 
+Lámpara:Calcio 
+Corriente:8 −10 𝑚𝐴 
+Llama:Aire-Acetileno 
+Rendija:0.5 𝑛𝑚 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 10 =====
+17. CALIBRACIÓN 
+Leer estándares. 
+Construir: 
+𝐴𝑏𝑠𝑜𝑟𝑏𝑎𝑛𝑐𝑖𝑎= 𝑓(𝐶𝑎) 
+ 
+La correlación debe ser: 
+𝑅2 > 0.995 
+ 
+18. LECTURA DE MUESTRAS 
+Aspirar: 
+• 
+Blanco 
+• 
+Estándares 
+• 
+Muestras 
+Obtener: 
+𝐶𝑎= 𝑚𝑔/𝐿 
+ 
+directamente del equipo. 
+ 
+19. CÁLCULO DEL CALCIO 
+%𝐶𝑎= 𝐶× 𝑉× 𝐹𝐷
+10000 × 𝑊 
+ 
+Donde: 
+• 
+C = mg/L obtenidos del AAS 
+• 
+V = volumen digestión (mL) 
+• 
+FD = factor de dilución adicional 
+• 
+W = peso de muestra (g) 
+ 
+ 
+ 
+
+
+===== PÁGINA 11 =====
+20. CONVERSIÓN A CaO 
+𝐶𝑎𝑂= 𝐶𝑎× 1.399 
+ 
+EJEMPLO COMPLETO 
+Peso 
+0.5000𝑔 
+ 
+Digestión 
+250𝑚𝐿 
+ 
+Resultado de fósforo 
+Curva: 
+13.5%𝑃 
+ 
+P₂O₅ 
+13.5 × 2.291 
+𝑃2𝑂5 = 30.93% 
+ 
+Resultado Ca por AAS 
+Equipo: 
+27.2%𝐶𝑎 
+ 
+CaO 
+27.2 × 1.399 
+𝐶𝑎𝑂= 38.05% 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 12 =====
+REPORTE DE RESULTADOS 
+Parámetro 
+Resultado 
+Fósforo (P) 
+13.50 % 
+Fósforo (P₂O₅) 
+30.93 % 
+Calcio (Ca) 
+27.20 % 
+Óxido de calcio (CaO) 38.05 % 
+CONTROL DE CALIDAD ANALÍTICO 
+Fósforo (Metavanadato) 
+• 
+Blanco de reactivos. 
+• 
+Duplicado cada 20 muestras. 
+• 
+Curva con mínimo 5 estándares. 
+• 
+R² ≥ 0.995. 
+• 
+Recuperación 95-105%. 
+Calcio (AAS) 
+• 
+Blanco instrumental. 
+• 
+Verificación de estándar cada 10 muestras. 
+• 
+Duplicados cada 20 muestras. 
+• 
+Recuperación de material de referencia certificada entre 90-110%. 
+• 
+Uso obligatorio de lantano para minimizar interferencias de fosfato. 
+Rangos esperados en roca fosfórica de Bayóvar 
+Parámetro 
+Rango típico 
+P₂O₅ total 
+28 - 32 % 
+CaO 
+35 - 45 % 
+Relación CaO/P₂O₅ 1.2 - 1.6 
+ 
+Este protocolo se usa en el laboratorio de Análisis de suelos, Agua y Ecotoxicología 
+utilizando AAS para calcio y método colorimétrico de metavanadato-molibdato 
+para fósforo total, que son los procedimientos más utilizados enmiendas y 
+fertilizantes. 
+
+
+===== PÁGINA 13 =====
+ 
+
+
+########## TEXTO OCR (páginas escaneadas) ##########
+
+===== PÁGINA 13 [OCR] =====
+

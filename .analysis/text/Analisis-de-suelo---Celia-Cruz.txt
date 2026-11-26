@@ -1,0 +1,2313 @@
+
+
+===== PÁGINA 1 =====
+
+
+===== PÁGINA 2 =====
+
+
+===== PÁGINA 3 =====
+
+
+===== PÁGINA 4 =====
+
+
+===== PÁGINA 5 =====
+
+
+===== PÁGINA 6 =====
+
+
+===== PÁGINA 7 =====
+
+
+===== PÁGINA 8 =====
+
+
+===== PÁGINA 9 =====
+
+
+===== PÁGINA 10 =====
+
+
+===== PÁGINA 11 =====
+
+
+===== PÁGINA 12 =====
+
+
+===== PÁGINA 13 =====
+
+
+===== PÁGINA 14 =====
+
+
+===== PÁGINA 15 =====
+
+
+===== PÁGINA 16 =====
+
+
+===== PÁGINA 17 =====
+
+
+===== PÁGINA 18 =====
+
+
+===== PÁGINA 19 =====
+
+
+===== PÁGINA 20 =====
+
+
+########## TEXTO OCR (páginas escaneadas) ##########
+
+===== PÁGINA 1 [OCR] =====
+Energia solar
+Clorofila
+Suelo
+N
+Ca.
+K
+H,°
+Mg
+Fe
+Mni Mo
+Esta guía instructiva, elaborada por la Ing. Celia
+Cruz Silvera Pablo, está dirigida a técnicos de
+organizaciones cafetaleras que desean ampliar
+sus conocimientos en el manejo de sueles.
+Presenta en forma detallada el procedimiento
+a seguir para interpretar los resultados de
+un análisis de suelos. Sobre la base de una
+adecuada interpretación de éste, el técnico
+podrá elaborar un Programa de Fertilización.
+Los productores cafetaleros que envían
+muestras de suelo para análisis, buscan
+incrementar la fertilidad del suelo, y un mayor
+rendimiento de sus cafetales. Requieren de
+una recomendación integral, que incluya el
+tipo de fertilizante, el momento y método de
+aplicación, e inclusive información sobre otras
+prácticas de manejo que ayuden a incrementar
+el rendimiento.
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+Autora:
+Celia Cruz Silvera Pablo
+Edición:
+Susana Schuller Petzold
+ilustraciones:
+Israel López Odicio
+Diseño e Impresión: Escorpio Graf EIRL
+© junta Nacional del Café
+Almirante Guisse N° 924
+Jesús Maria, Lima |1
+Teléfono: 00 51 1 433 14.77, 00 51 1 332 79 14
+Correos electrónicos: jnc@juntadelcafe.org.pe, capacitacion@juntadelcafe.org.pe
+Sitio web: http://www.juntadelcafe.org.pe
+Lima, Marzo del 2008
+Publicado por:
+Auspicio:
+Tiraje: 500 ejemplares
+neople
+• unlimitec
+Hecho el Depósito Legal en la
+Biblioteca Nacional del Perú:
+N° 2008 - 06482
+Junta Nacional
+del Café
+Interpretación
+caldos
+Análisis de Suelo
+parand
+uccion de cale
+Celia Cruz Silvera Pablo
+
+===== PÁGINA 2 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+CONTENIDO
+PRESENTACIONI
+'A. EL SUELO COMO FACTOR DE FORMACION
+a. l Que es el suelo?
+a.2 Por qué es importante estudiar el suelo?
+a.3 Que es un análisis de suelos?
+a.4 Consideraciones generales
+05
+05
+05
+05
+06
+06
+B. NUTRICION MINERAL
+b.l Nutrientes esenciales
+07
+07
+C INTERPRETACION DEL ANALISIS DE SUELOS
+c.! Que parámetros se observa en un análisis de suelos?
+c.2 Significado de algunos parámetros
+07
+08
+08
+D. RESULTADOS DE UN ANALISIS E INTERPRETACION
+d. I Cómo se interpreta un análisis?
+d.2 Interpretación
+d.2. I Propiedades físicas
+d.2.2 Propiedades Químicas
+d.2.3 Determinación de elementos
+d.2.3.1 Elementos Mayores
+d.2.3.2 Elementos Secundarios
+d.2.3.3 Elementos Menores
+d.3 Determinación de elementos a aplicar según análisis de suelos,
+extracción de nutrientes por el cultivo y meta de rendimiento.
+d.4 Conclusiones del Análisis de Suelos.
+10
+10
+11
+=
+11
+13
+13
+17
+21
+22
+23
+E. FERTILIZACION Y FERTILIZANTES
+e. I Determinación de las cantidades de fertilizantes a aplicar
+e. 1.1
+Ejercicio 01
+e. 1.2
+Ejercicio 02
+24
+24
+25
+28
+F. ANEXOS
+BIBLIOGRAFIA
+33
+39
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+INDICE DE TABLAS
+Tabla 0l Características Ideales para el cultivo de café
+Tabla 02 Clases Texturales y Densidades Aparentes
+Tabla 03 Tasa de mineralización de la Materia orgánica
+Tabla 04 % de disponibilidad de nutrientes
+Tabla 05 Relaciones de Calcio, Magnesio y Potasio Intercambiable
+Tabla 06 Materia Orgánica, Fósforo y Potasio disponible
+Tabla 07 Eficiencia de Uso de fertilizantes
+Tabla 08 Unidad fertilizante de los elementos
+Tabla 09 Riqueza de los principales fertilizantes
+Tabla 09-A Minerales e inorgánicos
+Tabla 09-B Orgánicos, enmiendas y micronutrientes
+Tabla 10 Niveles críticos de los elementos menores en el suelo
+Tabla 11
+Extracción de nutrientes según rendimiento del cultivo
+de café (qq/Ha).
+33
+33
+33
+34
+34
+34
+35
+35
+36
+36
+37
+38
+38
+SIGLAS
+ICAFE:
+Instituto del Café (Costa Rica)
+HIP:
+Instituto Internacional de la Potasa
+UNALM: Universidad Nacional Agraria la Molina:
+MEDIDAS Y UNIDADES
+centímetro cúbico
+centímetro
+dS:
+Eq-gr:
+g:
+ha:
+kg:
+m?:
+m':
+meq:
+ppm:
+deci Siemens
+Equivalente-gramo
+gramo.
+Hectárea
+Kilogramos
+metro cuadrado
+metro cúbico
+miliequivalente
+Partes por millón, es decir una parte en un millón de partes ( Ejm:
+I miligramo en un millón de miligramos = Img en un kilo)
+q9:
+saco:
+t:
+%:
+Quintal de 46 kg.
+Un saco equivale a 50 kilogramos
+Tonelada métrica = 1000 kg.
+Porcentaje. Ej. 46%, indica que en 100 unidades de XY, existe 46
+unidades de X.
+
+===== PÁGINA 3 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+ABREVIATURAS
+AC:
+Acidez Cambiable (Al +H)
+Ao:
+Arena*
+Ar:
+Arcilla
+B:
+Boro
+BC:
+Bases Cambiables ( Ca, Mg, Na y K)
+CaO:
+Oxido de Calcio
+CaCO,: Carbonato de Calcio o cal Agrícola
+C.E.:
+Conductividad Eléctrica, medida de la salinidad del suelo.
+CIC:
+Capacidad de Intercambio Catiónico, capacidad que tiene el suelo
+de retener cationes
+Cu:
+Dap:
+Cobre
+•Densidad aparente del suelo (masa del suelo /volumen total del
+suelo
+Dpto:
+Departamento.
+Ej:
+Ejemplo
+Fco:
+Suelo Franco
+FDA:
+Fosfato di amónico
+Fe:
+Fierro
+K,O: Potasa, Oxido de Potasio.
+Lab:
+Laboratorio.
+Li:
+Limo
+MgO:
+Oxido de Magnesio
+msnm:
+Metros sobre el nivel del mar
+MO:
+Materia orgánica.
+N:
+Nitrógeno
+K:
+Potasio
+P:
+PCA:
+pH:
+SFT:
+Zn:
+Peso de Capa Arable del suelo, está en función a la textura del
+suelo, densidad aparente del mismo y profundidad del muestreo. Se
+expresa en toneladas métricas.
+Oxido fosfórico, anhídrido fosfórico o ácido fosfórico.
+Medida de reacción del Suelo, mide acidez o bacisidad.
+Superfosfato triple de calcio
+Zinc
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+5
+Esta guía está dirigida a técnicos de las organizaciones cafetaleras, para que amplíen
+sus conocimientos referentes a la Interpretación de Análisis de Suelos y puedan a
+partir de ello elaborar un Programa de Fertilización para el cultivo de Café, con el fin
+de que los productores logren una mayor productividad.
+El técnico necesita de estos conocimientos para realizar las recomendaciones y
+prácticas a aplicar de acuerdo a las condiciones específicas del campo de cultivo del
+El técnico debe tener en mente que la mayoría de los agricultores que analizan sus
+suelos son personas que buscan incrementar sus rendimientos y rentabilidad, así
+como elevar sus niveles de fertilidad del suelo. Muchos de ellos no desean una simple
+recomendación, ellos requieren una recomendación integral, que incluya el tipo de
+fertilizante, el momento y método de aplicación, e información adicional de otras
+prácticas que ayuden a mejorar su productividad.
+A.- EL SUELO COMO FACTOR DE PRODUCCION
+a. I Que es el Suelo?
+El suelo es un sistema complejo, un ente vivo, compuesto de partículas minerales y
+materia orgánica, con un espacio poroso adecuado, que permite la circulación del aire
+y agua, es el medio de crecimiento de las plantas.
+Aire del Suelo
+Fracción mineral
+(Ao, Li, Ar)
+20-30%
+45-50%
+20-30%
+0-5%
+Agua del Suelo
+Fracción Orgánica
+Fuente: Elaboración propia
+a.2 ¿Por qué es importante estudiar el suelo?
+• Es el principal abastecedor de agua y nutrientes para la planta.
+• Es el medio de crecimiento de las raíces de las plantas, que son las encargadas
+de tomar agua y nutrientes.
+Es el medio donde se desarrollan los microorganismos encargados de los
+procesos de transformación de los diferentes elementos (Nitrógeno, Fósforo,
+Azufre, etc.) a elementos disponibles para la planta.
+
+===== PÁGINA 4 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+Para saber las condiciones como se encuentra el suelo antes de instalar un cultivo se
+debe realizar un análisis del mismo.
+a.3. ¿Qué es un análisis de Suelos?
+Un análisis de suelo es aquel resultado que permite conocer las condiciones físico-
+químicas y biológicas actuales del suelo donde se desarrolla la planta. Es decir, la
+fertilidad actual del suelo, la que debe ser debidamente interpretada, teniendo en cuenta
+los factores de producción, referencias bibliográficas, resultados experimentales,
+extracción de nutrientes del cultivo, etc., para realizar las recomendaciones adecuadas
+de fertilizantes y enmiendas.
+Existen dos tipos de análisis de suelo:
+• De caracterización o completa: incluye textura, pH, CE, P, K, Carbonatos,
+Materia Orgánica, CIC y cationes cambiables (Ca, Mg, Na, K, Al +H).
+• De fertilidad o simple.- Incluyen los parámetros pH, CE, P, K, Carbonatos,
+Materia Orgánica, CIC y cationes cambiables (Ca, Mg, Na, K, Al +H). No
+incluye textura.
+Adicionalmente se realizan los análisis de micronutrientes, (algunas entidades incluyen
+el análisis de caracterización y micronutrientes en un solo análisis, siendo el costo
+mayor que el Análisis de Caracterización)
+En costos: Caracterización + micronutrientes > Caracterización > fertilidad
+Mayor Costo <
+- Menor Costo
+Para la obtención de un análisis de suelo se debe realizar un muestreo del área a
+sembrar o instalar el cultivo, a fin de obtener una muestra representativa del suelo.
+El análisis de caracterización se recomienda cuando se realiza un muestreo por
+primera vez en el predio. En lo sucesivo, sólo realizar análisis de fertilidad y
+micronutrientes.
+a.4 Consideraciones generales
+• La muestra debe ser representativa para una superficie de características
+uniformes.
+• Las tomas deben abarcar la profundidad de máximo desarrollo radicular y
+dependerá del tipo y especie de cultivo y movilidad del elemento. (25-30
+cm).
+• Época de muestreo: en caso de cultivos instalados como el café, el muestreo
+se realiza en época de nula o poca actividad vegetativa, en periodo de
+descanso.
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+B. NUTRICION MINERAL
+b.l - Nutrientes esenciales
+El café como cualquier otro cultivo, absorbe del medio que lo rodea, sustancias que le
+son necesarias para llevar a cabo sus procesos fisiológicos y como consecuencia poder
+desarrollarse en forma normal.
+La planta utiliza el agua, nutrientes del suelo, y CO, y O, del aire para producir
+carbohidratos, grasas y proteínas a través de la fotosíntesis, a mayor acumulación de
+fotosintatos, mayores serán los rendimientos.
+Las sustancias requeridas para su alimentación en realidad se les llama nutrientes
+esenciales, porque son utilizadas por la planta para su crecimiento y desarrollo. La
+deficiencia de cualquiera de estos elementos, podría ocasionar un desorden fisiológico,
+en su crecimiento y productividad.
+Son 16 los elementos esenciales para el crecimiento de la planta. Se dividen en dos
+grandes grupos: Minerales y no Minerales.
+Los nutrientes no minerales son: C(carbono), Hidrógeno (H) y Oxígeno(©,). Estos se
+encuentran en la atmósfera y en el agua, son usados en el proceso de la fotosíntesis.
+Los nutrientes minerales son: los provenientes del suelo, se dividen en 3 grupos:
+> Nutrientes Primarios: Nitrógeno (N), Fósforo (P) y Potasio (K), la planta lo
+utiliza en grandes cantidades y son los primeros en ser deficientes en el suelo,
+también llamados macronutrientes.
+Nutrientes Secundarios: Calcio (Ca), Magnesio (Mg) y Azufre(S), la planta utiliza
+en pequeñas cantidades, son menos deficientes en el suelo, son tan importantes
+como los nutrientes primarios.
+Micronutrientes: Boro (B), Cloro (CI), Cobre (Cu), Hierro (Fe) Manganeso (Mn),
+Molibdeno (Mo), Zinc (Zn), la planta utiliza en mínimas cantidades, son menos
+deficientes en el suelo, son tan importantes como los nutrientes primarios.
+C. PARAMETROS EMPLEADOS EN EL ANALISIS DE SUELOS
+Para realizar la interpretación de un análisis de Suelos, se debe tener en cuenta lo
+siguiente:
+1)
+2)
+3)
+Es una fase importante para establecer un Programa de fertilización, acorde
+a las condiciones donde se desarrolla el cultivo, las metas de rendimiento
+que busca obtener y el poder adquisitivo del agricultor.
+Influye mucho el ambiente donde se desarrolla y el manejo que se le brinda,
+para ello se debe considerar los Factores de Producción del Cultivo como
+son: Planta (Variedad, Etapa fisiológica y Edad), Sistema de cultivo aplicado
+(manejo), Clima (Pp, radiación solar y T°, Topografía), Suelo y Producción
+actual.
+Depende mucho de los criterios y toma de la muestra de suelo, ya que en
+función de ella se obtendrán los resultados.
+
+===== PÁGINA 5 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+c. I Que parámetros se observa en un análisis de suelos?
+En un ánálisis de suelos se observa los siguientes parámetros, los que se tomarán en
+cuenta al momento de realizar la interpretación:
+Propiedades físicas: Textura del Suelo ( % de Arena, Limo y Arcilla) y su respectiva
+clase textural.
+Propiedades Químicas: pH, cationes cambiables, salinidad del suelo (C.E.), CaCO,,
+Materia orgánica (como fuente de N), macronutrientes y micronutrientes.
+Propiedades Biológicas: Materia orgánica como fuente de población microbiana.
+c. 2 Significado de algunos parámetros.
+I) pH:
+• Es un factor importante en la disponibilidad de los elementos nutritivos
+para la planta. Se considera ácido pH < 7 y básico > 7. El rango en suelos
+agrícolas es de 3.5 a 9.
+Un bajo pH (< 5.5) afecta la actividad microbiana que es responsable de la
+disponibilidad de N, disminuye la disponibilidad de nutrientes e incrementa
+la solubilidad de los elementos tóxicos como el Al, Fe, Mn, afectando el
+desarrollo normal de la planta y la producción (bajos rendimientos).
+Rango de pH para el desarrollo del café es 4.5 a 6.5 (IIP) No se presentarán
+efectos negativos sobre el rendimiento.
+2) Conductividad eléctrica (C.E.)
+Se utiliza para expresar la salinidad del suelo. Un exceso de sales puede
+ocasionar daños en el crecimiento de la planta.
+• Una CE(es)
+de los cultivos entre el os el caf 5/m no ocasiona problemas en la mayoria
+3) Materia Orgánica (MO)
+• Es la materia orgánica que se encuentra en el suelo en estado no
+disponible, sufre un proceso de descomposición (5% se transforma a N
+orgánico) y mineralización. El N orgánico se mineraliza, se aplica la Tasa de
+Mineralización, que estará en función al clima (T° y Pp, se calcula por ha/
+año) (Ver anexo, Tabla N° 3).
+En la zona donde se desarrolla el café, la tasa de mineralización varía de 2
+a 4%. Del total del N mineralizado en esta zona, sólo un 30% puede ser
+aprovechado por la planta, por la influencia de los factores externos (clima,
+pendiente, manejo, etc)
+4) CIC (Capacidad de Intercambio Catiónico)
+• Es la capacidad que tiene el suelo de retener cationes. Es un indicativo de la
+fertilidad del suelo. Esta en función a la presencia de arcilla (cantidad y tipo)
+y materia orgánica en el suelo.
+• Esta definido por CIC = [BC +E AC, donde:
+BC = Bases Cambiables (Ca, Mg, K y Na)
+AC = Acidez Cambiable (Al + H)
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+9
+Cationes absorbidos
+Mg**
+Mg** K*
+Cationes
+en solución
+Ca** NHá
+K*
+NHA*
+--
+- Arcillas con
+carga negativa
+-_ _-
+- Ca++
+Los cationes son
+adsorbidos por las arcillas
+NO;™
+K*
+Ca**
+NO;
+Los aniones son móviles
+y son lixiviados
+СГ
+(Melgar, 2004)
+Existen dos tipos: CIC total y CIC efectiva
+CIC total
+Determinada por Acetato de Amonio (pH 7, IN), este
+parámetro se usa en suelos neutros a alcalinos (No se
+utiliza en suelos ácidos).
+• CIC efectiva =
+Es la más utilizada en suelos de pH ácido y consiste en
+la sumatoria de BC +AC.
+BASES CAMBIABLES: Son aquellas que están relacionadas con la fertilidad
+del suelo y se expresa en meq/ 100g. Mayor BC >
+fertilidad.
+Caso del Café debe ser >70% de bases cambiables.
+Para un suelo equilibrado en términos porcentuales la
+distribución de las BC deberían ser: 60 - 75% de Ca?*,
+12 - 20% de Mg'+, 3-7% de K+, 10 - 15% de A/+ +
+H+. Además de un 3-5% de micronutrientes.
+ACIDEZ CAMBIABLE: Es aquella que influye en forma directa en el pH del
+suelo. Está dada por la presencia de Al3+ en la solución
+del suelo, siendo la hidrólisis de este elemento la que
+libera iones H+ incrementando la acidez y promoviendo
+la presencia de Al'+ soluble. A mayor concentración de
+Al'+, mayor será la acidez del suelo, y el pH será más
+La presencia de Al'+ en estas condiciones, tiene un
+efecto directo en el desarrollo radicular de la planta,
+impidiendo que pueda absorber agua y nutrientes en
+forma normal.
+Caso del Café, la saturación por Al+ debe ser menor
+del 30%, así no tendrá un efecto negativo en el
+rendimiento.
+
+===== PÁGINA 6 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+10
+D. INTERPRETACION DE LOS
+RESULTADOS DE UN
+ANALISIS DE SUELOS
+El presente análisis corresponde a una parcela de café de la Comunidad de la Florida
+- Chanchamayo, ubicado a 750 msnm. Profundidad de la toma de muestra = 15 cm.
+Adicionalmente han realizado un análisis de micronutrientes.
+pH
+(1:D)
+CE
+(E:1)
+dS/m
+CaCO.
+%
+MO
+%
+ppm.
+K
+ppm
+4.6
+0.11
+0
+3
+10.5
+210
+Ao
+26
+Análisis Mecánico
+%
+LF
+44
+Clase.
+Textural
+Ar
+30
+Fr Ar
+Cationes Cambiables
+meq/ 100g
+CIC
+Total
+Suma de
+Cationes
+Ca **
+Mg'*
+K*
+Nat
+Al *+ + H+
+Suma
+de
+Bases
+% de Bases
+16.64
+7.17
+1.9
+0.48
+0.36
+I.1
+11.01
+9.91
+90
+Micronutrientes (ppm)
+Zn
+0.7
+8
+3.2
+Mn
+47.8
+Fe
+136.9
+d. I Como se interpreta un análisis?
+Una vez obtenido los resultados, debemos contar con tablas de interpretación y datos
+de desarrollo del cultivo, además de saber que significa cada uno de los parámetros
+analizados, a fin de obtener un diagnóstico adecuado del estado nutricional actual del
+suelo, la que ayudará a realizar el Programa de Fertilización.
+En forma ordenada, se recomienda revisar y determinar cada uno de los
+parámetros analizados, ya que ayudará en la determinación de las cantidades,
+tipo de fertilizantes y enmiendas así como en las recomendaciones de prácticas
+adicionales.
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+11
+FLUJOGRAMA DE INTERPRETACIÓN DE UN ANÁLISIS DE SUELOS
+SE REQUIERE
+A partir de la
+Mat. Orgánica
+Calcular kg P/ha.
+disponible
+Calcular kg
+N/ha disponible
+Transformar
+P a P, O,
+(Qs)
+• Determinción
+de elementos
+en el Suelo
+Determinar
+Calcular kg de
+• Capa Arable 1
+K/ha. disponible
+(t/ha)
+Transformar
+K en K, 0
+Transformar
+Ca en CaO
+Análisis
+de Suelos
+• Tablas de
+Interpretación
+Calcular kg de
+Ca/ha. disponible
+Calcular kg de
+Mg/ha disponible
+Transformar
+Mg en MgO
+S
+m C
+• Historial de manejo
+del cultivo, clima, etc.
+Unidades
+fertilizantes/ha
+• Datos de Desarrollo
+Extracción de
+del Cultivo
+- nutrientes de
+acuerdo a la meta
+de rendimiento
+CANTIDAD
+= REQUERIDA (Qc)
+POR EL
+CULTIVO
+Fuente: Elaboración propia
+Qc) - Qs = Qa
+Cantidad de
+Qa x % de eficiencia = N, P, O, K,O
+a aplicar /ha
+La interpretación de un análisis está en función al tipo de análisis realizado,
+siendo el Análisis de Caracterización el más completo. Da una apreciación de
+las condiciones físicas y de la fertilidad actual del suelo
+d.2 Interpretación.
+d.2. 1 Propiedades físicas
+I. Textura del suelo.
+o Dato del análisis:
+o Rango para café:
+o Diagnóstico:
+Franco Arcilloso
+Textura media a fina (Anexo Tabla N° |) (Franco a
+Franco Arcilloso)
+Suelo apto para café, buenas condiciones de
+aireación y retención de agua.
+d.2.2 Propiedades químicas
+I. pH.
+• Dato según análisis:
+4.6
+o Rango para café:
+4.5 - 6.5 (Anexo Tabla N° I)
+o Diagnóstico:
+Suelo fuertemente ácido, pH cercano al límite de
+tolerancia por el cultivo, restricciones de
+disponibilidad de elementos.
+o Recomendaciones:
+Utilizar fertilizantes y enmiendas que no
+ocasionen acidez, Ej: Roca Fosfórica, Materia orgánica
+descompuesta.
+
+===== PÁGINA 7 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+12
+2. Conductividad Eléctrica: (CE)
+• Dato según análisis: 0.I1 dS/m
+• Rango para café:
+< I dS/m (Anexo Tabla N° 1)
+o Diagnóstico:
+No presenta problemas de sales.
+3. % CaCO, :
+• Dato según análisis: 0%
+• Rango para café:
+< 2% (Anexo Tabla N°I)
+• Diagnóstico:
+Se trata de un suelo sin presencia de carbonatos
+porcondiciones de acidez y humedad.
+4. Materia Orgánica (%)
+• Dato según análisis: 3.0%
+• Rango para café:
+> 4% ( Anexo Tabla N° I)
+• Diagnóstico:
+Se trata de un suelo con bajo contenido de materia
+orgánica.
+• Recomendaciones: Incorporación de Compost, siembra de coberturas, etc.
+5. Suma de Cationes (SC) - (CIC efectiva)
+• Dato del análisis:
+11.0l meq/100 g
+• Rango para café:
+> 12 meq/100g (Anexo Tabla N°|)
+• Diagnóstico:
+Suelo de baja fertilidad
+o Recomendación:
+Aplicación de materia orgánica Descompuesta
+(Compost, Humus, etc).
+6. Porcentaje de Bases Cambiables y porcentaje de Acidez Cambiable
+• Datos según Análisis:
+o Suma de Bases Cambiables: [ (Ca+Mg+Na+K) = 9.91 meq/ 100g
+• Suma de Acidez Cambiable: [ (Al + H)= 1.10 meq/ 100g
+• Cálculo del % de Bases cambiables
+Solución:
+- Considerar la Suma de Cationes como 100%
+% Sat. Bases = Suma Bases Cambiables x 100 % / Suma de Cationes
+9.91 meq/100 g x 100 %
+% Sat. Bases
+---- = 90%
+11.0l meq/100g
+• Rango para el café: > 70% (Anexo Tabla N°!)
+• Diagnóstico:
+Buen nivel de bases, no habrá problemas con Al.
+• Cálculo del % de Acidez Cambiable (% Al +H).
+Solución:
+•- Considerar la Suma de Cationes como 100%
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+13
+% Ac. Cambiable = Suma Acidez Cambiable x 100 % / Suma de Cationes
+1.10 meq/100 g x 100 %
+% Sat. Acidez = ----
+-_-- = 10%
+11.0l meq/100g
+Rango para el café: < 30% Aluminio
+• Diagnóstico:
+No existe problemas por toxicidad de Al.
+d.2.3 Determinación de elementos.
+Para calcular la cantidad de elementos mayores y menores existente en el suelo, se debe
+determinar el PESO DE LA CAPA ARABLE (PCA), para ello se debe tener en cuenta:
+I) Area del terreno:
+Se considera I ha ó 10,000 m
+2) Densidad aparente del suelo (Está en función a la clase textural)
+Dato de Análisis:
+Franco Arcilloso
+Densidad Aparente:
+1.35 t/m' (Anexo Tabla N°2)
+3) Profundidad:
+(Se expresa en metros).
+Profundidad de muestreo: 15 cm = 0.15 m
+Fórmula:
+PCA = Area (m?) x Densidad Aparente (t/m') x Profundidad (m)
+Solución
+PCA = 10,000 m' x 1.35 t/m' x 0.15 m = 2,025 t
+Una vez obtenida el Peso de Capa Arable, procedemos a realizar la determinación
+de las cantidades por hectárea de cada uno de los elementos analizados.
+d.2.3. I Elementos Mayores.
+• Nitrógeno (N):
+La obtención de Nitrógeno en el suelo se realiza a partir del % de Materia orgánica.
+Dato del Análisis:
+3.0% de MO.
+Peso de Capa Arable:
+2,025 t.
+Altitud de la parcela:
+750 msnm
+
+===== PÁGINA 8 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+14
+Procedimiento:
+1) Hallar cantidad de materia orgánica en el suelo:
+Del total del Peso de la Capa Arable el 3.0% es materia orgánica
+Fórmula
+Cantidad MO = Peso Capa Arable x % MO
+Solución
+Cantidad MO = 2,025 t x 3.0 % MO = 60.75 t
+2) Transformación de materia orgánica a Nitrógeno Orgánico (5% del total)
+Fórmula
+N orgánico (t) = MO (t) x Factor de transformación (5%) MO
+Solución
+N orgánico (t) = 60.75 t x 5% = 3.04 t
+3) Transformación del N orgánico a N mineralizado/ha/año (En función de la zona
+donde se desarrolla el cultivo, clima (T°, Hº, etc) a mayor altitud < Tasa de
+mineralización)
+Zona según análisis:
+La Florida -Chanchamayo
+Altitud:
+750 msnm.
+Tasa de Mineralización: 2 - 3% (Anexo Tabla Nº3)
+Fórmula
+N mineralizado/ha/año = N orgánico (t) x Tasa de mineralización
+Solución
+N mineralizado/ha/año = 3.04 t x 3% = 0.0912 t ó 91.2
+kg
+4) Determinación del N disponible en el suelo:
+La disponibilidad de N para la planta, estará en función al manejo que se brinde al
+predio y la incidencia del clima. Se considera de un 30 a 40% de N disponible. Para
+este caso tomaremos el dato mínimo, por el clima (alta pluviosidad).
+Fórmula
+N disponible/ha = N mineralizado (kg) x % de disponibilidad
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+15
+Solución
+Conclusión:
+N disponible/ha = 91.2 kg x 30% = 27.36 kg
+EL suelo cuenta con 27.36 kg de N disponible
+• Fósforo (P)
+Dato del análisis :
+10.5 ppm
+Peso de la capa Arable: 2, 025 t
+Transformar los datos del análisis, expresados en ppm de P elemental a kg/
+ha de anhídrido fosfórico (P,°s)
+Procedimiento:
+1) Cantidad de P en kg/ha
+I ppm de P
+= Img de P en un kilo de suelo ó Ig de P en 0l t de suelo
+Fórmula
+Fósforo(P) g/t x Peso de Capa Arable(PCA)t.
+P en kg/ha - --
+1000
+Solución
+10.5 g/t x 2,025 t
+P en kg/Ha = -
+= 21.26 kg
+1000
+2) Convertir de P elemental a anhídrido fosfórico (P,Os)
+Para este caso se tendrá en cuenta los pesos moleculares de P y Oxígeno.
+Peso Molecular:
+Fósforo (P):
+Oxígeno (O):
+P;:
+31
+16
+142 (Sumatoria de pesos moleculares)
+62 (P x 2)
+80
+(0 x 5)
+Se realiza regla de tres simple.
+En 142 kg de P,°,
+X kg de P,®
+--existe-
+-será en-.
+62 kg de P
+21.26 kg de P
+
+===== PÁGINA 9 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+16
+Solución
+142 kg x 21. 26 kg
+P,Og en kg/ha = •
+= 48.69
+62 kg
+3) Fósforo disponible:
+Para determinar el P,, disponible, se utiliza el % de disponibilidad y asimilación
+por efecto del pH del suelo (20%) (Anexo Tabla N°4)
+Fórmula
+P,°, disponible en kg/ha = P,O, en el suelo (kg) x % de disponibilidad
+Solución
+P,°, disponible en kg/ha = 48.69 kg x 20% = 9.738
+Conclusión:
+El suelo cuenta con 9.738 kg. de P,, disponible.
+o Potasio (K)
+Dato del análisis:
+Peso de la capa Arable:
+210 ppm
+2, 025 t
+Transformar los datos del análisis de ppm de K elemental a kg/ha de Potasa u
+Óxido de Potasio (KO)
+Procedimiento:
+1) Cantidad de K en kg/ha
+1 ppm de K = Img de K en un kilo de suelo ó Ig de K en 0I t de suelo
+Fórmula
+Potasio (K) g/t x Peso de Capa Arable(PCA) t
+K en kg/ha = ---
+1000
+Solución
+210 g/t x 2,025 t
+K en kg/ha = --
+-- = 425.25
+1000
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+2) Convertir de K elemental a Potasa u óxido de Potasio (K,O )
+Para este caso se tendrá en cuenta los pesos moleculares de K y Oxígeno.
+Peso Molecular:
+Potasio (K):
+Oxígeno (O):
+K,O:
+K, :
+0:
+39
+16
+94 (Sumatoria de pesos moleculares)
+78 (K x 2)
+16
+Se aplica regla de tres simple.
+En 94 kg de K,O
+X kg de K,O -
+-- existe
+será en-
+78 kg de K
+425.25 kg de K
+Solución
+94 kg x 425.25 kg.
+x= --
+= 512.48 kg K,O por ha
+78 kg
+3) Potasio disponible:
+Para determinar el K,O disponible y asimilable, se utiliza el porcentaje indicado en
+el Anexo Tabla N° 4, siendo el 40%.
+Fórmula
+K, O disponible/ha = K,O en el suelo (kg) x % de disponibilidad
+Solución
+K,O disponible/ha = 512.48 kg x 40% = 204.99 kg
+Conclusión:
+El suelo cuenta con 204.99 kg de K, O disponible
+d.2.3.2 Elementos secundarios (Ca y Mg) y relaciones catiónicas ideales
+I) Determinar las relaciones catiónicas actuales de los elementos.
+a) Datos de los análisis:
+Ca 2+:
+Mg2+:
+7.17 meq/ 100g
+1.9 meq/ 100g
+K +:
+0.48 meq/ 100g
+
+===== PÁGINA 10 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+18
+b) Cálculo de las relaciones catiónicas actuales:
+Relación Ca/Mg
+Relación Ca/K
+Relación Mg/K
+Relación K/Mg
+=
+=
+=
+=
+7.17/ 1.9
+7.17/ 0.48
+1.9 / 0.48
+0.48 / 1.90
+=
+3.77
+14.93
+3.96
+0.252
+c) Comparar los datos actuales con los rangos ideales ( Ver Anexo Tabla N° 5)
+Relación
+Ca/Mg
+Ca/ K
+Mg/K
+K/Mg
+Rango Idea!*
+5 - 8
+14 - 16
+1.8 - 2.5
+0.2 - 0.3
+Relación actual
+3.77
+14.93
+3.96
+0.252
+Diagnóstico
+Bajo en Ca
+Normal
+Alto en Mg
+Normal
+Conclusión:
+• Al realizar las comparaciones de las relaciones catiónicas actuales e ideales, podemos
+deducir que existe deficiencia de Calcio por existir una baja relación de Ca/Mg. En
+el caso de Magnesio y Potasio podemos deducir que existe disponibilidad de estos
+elementos para la planta.
+2) Determinación de la cantidad de Calcio en el suelo.
+a) Datos obtenidos:
+Relación actual Ca/Mg.:
+Rango óptimo relación Ca/Mg:
+Ca en meq/ 100g según análisis:
+3.77
+> 5
+7.17 meq/ 100g
+b) Aplicar regla de tres simple para determinar la cantidad de calcio que debe
+existir en el rango óptimo.
+Con 7.17 meq de Ca
+X meq de Ca
+-la relación Ca/Mg es
+- 3.77
+-se obtendrá la relación-
+5.0
+Solución
+x=
+7.17 meq
+× 5.0
+= 9.5l meq Ca
+3.77
+Nota:
+Cantidad existente de meq de Ca en el suelo según análisis = 7.17 meq
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+19
+c) Determinar la cantidad de Ca a aplicar.
+Se realiza por diferencia:
+Cantidad de Ca a aplicar = meq de Ca rango óptimo - meq de Ca actual
+Solución
+Cantidad de Ca a aplicar = 9.5l meq - 7.17 meq = 2.34 meq/100 g
+d) Determinar la cantidad de CaO a aplicar para el rango óptimo.
+Datos a tener en cuenta:
+o Peso Moleculares :
+o Calcio:
+• Oxígeno:
+• Valencia calcio :
+40
+16
+2
+Nota: Transformar meq de Ca a g de Ca/ 100g de suelo
+1) Hallar equivalente-gramo de Calcio.
+Fórmula
+Equivalente-g de Ca = Peso Molecular Ca / Valencia de Ca
+Solución
+Equivalente-g de Ca = 40 g/ 2 = 20 g
+2) Hallar peso miliequivalente (meq) de Calcio
+Fórmula
+Peso meq- Ca - Equivalente g Ca / 1000
+Solución
+Peso meq- Ca = 20 g / 1000
+= 0.02 g de Ca
+
+===== PÁGINA 11 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+20
+3) Hallar gramos de Ca en 100 g de suelo
+Fórmula
+g de Ca/ 100 g de suelo - meq Ca a aplicar x Peso meq de Ca
+Solución
+g de Ca/ 100 g de suelo = 2.34 meq Ca x 0.02 g Ca = 0.0468
+4) Hallar kilogramos de Ca / ha
+• Peso de Capa Arable: 2025 t
+Fórmula
+kg/ha de Ca =
+g de Ca x Peso de Capa Arable
+00.
+Solución
+0.0468 x 2025
+kg/ha de Ca =
+× 1000 = 947.7
+100
+5) Transformar el Ca a CaO
+Pesos Moleculares
+CaO
+Ca
+56 (Sumatoria de pesos moleculares)
+40
+16
+Aplicar regla de tres simple
+Fórmula
+Si 56 kg de CaO
+X kg de CaO
+equivale a.
+-será -
+40 kg de Ca
+kg/ha de Ca
+Solución
+Si
+56 kg de CaO
+X kg de CaO
+X
+- equivale a
+-será
+= 1,326.78 kg de CaO
+40 kg de Ca
+947.7 kg de Ca
+Nota : Área efectiva a fertilizar con CaO = 10% del área total (localizado)
+Cantidad de CaO = 1,326.78 x 10% = 132. 67 kg/ha
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+21
+d. 2.3.3 Elementos menores (B, Cu, Zn, Mn, Fe)
+I) Determinación de Boro (B) en el suelo
+Dato según análisis: 0.7 ppm
+Rango para café:
+> 0.40 ppm (Anexo Tabla N° 10)
+Diagnóstico:
+Se trata de un suelo que presenta buena provisión
+de B en el suelo, su disponibilidad puede verse
+influida por el pH, materia orgánica, etc
+• Recomendaciones: Incorporación de Compost, siembra de coberturas, etc.
+2) Determinación de Cobre (Cu) en el suelo
+Dato según análisis: 8.0 ppm
+Rango para cafe:
+> 0.60 ppm (Anexo Tabla N° 10)
+Diagnóstico:
+Se trata de un suelo que presenta buena provisión de
+Cu, su disponibilidad puede verse influida por el pH,
+materia orgánica, etc.
+• Recomendaciones: Incorporación de Compost, siembra de coberturas, etc.
+3) Determinación de Zinc (Zn) en el suelo
+• Dato según análisis: 3.2 ppm
+Rango para café:
+> 4 ppm (Anexo Tabla N° 10)
+• Diagnóstico:
+Se trata de un suelo que presenta deficiencia de Zn, el
+cual deberá ser corregido.
+• Recomendaciones: Aplicación de 1.5 kg de ZnSO, de acuerdo al
+rendimiento propuesto (Anexo Tabla N° 11)
+4) Determinación de Manganeso (Mn) en el suelo
+Dato según análisis: 47.8 ppm
+• Rango para café:
+> 4 ppm (Anexo Tabla N° 10)
+• Diagnóstico:
+Se trata de un suelo que no presenta deficiencia de
+este elemento.
+• Recomendaciones: Para mayor disponibilidad, incorporar Materia Orgánica.
+5) Determinación de Fierro (Fe) en el suelo
+Dato según análisis: 136.9 ppm
+Rango para café:
+> 30 ppm (Anexo Tabla N° 10)
+• Diagnóstico:
+Se trata de un suelo que no presenta deficiencia de este
+elemento.
+• Recomendaciones: Aplicación de enmiendas, materia orgánica, etc
+
+===== PÁGINA 12 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+22
+d.3 Determinación de los elementos a aplicar según análisis de
+suelos,
+extracción de nutrientes por el cultivo y meta de rendimiento.
+Extracción de macronutrientes / 20 qq café
+Procedencia
+Extracción del cultivo (20qq)
+Suelo (Según análisis)
+Cantidad a aplicar
+N
+kg/ha
+112
+27.36
+84.64
+P,0S
+kg/ha
+18
+9.73
+8.26
+(Anexo, Tabla N° I1)
+K,O
+kg/ha
+125
+204.99
+Nada
+CaO
+kg/ha
+Relación Ca/Mg 11.3
+Relación 7.17
+132.68
+Este sería el resultado si el fertilizante fuese 100% eficiente y eso no es del todo cierto,
+los fertilizantes presenta un % de eficiencia de uso el cual se detalla a continuación:
+Eficiencia de uso del fertilizante
+Fertilizantes nitrogenados:
+Fertilizantes fosfatados:
+Fertilizantes potásicos:
+Enmiendas cálcicas :
+(Anexo Tabla N° 7)
+60%
+25%
+70%
+70%
+Teniendo en cuenta el % de eficiencia de los fertilizantes se realiza los siguientes
+cálculos:
+Se realiza una regla de tres simple:
+Caso N: Solución
+Si 84.64 kg de N
+X kg de N
+-- equivale a ----.
+--será
+X = 141.07 kg de N
+60%
+100%
+Caso P,O: Solución
+Si 8.26 kg de P,Os
+X kg de P,0g
+-- equivale a
+•será
+= 33.04 kg de P,°§
+25%
+100%
+Caso Ca: Solución
+Si 132.68 kg de CaO --.
+X kg de CaO
+-- equivale a
+será
+X = 189.54 kg de CaO
+70%
+100%
+En el caso da Putasio no es necesario, existe suficiente en el suelo, por lo tanto no se
+va ha realizar aplicación potásica.
+Finalmente se obtiene la aplicación real de unidad fertilizante/ha para producir 20 qq
+de café:
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+Macronutrientes
+Parámetro
+A. - Por aplicar (según análisis)
+B.- Eficiencia de uso del fertilizante
+C.-Aplicación real a realizar (A x 100 / B)
+N
+kg/ha
+84.64
+60%
+141.07
+P,Os
+kg/ha
+8.262
+25%
+33.048
+KO
+kg/ha
+Nada
+70%
+Nada
+Micronutrientes (Anexo Tabla N°| |)
+Procedencia
+Вого
+Cobre
+Zinc
+Manganeso
+A. Extracción del
+cultivo para 20 qq
+B. Cantidad presente
+en el suelo (ppm)
+20 kg de
+ulexita
+1.5 kg de
+CuSO,
+1.5 kg de
+ZnSO,
+1.5 kg de
+MnSO
+0.7 ppm
+8.0 ppm
+3.2 ppm
+47.8 ppm
+C.- Rango óptimo
+> 0.4 ppm.
+> 0.7 ppm.
+> 4 ppm
+> 4 ppm
+Determinación:
+Si B > C: no se aplica A
+Si B < C: se aplica A
+Compuesto a aplicar
+al suelo
+B > C
+No aplicar A
+B > C
+No Aplicar A
+B < C
+Aplicar A
+B > (
+No aplicar A
+Nada
+Nada
+1.5 kg ZnSO,
+Nada
+23
+CaO
+kg/ha
+132.68
+70%
+189.54
+Fierro
+1.5 kg de
+FeSO,
+136.9 ppm
+> 30 ppm
+B > C
+No Aplicar A
+Nada
+El Zinc existente en el suelo es 3.2 ppm (B), el rango óptimo debe ser > 4 ppm, (C).
+se puede notar que la cantidad en el suelo es menor que el valor recomendado. Por lo
+tanto se aplicará el compuesto que requiere para producir 20 qq de café (Ver anexo
+Tabla N° 11) que es 1.5 kg de ZnSO, (A)
+En caso de que la cantidad de elemento existente es mayor que la recomendada, no
+d.4. CONCLUSIONES DEL ANALISIS DE SUELOS
+Podemos indicar de los resultados obtenidos del análisis de suelo lo siguiente:
+• Se trata de un suelo franco arcilloso, con propiedades físicas adecuadas para el
+cultivo de café, sin embargo a nivel de propiedades químicas presenta ciertas
+limitaciones como pH: 4.6, rango límite de tolerancia para café, el que puede
+ocasionar ciertos problemas de disponibilidad de nutrientes, para ello se
+recomienda aplicación de materia orgánica y aplicación de enmiendas.
+Para producir 20 qq de café, la cantidad existente de N, P, Ca y microelementos
+a excepción del Potasio y Boro, presenta cantidades menores a la requerida
+
+===== PÁGINA 13 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+24
+para la meta de producción, lo cual es necesario complementar con fertilizantes.
+Las cantidades de unidad fertilizante requeridas serán las siguientes: N =
+141.07 kg/ha, P,°,= 33.048 kg/ha, CaO = 189.54 kg/ha, 1.5 kg/ha de ZnSO,,
+respectivamente.
+E. FERTILIZACION Y FERTILIZANTES
+• FERTILIZACION.-
+La fertilización tiene la finalidad de mantener o incrementar la fertilidad de un suelo,
+es la aportación de productos llamados fertilizantes que suministran elementos
+nutritivos disponibles para las plantas en un plazo más o menos corto.
+• FERTILIZANTES.-
+Son sustancias que contienen una cantidad apreciable de elementos nutritivos en
+forma asimilable por las plantas. De acuerdo a su origen pueden ser orgánicos
+obtenidos mediante procesos químicos)
+Pueden ser simples (contienen sólo un elemento nutritivo) Ej: Urea y compuestos
+(Tienen más de un elemento) Ej: Sulpomag.
+Un fertilizante presenta las siguientes características:
+• Unidad fertilizante.-
+Viene a ser la expresión del contenido de elementos nutritivos de un abono o
+fertilizante, se expresa de la siguiente forma:
+Ej:
+La unidad fertilizante del nitrógeno es un kg de N
+La unidad fertilizante del fósforo es un kg de anhídrido fosfórico (P,Os), etc.
+(Ver Anexo Tabla N°8)
+• Riqueza del fertilizante.-
+Indica los kilogramos de unidades fertilizantes contenidas en 100 kg. de abono.
+( Ver Anexo Tabla N° 9 A, y 9 B)
+La Urea presenta una riqueza de:
+46 % N
+El Nitrato de Amonio presenta una riqueza de:
+33% N
+La Roca Fosfórica presenta una riqueza de:
+30 % P,°s
+e. I Determinación de las cantidades de fertilizantes a aplicar
+Una vez determinada la cantidad de unidades fertilizantes para complementar el
+requerimiento del cultivo según la meta de producción proyectada, se procederá
+a determinar la cantidad de fertilizante a aplicar, la que estará en función al poder
+adquisitivo del agricultor, sistema de producción, etc.
+A modo de ensayo vamos a desarrollar 2 ejercicios.
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+25
+e. I.l) Ejercicio 01.-
+Al realizar la Interpretación de un análisis de suelos de un cafetal de Chanchamayo, se
+determinó las unidades fertilizantes a aplicar, en macro y micronutrientes, siendo las
+cantidades (kg/ha) las siguientes:
+Resultados de los análisis:
+Macronutrientes
+N kg/ha
+P,°, kg/ha
+K,O kg/ha
+CaO kg/ha
+Aplicación a realizar /ha
+141.07
+33.048
+Nada
+189.54
+Micronutrientes
+Aplicación a realizar / ha
+kg/ha
+Nada
+Cu
+kg/ha
+Nada
+Zni
+kg/ha
+1,5
+(ZnSO,)
+Mo
+kg/ha
+Nada
+Fe
+kg/ha
+Nada
+Para realizar la fertilización, se cuenta con los siguientes fertilizantes: Urea (46%
+N), Superfosfato triple de calcio (46% P,°,), Cloruro de potasio (60% K,O) y Cal
+agrícola (56% CaO).
+Determinar:
+• Cantidad de cada fertilizante en kilos/ha, y sacos /ha para producir 20 qq/ha de
+café.
+• Realizar el programa de fertilización.
+1) Necesidad de fertilizar/ha:
+141. 07 kg N
+- 33.048 kg de P,°s - 0 Kg de K,O - 189.54 kg de CaO
+2) Procedimiento:
+Fertilizante:
+Significado 46%:
+141.07 kg de N
+Urea 46% N
+100 kg de urea contienen 46 kg N
+Fórmula
+Si 100 kg de Urea -
+X kg de Urea -
+-- equivale a -
+-será -.
+-- 46 kg de N
+- kg/ha de N
+Solución
+100 x 141.07
+kg de Urea por ha =
+= 306.67
+46
+
+===== PÁGINA 14 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+• 26
+• Caso P:
+Cantidad a fertilizar:
+Fértilizante:
+Significado 46%:
+33.048 kg. P,0g
+Super fosfato triple de Ca (SFT) = 46% P,°s
+100 kg de SFT contienen 46 kg de P,°g
+Fórmula
+Cada 100 kg de SFT
+X kg de SFT
+- equivale a
+- será
+46 kg. P,O
+Cantidad P,°, a fertilizar/ha
+Solución
+100 kg x 33.048 kg
+kg SFT /ha =
+-- = 71.84
+46 kg
+o Caso K: No requiere fertilización según resultados.
+• Caso Ca:
+Cantidad a fertilizar:
+Fertilizante:
+Significado 56%:
+189.54 kg CaO
+Cal Agrícola = 56% CaO
+100 kg de Cal Agrícola contienen 56 kg de
+CaO (si es 100% puro)
+Fórmula
+Cada 100 kg de Cal Agrícola -
+X kg de Cal agrícola
+- equivale a
+- será -
+56 kg CaO
+-Cantidad CaO a fertilizar/ha
+Solución
+100 kg
+X
+189.54 kg
+kg Cal Agrícola /ha =
+---- = 338.46
+56 kg
+Nota: La cantidad de cal agrícola puede incrementarse porque estará en función del
+nivel pureza de la enmienda.
+3) Conclusiones:
+Cantidad de fertilizante a utilizar para cubrir las necesidades requeridas para producir
+20 qq de café:
+Producto
+Urea:
+SFT:
+KCI:
+Cal Agrícola:
+Sulfato de Zn:
+Cantidad
+306. 67 kg/ha
+71.84 kg/ha
+0.0
+kg/ha
+338.46 kg/ha
+1.5
+kg/ha
+En sacos (dividir kilos/ 50)
+6.13 sacos
+1.44 sacos
+-----
+6.76 sacos
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+27
+4) Programa de fertilización :
+Los fraccionamientos se realizan en función a la etapa fenológica de la planta, de la
+movilidad del elemento, clima, etc.
+a) Fraccionamiento y etapa de aplicación
+• Nitrógeno:
+1/3 al inicio de la floración, 1/3 al inicio del llenado de grano,
+1/3 al inicio de la Maduración
+• Fósforo:
+• CaO:
+• Micronutrientes:
+Todo al inicio de la floración
+Todo al inicio de la floración
+Todo al inicio de la floración
+Etapas de la
+planta
+Al inicio de la
+Floración
+Al inicio del
+Llenado de
+grano
+Al inicio de la
+Maduración
+N
+P,Os
+CaO
+Cu
+Zn.
+Mn
+Fe
+33.3%
+100%
+33.3%
+100%
+100%
+100%
+100%
+100%
+100%
+33.3%
+33.3%
+33.3%
+33.3%
+b) Cantidad fraccionada / fertilizante
+Producto
+Kilos
+# de Fracciones
+Cantidad (kilos /
+# fracciones)
+Urea:
+SFT:
+Cal Agrícola:
+Sulfato de Zn:
+306.67 kg/ha
+71.84 kg/ha
+338.46 kg/ha
+1.5
+kg/ha
+3
+102.2
+71.84
+338.46
+1.5
+Etapas
+de la
+planta
+Urea
+SFT
+KCI
+kg/ha
+kg/ha
+kg/ha
+Cal
+Agrícola
+kg/ha
+Ulexita
+CuSO
+Zn SO
+Mn SO
+Fe SO,
+kg/ha
+kg/ha
+kg/ha
+kg/ha
+kg/ha
+Al inicio de
+la floración
+Al inicio del
+llenado de
+grano
+Al inicio
+de la
+Maduración
+102.2
+71.84
+338.46
+0
+1.5
+102.2
+0
+102.2
+
+===== PÁGINA 15 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+28
+e. 1.2) Ejercicio 02.-
+Al realizar la Interpretación de un análisis de suelos de un cafetal de Chanchamayo,
+se determinó las unidades fertilizantes a aplicar, en macro y micronutrientes, siendo
+cantidades (kg/ha) las siguientes:
+Macronutrientes
+N kg/ha
+P,°, kg/ha
+K0 kg/ha
+CaO kg/ha
+Aplicación a realizar /ha
+141.07
+33.048
+Nada
+189.54
+Micronutrientes
+Aplicación a realizar / ha
+B
+kg/ha
+Nada
+Cu
+kg/ha
+Nada
+Zn
+kg/ha
+1.5 kg ZnSO,
+Mn kg
+ha
+Nada
+Fe
+kg/ha
+Nada
+Para realizar la fertilización se cuenta con los siguientes fertilizantes: Guano de Isla
+(13% N - 12% P, °s - 2.5 % K,O - 11% CaO), Urea (46% N) y Cal agrícola (56%
+CaO)
+Determinar:
+o Cantidad de cada fertilizante en kg/ha, y sacos /ha para producir 20 qq de café.
+o Realizar el programa de fertilización.
+I) Datos:
+Necesidad de fertilizar/ha:
+141.07 kg N - 33.048 kg de P,Os - 0 kg de K,O - 189.54 kg de CaO
+2) Procedimiento.
+En este caso tenemos un fertilizante orgánico compuesto llamado Guano de isla, el
+cual tiene una riqueza de 13% N - 12% P,05 - 2.5 %K, O - 11% CaO
+A) Primer paso:
+Se debe empezar con la riqueza de uno de los elementos del fertilizante, que cubra
+en su totalidad la necesidad del elemento a fertilizar, sin aumentar las cantidades en
+los otros elementos requeridos. Hacer lo siguiente:
+Se toma la necesidad menor (₽):
+Cantidad a fertilizar:
+Fertilizante:
+Significado 12%:
+33.048 kg de P,Og
+Guano de Isla 12% P,°g
+100 kg de Guano de Isla contienen 12 kg de P,°$
+Cada 100 kg de Guano de Isla equivale a --- 12 kg P,O
+X kg de Guano de Isla
+tE será.
+-- Cantidad P,O, a fertilizar/ha
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+29
+100 kg x 33.048 kg
+X kg Guano de Isla /ha =
+275.4
+12 kg
+Con 275.4 kg de Guano de Isla, se ha cubierto las necesidades de P para producir 20
+qq de café.
+B) Segundo Paso:
+Al aplicar 275. 4 kg de Guano de Isla, también se está incorporando otros elementos
+como son N, K,O y CaO.
+Entonces, como siguiente paso se debe determinar la cantidad de cada elemento
+contenido en 275.4 kg de Guano de isla.
+1) Cantidad de N en 275.4 kg de Guano de Isla, usado para cubrir las necesidades
+de P
+Fertilizante:
+Significado 13%:
+Guano de Isla = 13% N
+100 kg de Guano de Isla contienen 13 kg de N
+Fórmula
+Cada 100 kg de Guano de Isla
+kg de Guano de Isla para P
+- equivale a --
+-equivale a--
+- 13 kg N
+X Cantidad N existente
+Solución
+13 kg x 275.4 kg
+kg N en el Guano de Isla
+=
+35.8
+100
+2) Cantidad de K,O en 275.4 kg de Guano de Isla, usado para cubrir las necesidades
+de P.
+Fertilizante:
+Significado 2.5%:
+Guano de Isla
+= 2.5% KO
+100 kg de Guano de Isla contienen 2.5 kg de K,O
+Fórmula
+Cada 100 kg de Guano de Isla
+kg de Guano de Isla para P
+-- equivale a -
+-- equivale a --
+2.5 kg KO
+- X Cantidad K,O existente
+Solución
+2.5 kg x 275.4 kg
+kg K,O en el Guano de Isla
+= 6.89
+100
+
+===== PÁGINA 16 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+30
+3) Cantidad de CaO en 275.4 kg de Guano de isla usado para cubrir las necesidades
+Fertilizante:
+Significado 11%:
+Guano de Isla
+= 11% CaO
+100 kg de Guano de Isla contienen 1 1 kg de CaO
+Fórmula
+Cada 100 kg de Guano de Isla -...-- equivale a -
+kg de Guano de Isla para P --- equivale a --- X Cantidad CaO existente
+Solución
+kg CaO en Guano de Isla =
+11 kg x 275.4 kg
+------- = 30.29
+100
+4) Cantidad aportada en elementos por 275.4 kg. de Guano de Isla aplicada para
+cubrir las necesidades de P:
+5) Determinar la cantidad de los elementos restantes, para complementar con los
+otros fertilizantes
+Parámetro
+kg/ha
+N
+A. - Cantidad a fertilizar
+141.07
+B. - Cantidad aportada por el
+35.8
+guano de Isla ( 275.4 kg)
+33.048
+33.048
+6.89
+Falta fertilizar (A- B)
+105.27
+6) Completando la fertilización:
+• Caso N:
+Falta fertilizar:
+105.27 kg N
+Fertilizante:
+Urea 46% N
+Significado 46%: 100 kg de Urea contienen 46 kg de N
+Fórmula
+CaO
+189.54
+30.29
+159.25
+Cada 100 kg de Urea
+X kg. de Úrea -
+-equivale a
+-equivale a-
+- 46 kg. N
+Falta fertilizarN
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+31
+Solución
+100 kg
+X
+105.27 kg
+kg de Urea
+= 228.8
+46 kg
+o Caso CaO:
+Falta fertilizar: 159.25 kg CaO
+Fertilizante:
+Cal Agrícola 56% CaO
+Significado 56%: 100 kg de Cal Agrícola contienen 56 kg de CaO
+Fórmula
+Cada 100 kg de Cal Agrícola -
+X kg de Cal Agrícola
+- equivale a
+equivale a-
+56 kg Cao
+- Falta fertilizar CaO
+Solución
+100 kg
+x 159.25 kg
+kg de Cal Agrícola
+=
+= 284.38 kg
+56 kg
+Cantidad de fertilizante a utilizar para cubrir las necesidades requeridas para producir
+20 qq de café:
+Producto
+Guano de Isla:
+Urea:
+Cal Agrícola:
+Sulfato de Zn:
+Cantidad
+275.4
+228.8
+284.38
+1.5
+kg/ha
+kg/ha
+kg/ha
+kg/ha
+En sacos (dividir kilos/ 50)
+5.50 sacos
+4.58 sacos
+5.69 sacos
+PROGRAMA DE FERTILIZACION:
+Los fraccionamientos se realizan en función a las necesidades de la planta, de la
+movilidad del elemento, clima, etc.
+Fraccionamiento y etapa de aplicación
+a) Forma de aplicación
+• Nitrógeno:
+• Fósforo:
+o CaO:
+• Micronutrientes:
+1/3 al inicio de la floración, 1/3 al inicio del llenado de
+grano, 1/3 al inicio de la Maduración
+Todo al inicio de la floración
+Todo al inicio de la floración
+Todo al inicio de la floración
+La dosis para 20 qq de café:
+141. 07 kg N - 33.048 kg de P,O, - 0 kg de K,O - 189.54 kg de CaO
+
+===== PÁGINA 17 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+32
+Etapas de la
+N
+planta
+Al inicio de
+la Floración
+33.3%
+Al inicio del
+llenado de
+33.3%
+grano
+Al inicio
+de la
+33.3%
+maduración
+P,°s
+4,0
+CaO
+B
+Cu
+Zn
+Mn
+Fe
+100%
+33.3%
+100%
+100%
+100%
+100%
+100%
+100%
+33.3%
+33.3%
+Producto
+Kilos
+# de Fracciones
+Cantidad (kilos /
+# fracciones)
+Guano de Isla:
+Urea:
+Urea:
+Cal Agrícola:
+Sulfato de Zn:
+275.4 kg/ha
+24.3 kg/ha
+204.5 kg/ha
+284.4 kg/ha
+1.5
+kg/ha
+275.4
+24.3
+102.3
+284.4
+1.5
+Aplicación de fertilizante.
+Etapas de la
+planta
+Guano
+de Isla
+(kg/ha)
+Urea
+kg/ha
+KCI
+kg/ha
+Cal
+Agrícola
+kg/ha
+Ulexita
+kg/ha
+Sulfato
+de Cu
+kg/ha
+Sulfato
+de Zn
+kg/ha
+Sulfato
+de Mn
+kg/ha
+Sulfato
+de Fe
+kg/ha
+Al inicio de
+la Floración
+275.4
+24.3
+0
+284.38
+1.5
+0
+Al inicio del
+llenado de
+grano
+102.3
+0
+Al inicio
+de la
+Maduración
+102.3
+Para el caso de plantaciones nuevas, tener en consideración que los niveles de
+fósforo y nitrógeno en los primeros 18 a 20 meses debe encontrarse en niveles
+medios a altos, porque tiene influencia directa en el crecimiento y desarrollo
+radicular de la planta. Las dosis y cantidades a aplicar estarán en función al tipo
+de cultivo, sistema de producción y densidad de siembra.
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+33
+F. ANEXOS:
+Tabla N° 01: Características Ideales para el cultivo de café
+Propiedades
+Rango
+Textura
+Profundidad Efectiva
+pH
+Sat. Acidez ( % Sat. Al)
+Al meq/ 100g
+% Materia Orgánica
+CIC efectiva
+% Saturación de bases
+Conductividad Eléctrica (:)
+Conductividad Eléctrica (es)
+% de carbonatos (CO,)
+Fósforo (P) ppm
+Suelos francos, franco arcillosos
+> 45 cm.
+4.5 - 6.5
+10 - 30 %
+< 1.5 meq/ 100 g (según CIC)
+> 4%
+> 12 meq/100 g
+60 - 80 %
+< 1 dS/m
+< 2 dS/m
+< 2%
+> 10 ppm
+(Carvajal 1984; ICAFE, 1998; UNALM- Lab. suelos)
+Tabla N° 02:
+Clases Texturales y Densidades Aparentes
+Textura
+Arenoso
+Franco Arenoso
+Franco
+Franco Arcilloso
+Arcilloso
+(Guerrero, 1998; UNALM-Dpto. Suelos)
+Densidad Aparente (g/ cc ó T/m')
+> 1.7
+1.5 - 1.7
+1.5
+1.3 - 1.4
+1.1 - 1.3
+Tabla N° 03: Tasa de mineralización de la Materia Orgánica
+Zonas
+Costa
+Sierra > 4000 m.s.n.m.
+Sierra < 4000 m.s.n.m.
+Selva > 600 m.s.n.m.
+Selva < 600 m.s.n.m.
+(Dpto. Suelos UNALM)
+Tasa de Mineralización
+1.5 - 2.5 %
+< 1.0 %
+1.0 - 2.0 %
+2.0 - 3%
+> 3.5 %
+
+===== PÁGINA 18 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+34
+Tabla N° 04:
+Porcentaje de disponibilidad y asimilación de nutrientes
+Nutrimento del suelo
+N mineralizado (Proc. Mat.
+Orgánica del suelo)
+Fósforo
+Potasio
+Porcentaje de
+disponibilidad
+30 - 40
+20 - 25
+40 - 50
+(Universidad de Carolina del Norte (1990), Bandy 2004)
+Observaciones
+Influye Clima (alta Pp, T°,
+manejo, erosión, etc)
+Influye el pH < 5.5 precipita
+como P-Al, P-Fe.
+Según CIC
+Tabla N° 05:
+Relaciones de Calcio, Magnesio y Potasio Intercambiable
+Relaciones Catiónicas
+Rango
+Ca / Mg
+5-8
+Ca / K
+14 - 16
+Mg / K
+1.8 - 2.5
+K / Mg
+0.2 - 0.3
+(UNALM-Lab. Suelos)
+Tabla N° 06: Materia Orgánica, Fósforo y Potasio disponible
+Calificativo
+Materia Organica
+P.
+(ppm)
+Bajo
+< 2
+<7
+K,O
+(ppm)
+< 100
+Medio
+2-4
+7-14
+100 - 240
+Alto
+>4
+> 14
+> 240
+(UNALM-Lab. Suelos)
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+35
+Tabla N° 07:
+Eficiencia de Uso de fertilizantes
+Fertilizantes
+Nitrogenados
+Fosfatados
+Potásicos
+Enmiendas cálcicas
+(UNALM-Dpto. Suelos)
+% Eficiencia de Uso
+60%
+25%
+70%
+70%
+Tabla N° 08:
+Unidad fertilizante de los elementos
+Elemento
+Nitrógeno
+Fósforo
+Potasio
+Calcio
+Magnesio
+Azufre
+Hierro
+Manganeso
+Zinc
+Cobre
+Unidad fertilizante
+Nitrógeno
+Anhídrido fosfórico
+Oxido de Potasio
+Óxido de Calcio
+Óxido de Magnesio
+Azufre
+Hierro
+Magnesio
+Zinc
+Cobre
+Fuente: Villagarcía, (1994), Azabache (2003)
+Fórmula
+N
+P,0s
+Ca O
+Mg O
+S
+Fe
+Mn
+Zn
+Cu
+
+===== PÁGINA 19 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+36
+Tabla N° 09:
+Riqueza de los diferentes fertilizantes más usados en el medio.
+Tabla N° 09-A:
+• Minerales u inorgánicos
+% de unidad fertilizante
+21|
+23.5
+33
+46
+Fe
+Nitrogenados
+Sulfato de Amonio
+Nitrato de Amonio
+Urea
+Fosfatados
+Superfosfato simple de calcio
+Superfosfato triple de Calcio
+Potásicos
+Cloruro de Potasio
+Sulfato de Potasio
+Fosfato diamónico
+Fosfatomonoamónico
+Compomaster
+Sulpomag
+Molimax -Café
+Roca Fosfórica
+18
+11
+20
+21
+46
+60
+50
+Compuestos
+46
+52
+22
+7
+20
+31
+0.2
+46
+(Villagarcía, 1994; Azabache, 2003, entidades comerciales)
+11
+3
+0.6
+18
+22
+4
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+Tabla N° 09-B: Fertilizantes Orgánicos, Enmiendas y micronutrientes
+Fertilizante o abono
+% de unidad fertilizante
+N P9, KO CaO M8O S B
+Cu
+Zn
+Mn Fe
+Abonos Orgánicos
+Guano de Isla
+13
+12
+2.5
+11
+Broza del café
+2.5
+0.3
+1.9
+1.9
+0.3
+Estiércol de vacuno
+1.6
+1.2
+1.8
+2.2
+I.1
+Compost (pulpa de café)
+1.7
+0.18
+2
+Enmiendas
+Dolomita
+22
+36.1
+Cal agrícola
+56
+Yeso agrícola
+26
+Micronutrientes
+Sulfato de Cobre
+Sulfato de Zinc
+Ulexita (Boro)
+2
+17
+2
+Manganeso natural
+3.5
+50
+18
+25
+36
+15
+99
+Fuente (Guerrero, 1998; UNALM-Lab. de suelos, Sanchez E.)
+
+===== PÁGINA 20 [OCR] =====
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+38
+Tabla N° 10: Niveles críticos de los elementos menores en el suelo
+Micronutriente.
+Bajo
+ppm
+Medio
+Alto
+Boro
+< 0.3
+0.3 - 0.5
+> 0.5
+Cobre
+< 0.4
+0.4 - 0.8
+> 0.8
+Zinc
+< 4.0
+4.0 - 6.0
+> 6.0
+Manganeso
+< 3.0
+3.0 - 5.0
+> 5.0
+Fierro
+< 30
+30 - 50
+> 50
+Fuente (Malavolta, 1989; Sociedad Colombiana de la Ciencia del Suelo, 1998)
+Tabla N° | 1: Extracción de nutrientes según rendimiento del cultivo de café (qq/ha)
+Nutrientes
+(kg)
+Rendimiento (quintales de Café)
+10 qq 20 qa 30 qg 40 gg.
+50 gg
+60 ga
+N
+56
+112
+168
+224
+280
+336
+P,05
+9
+18
+27
+36
+45
+54
+63
+125
+188
+250
+313
+376
+Sulfato de Cu
+1.5
+1.8
+2.1
+2.3
+2.4
+Sulfato de Fe
+2
+4
+5
+6
+7
+Sulfato de Zinc
+1.5
+1:8
+2.1
+2.3
+2.4
+Sulfato de Manganeso
+1.5
+1.8
+2.1
+2.3
+2.4
+Ulexita (B)
+10
+20
+30
+40
+50
+60
+Fuente (Sanchez, E.2007)
+Interpretación de los Resultados de un Análisis de Suelo para la Producción de Café
+BIBLIOGRAFÍA
+39
+1. AZABACHE, A. 2003, Fertilidad de Suelos para una agricultura
+sustentable, Ira Edición. Huancayo-Perú, 225 p.
+2. CARVAJAL,J. 1984, Cafeto-Cultivo y Fertilización, Instituto Internacional
+de la Potasa, Suiza, 251 p.
+3. GUERRERO, J. 1998.
+Interpretación de Análisis de Suelos y
+Recomendaciones, UNALM-Perú, 13p.
+4. GUERRERO, J. 1993, Abonos Orgánicos. Técnología para el Manejo
+Ecológico del Suelo. RAAA-Lima.Perú 90 p.
+5. INSTITUTO DE LA POTASA Y EL FOSFORO (INPOFOS) 1993,
+Diagnóstico del estado nutricional de los cultivos, Quito-Ecuador. 55p.
+6. MALAVOLTA, E. 1989, Avaliacao de estado nutricional dos plantas:
+Principios e aplicacoes. Asociacao Brasileira para Pesquisa da Potasa e de
+7. SANCHEZ, P., 1981, Suelos del Trópico. Características y Manejo.
+Instituto interamericano de Cooperación para la Agricultura. San José de
+Costa Rica. 634p.
+8. SOCIEDAD COLOMBIANA DE LA CIENCIA DEL SUELO, 2001,
+Fertilidad de Suelos. Diagnóstico y Control. 2da Edición. Bogotá-
+Colombia. 524 p.
+9. VALENCIA, G. 1998,
+Manual de Nutrición y fertilización del Café.
+Instituto de la Potasa y el Fósforo-Quito Ecuador. 61 p.
+10. VILLAGARCIA, S. 1994, Manual de uso de fertilizantes, UNALM. Lima-
+Perú. 113 p.

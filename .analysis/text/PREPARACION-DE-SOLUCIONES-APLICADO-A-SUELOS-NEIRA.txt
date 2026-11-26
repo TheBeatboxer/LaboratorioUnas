@@ -1,0 +1,295 @@
+
+
+===== PÁGINA 1 =====
+ 
+AUTOR: Ing. Gilmer Milton Neira Trujillo 
+CÁLCULOS PARA DETERMINAR LA CANTIDAD DE
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+REACTIVO MERCK   
+ 
+ 
+ 
+ 
+ 
+ 
+= 
+3CdSO4.8H2O 
+MASA MOLAR 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+= 
+769.51 g/mol 
+PESO ATÓMICO DEL Cd 
+ 
+ 
+ 
+ 
+ 
+ 
+= 
+112.414 g 
+PESO DE 3 Cd 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+= 
+337.242 g 
+VOLUMEN DE SOLUCION PATRON DE Cd A PREPARAR  
+ 
+= 
+1 litro 
+CONCENTRACIÓN DE SOLUCION PATRON DE Cd A PREPARAR 
+= 
+250 mg/L 
+ 
+
+
+===== PÁGINA 2 =====
+AHORA 
+ 
+                                                                                                                  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3CdSO4.8H2O ------------------- 3 Cd 
+      769.51 mg  -------------------  337.242 mg    
+   ¿X?         ------------------- 250 mg 
+ 
+              X = 570.44 mg  
+Por lo tanto, se debe pesar 0.57044 g de 
+Sulfato de Cadmio Octahidrato y enrazar 
+con agua destilada a 1 litro, obteniéndose 
+la solución patrón de Cd a 250 ppm. 
+Solución 
+patrón de 
+Cd  
+250 ppm 
+1 litro 
+Verificar la concentración preparada 
+en el Espectrofotómetro de 
+Absorción Atómica 
+
+
+===== PÁGINA 3 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                       
+ 
+       C1.V1 = C2.V2 
+                                250 ppm x V1 = 0.5 ppm x 4500mL 
+                                    V1 = 9 mL 
+Maceta 
+con 4.5 kg 
+de suelo 
+4.5 kg de 
+suelo es 
+4500 g 
+equivalente 
+a 4500 mL 
+                       
+ 
+       C1.V1 = C2.V2 
+250 ppm x V1 = 1 ppm x 4500 mL 
+                                        V1 = 18 mL 
+4.5 kg de 
+suelo es 
+4500 g 
+equivalente 
+a 4500 mL 
+Maceta 
+con 4.5 kg 
+de suelo 
+                       
+ 
+       C1.V1 = C2.V2 
+250 ppm x V1 = 1.5 ppm x 4500 mL 
+                                        V1 = 27 mL 
+4.5 kg de 
+suelo es 
+4500 g 
+equivalente 
+a 4500 mL 
+Maceta 
+con 4.5 kg 
+de suelo 
+Contaminación con 0.5, 1.0 y 1.5 ppm de Cadmio a 
+macetas con 4500 g de suelo 
+3 
+2 
+1 
+
+
+===== PÁGINA 4 =====
+CALCULANDO LA CAPACIDAD DE CAMPO según fórmula de FUENTES (1998) 
+PARA UN SUELO FRANCO ARCILLOSO 
+C.C = 0.48 x % arcilla + 0.162 x % limo + 0.023 x % arena + 2.62.    
+C.C = 0.48 x    33.04     + 0.162 x   27.28  + 0.023 x    39.68    + 2.62                                                                           
+C.C = 15.8592 + 4.41936 + 0.91264 + 2.62 
+C.C = 23.8112 % = 24% 
+Sacamos el 24% de 4500mL = 1080 mL  
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ + 
+                             
+ 
+Maceta con 4.5 kg de suelo 
+con 0.5 ppm de Cd 
+1 
+
+
+===== PÁGINA 5 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ +   
+                                         
+ 
+Maceta con 4.5 kg de suelo 
+con 1.0 ppm de Cd 
+ 
++         
+                               
+ 
+Maceta con 4.5 kg de suelo 
+con 1.5 ppm de Cd 
+2 
+3 
+
+
+===== PÁGINA 6 =====
+ 
+ 
+ 
+ 
+ 
+
+
+########## TEXTO OCR (páginas escaneadas) ##########
+
+===== PÁGINA 6 [OCR] =====
+Textura del suelo
+Arenoso
+Arenoso - franco
+Franco arenoso - limoso
+Franco arenoso + materia
+orgánica
+Franco
+Franco - arcilloso
+Arcilloso
+Arcilloso con buena estructura
+Capacidad del
+campo
+9%
+14%
+23%
+29%
+34%
+30%
+38%
+50%
+Punto de
+marchitamiento
+2%
+4%
+9%
+10%
+12%
+16%
+34%
+30%
+Humedad
+disponible
+7%
+10%
+14%
+19%
+22%
+14%
+14%
+20%

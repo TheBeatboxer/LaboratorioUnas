@@ -1,0 +1,358 @@
+
+
+===== PÁGINA 1 =====
+PROTOCOLO DETALLADO PARA LA DETERMINACIÓN DE CALCIO (Ca) Y 
+MAGNESIO (Mg) EN DOLOMITA 
+Método: Complejometría con EDTA 
+Aplicación: Análisis de cal agrícola dolomítica, roca dolomítica molida y materiales 
+encalantes. 
+Normas de referencia: AOAC, TMECC, MAPA-Brasil, Métodos Oficiales para 
+Fertilizantes y Enmiendas. 
+ 
+1. FUNDAMENTO DEL MÉTODO 
+La dolomita está compuesta principalmente por: 
+𝐶𝑎𝑀𝑔(𝐶𝑂3)2 
+ 
+Para cuantificar el calcio y el magnesio, la muestra se disuelve con ácido 
+clorhídrico, transformando los carbonatos en sales solubles. 
+𝐶𝑎𝐶𝑂3 + 2𝐻𝐶𝑙→𝐶𝑎𝐶𝑙2 + 𝐻2𝑂+ 𝐶𝑂2 
+𝑀𝑔𝐶𝑂3 + 2𝐻𝐶𝑙→𝑀𝑔𝐶𝑙2 + 𝐻2𝑂+ 𝐶𝑂2 
+ 
+Posteriormente se determina: 
+• 
+Calcio + Magnesio (Ca + Mg) mediante valoración con EDTA utilizando negro 
+de eriocromo T. 
+• 
+Calcio (Ca) mediante valoración con EDTA utilizando murexida. 
+El contenido de magnesio se obtiene por diferencia: 
+𝑀𝑔= (𝐶𝑎+ 𝑀𝑔) −𝐶𝑎 
+ 
+2. EQUIPOS Y MATERIALES 
+• 
+Balanza analítica (0.0001 g) 
+• 
+Plancha calefactora 
+• 
+Matraz aforado de 250 mL 
+• 
+Pipetas volumétricas 
+• 
+Bureta de 50 mL 
+• 
+Vaso de precipitado de 250 mL 
+• 
+Papel filtro Whatman N.° 40 
+
+
+===== PÁGINA 2 =====
+3. REACTIVOS 
+3.1 Ácido clorhídrico 1:1 
+Mezclar cuidadosamente: 
+• 
+500 mL HCl concentrado 
+• 
+500 mL agua destilada 
+ 
+3.2 EDTA 0.01 M 
+Pesar: 
+3.723 𝑔 
+ 
+de EDTA disódico dihidratado. 
+Disolver y aforar a: 
+1000 𝑚𝐿 
+ 
+Estandarizar previamente. 
+ 
+3.3 Solución buffer pH 10 
+Disolver: 
+• 
+67.5 g NH₄Cl 
+en: 
+• 
+570 mL NH₄OH concentrado 
+Completar a: 
+• 
+1000 mL 
+ 
+3.4 Indicador Negro de Eriocromo T 
+Mezclar: 
+• 
+0.5 g Negro de Eriocromo T 
+• 
+100 g NaCl 
+ 
+
+
+===== PÁGINA 3 =====
+3.5 Indicador Murexida 
+Mezclar: 
+• 
+0.2 g Murexida 
+• 
+100 g K₂SO₄ 
+ 
+3.6 Hidróxido de sodio 4 N 
+Disolver: 
+160 𝑔 𝑁𝑎𝑂𝐻 
+ 
+y aforar a: 
+1000 𝑚𝐿 
+ 
+ 
+4. PREPARACIÓN DE LA MUESTRA 
+Molienda 
+Moler la dolomita hasta pasar por tamiz: 
+0.25 𝑚𝑚 
+ 
+(60 mallas aproximadamente). 
+Homogeneizar completamente. 
+ 
+5. DIGESTIÓN DE LA MUESTRA 
+Pesada 
+Pesar: 
+0.5000𝑔 
+ 
+de muestra. 
+Transferir a vaso de precipitado de 250 mL. 
+ 
+ 
+
+
+===== PÁGINA 4 =====
+Disolución 
+Agregar: 
+20 𝑚𝐿 𝐻𝐶𝑙(1: 1) 
+ 
+Cubrir con vidrio reloj. 
+Calentar suavemente. 
+Esperar hasta finalizar la efervescencia. 
+La reacción genera: 
+𝐶𝑂2 
+ 
+por lo que se observará burbujeo. 
+ 
+Filtración 
+Filtrar si existe residuo insoluble. 
+Lavar con agua destilada. 
+Recoger en matraz aforado de: 
+250 𝑚𝐿 
+ 
+Aforar con agua destilada. 
+Esta será la solución madre. 
+ 
+6. DETERMINACIÓN DE CALCIO + MAGNESIO 
+Alícuota 
+Tomar: 
+10 𝑚𝐿 
+ 
+de la solución madre. 
+Colocar en Erlenmeyer de 250 mL. 
+ 
+ 
+
+
+===== PÁGINA 5 =====
+Ajuste de pH 
+Agregar: 
+10 𝑚𝐿 
+ 
+de buffer pH 10. 
+ 
+Indicador 
+Agregar: 
+• 
+3 gotas de Negro de Eriocromo T 
+Color inicial: 
+• 
+rojo vino 
+ 
+Titulación 
+Valorar con EDTA 0.01 M. 
+Punto final: 
+• 
+rojo vino → azul puro 
+Registrar volumen: 
+𝑉1 
+ 
+ 
+7. DETERMINACIÓN DE CALCIO 
+Nueva alícuota 
+Tomar: 
+10 𝑚𝐿 
+ 
+de la misma solución madre. 
+ 
+ 
+ 
+
+
+===== PÁGINA 6 =====
+Ajuste de pH 
+Agregar: 
+5 𝑚𝐿 
+ 
+de NaOH 4 N. 
+pH ≈ 12 
+A este pH el Mg precipita como: 
+𝑀𝑔(𝑂𝐻)2 
+ 
+y solamente el Ca permanece en solución. 
+ 
+Indicador 
+Agregar una pequeña cantidad de murexida. 
+Color: 
+• 
+rosado 
+ 
+Titulación 
+Valorar con EDTA 0.01 M. 
+Cambio de color: 
+• 
+rosado → púrpura 
+Registrar volumen: 
+𝑉2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 7 =====
+8. CÁLCULOS 
+Factor de conversión 
+Para EDTA 0.01 M: 
+Calcio 
+1 𝑚𝐿 𝐸𝐷𝑇𝐴= 0.4008 𝑚𝑔 𝐶𝑎 
+ 
+Magnesio 
+1 𝑚𝐿 𝐸𝐷𝑇𝐴= 0.2431 𝑚𝑔 𝑀𝑔 
+ 
+ 
+9. CÁLCULO DEL % DE CALCIO 
+%𝐶𝑎= 𝑉2 × 𝑁× 20.04 × 𝐹
+𝑃𝑒𝑠𝑜
+ 
+ 
+Donde: 
+• 
+𝑉2= mL de EDTA para Ca 
+• 
+𝑁= normalidad del EDTA 
+• 
+𝐹= factor de dilución 
+ 
+Para una muestra de 0.5000 g aforada a 250 mL y alícuota de 10 mL: 
+𝐹= 250
+10 = 25 
+ 
+ 
+10. CÁLCULO DEL % DE CaO 
+%𝐶𝑎𝑂= %𝐶𝑎× 1.399 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 8 =====
+11. CÁLCULO DEL % DE MAGNESIO 
+Primero: 
+𝑉𝑀𝑔= 𝑉1 −𝑉2 
+ 
+Luego: 
+%𝑀𝑔= 𝑉𝑀𝑔× 𝑁× 12.15 × 𝐹
+𝑃𝑒𝑠𝑜
+ 
+ 
+ 
+12. CÁLCULO DEL % DE MgO 
+%𝑀𝑔𝑂= %𝑀𝑔× 1.658 
+ 
+ 
+13. EJEMPLO 
+Peso: 
+0.5000𝑔 
+ 
+Volumen total: 
+250𝑚𝐿 
+ 
+Alícuota: 
+10𝑚𝐿 
+ 
+EDTA = 0.01 M 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 9 =====
+Ca + Mg 
+𝑉1 = 42.5 𝑚𝐿 
+ 
+Ca 
+𝑉2 = 30.0 𝑚𝐿 
+ 
+ 
+Mg 
+42.5 −30.0 = 12.5 𝑚𝐿 
+ 
+ 
+Calcio 
+%𝐶𝑎= 30 × 0.01 × 20.04 × 25
+0.5
+ 
+%𝐶𝑎= 30.06 
+ 
+ 
+CaO 
+30.06 × 1.399 
+%𝐶𝑎𝑂= 42.06 
+ 
+ 
+Magnesio 
+%𝑀𝑔= 12.5 × 0.01 × 12.15 × 25
+0.5
+ 
+%𝑀𝑔= 7.59 
+ 
+ 
+MgO 
+7.59 × 1.658 
+%𝑀𝑔𝑂= 12.58 
+ 
+ 
+
+
+===== PÁGINA 10 =====
+RESULTADO FINAL 
+Parámetro Resultado 
+Ca 
+30.06 % 
+CaO 
+42.06 % 
+Mg 
+7.59 % 
+MgO 
+12.58 % 
+ 
+Control de calidad recomendado 
+• 
+Analizar un blanco de reactivos. 
+• 
+Trabajar duplicados cada 20 muestras. 
+• 
+Utilizar un material de referencia certificado (CRM) para cal agrícola. 
+• 
+La diferencia entre duplicados no debe exceder el 5 %. 
+• 
+La suma CaO + MgO en una dolomita comercial de buena calidad suele 
+encontrarse entre 40 y 55 %, dependiendo del grado de pureza del material. 
+ 

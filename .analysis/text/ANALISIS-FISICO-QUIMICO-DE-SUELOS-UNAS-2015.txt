@@ -1,0 +1,12655 @@
+
+
+===== PÁGINA 1 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ANALISIS FISICO-
+QUIMICO DE SUELOS 
+ 
+ 
+ 
+ 
+   2015 
+ 
+ 
+SÁNCHEZ RODRÍGUEZ, Miguel  
+ 
+TINGO MARIA-PERU 
+ 
+
+
+===== PÁGINA 2 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+UNIVERSIDAD NACIONAL AGRARIA 
+DE LA SELVA 
+ 
+FACULTAD DE RECURSOS NATURALES 
+RENOVABLES 
+ 
+INGENIERIA EN CONSERVACION DE SUELOS Y 
+AGUAS 
+ 
+TINGO MARIA - PERÚ - 2015 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Derechos reservados del autor 
+ 
+Prohibida la reproducción total o 
+parcial de la publicación, sin previa 
+autorización escrita del autor y 
+editor de la misma. 
+ 
+Miguel Sánchez Rodriguez 
+Ing. RNR-CSA 
+Autor 
+
+
+===== PÁGINA 3 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+3 
+ 
+ 
+ 
+ 
+ 
+AGRADECIMIENTO 
+ 
+ 
+ 
+Esta obra se ha logrado publicar gracias 
+a las enseñanzas de amigos con los cuales 
+fui alumno y compañero de labores: Ing. 
+RNR-CSA. Juan Pablo Rengifo Trigozo,  Ing. 
+Agro. Luis Mansilla Minaya, Ing. Agro. Hugo 
+Huamani Yupanqui, Blgo. Miguel Huauya 
+Rojas, Ing. Ind. Al. Milton Neyra Trujillo, Ing. 
+Agro. Tonino Hernandez Caballero y el Sr. 
+Zocimo Pujay Campo. 
+ 
+ 
+Sin duda mi mejor agradecimiento esta 
+referida a dos personas muy especiales que 
+con su ejemplo, esfuerzo y perseverancia 
+me inculcaron los mejores valores, me 
+dieron la mejor formación para poder 
+asumir retos en el campo laboral, un gracias 
+es poco, pero muchas GRACIAS Mama y 
+Papa: Meldá Rodríguez Rengifo y Manuel 
+Sánchez Rios. 
+ 
+Sin Olvidarme de dar Gracias a DIOS, que 
+siempre a estado presente en mi vida, que a 
+puesto en mi camino personas maravillosas;  
+a pesar de alguna dificultad que podria 
+presentarse el siempre estara para guiarme. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 4 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+4 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 5 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+5 
+ 
+ 
+INTRODUCCION 
+ 
+ 
+El presente texto que se ofrece aca es un compendio de métodos 
+que han sido probados y adaptados para analisis de suelos, que eh 
+aprendido y aplicado en el Laboratorio de Suelos y Plantas de la 
+Universidad Nacional Agraria de la Selva (UNAS)-Tingo Maria-PERÚ. 
+ 
+ 
+Este material comprende propiedades fisicas y quimicas de los 
+suelos a condiciones de laboratorio y campo, el objetivo de este no es mas 
+que aportar en el estudio de la ciencia del suelo en los programas de 
+Ingenieria; debo mencionar tambien que un analisis de suelos es solo una 
+estimación de lo que realmente el suelo contiene, pues en el laboratorio 
+solo se usan unos cuantos  gramos para interpretar millones de kilogramos 
+de suelos. 
+ 
+ El Capitulo 01, indica sobre el correcto procedimiento para  la toma 
+de muestras que ingresaran al laboratorio con fines de análisis 
+fisicos y quimicos de suelos. 
+ 
+ El capitulo 02, indica la preparación de la muestra ya ingresada al 
+laboratorio para su respectivo análisis 
+ 
+ El capitulo 03, indica el procedimiento para la determinación de 
+textura por el método del hidrometro de Bouyoucos. 
+ 
+ El capitulo 04, indica el procedimiento para la toma de muestras y 
+su fase de laboratorio para la determinación de densidad aparente, 
+densidad real y porcentaje de porosidad.  
+ 
+ El capitulo 05,  indica el procedimiento para la determinación de 
+porcentaje de humedad (% humedad gavimetrica y % de humedad 
+volumetrica), Capacidad de campo, maxima capacidad de retencion 
+o porcentaje de agua retenida. 
+ 
+ El capitulo 06, indica el procedimiento de una manera sencilla y 
+practica para la determinación de la velocidad de infiltracion en 
+campo. 
+ 
+
+
+===== PÁGINA 6 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+6 
+ El capitulo 07, indica el procedimiento para la determinación 
+de pH y conductividad electrica mediante la lectura en el 
+potenciometro de la suspensión Suelo-Agua 1:1. 
+ 
+ El capitulo 08, indica el procedimiento para la determinación de 
+Carbonato de calcio, utilizando el calcimetro de Collins. 
+ 
+ El capitulo 09,  indica el procedimiento para la determinación de 
+Carbono Orgánico, Materia Orgánica y Nitrogeno Total, mediante el 
+metodo de Walkley y Black. 
+ 
+ El capitulo 10, indica el procedimiento para la determinación de 
+Nitrogeno Total, utilizando el método de Kjeldhal. 
+ 
+ El capitulo 11, indica el procedimiento para la determinación del 
+Fosforo disponible, mediante Olsen modificado. 
+ 
+ El capitulo 12, indica el procedimiento para la determinación de 
+Potasio disponible, mediante saturación con acetato de amonio 1N, 
+pH 7.0 y su respectiva lectura en espectro de absorcion atomica. 
+ 
+ El capitulo 12, indica la determinación de la Capacidad de 
+Intercambio Cationico. 
+ 
+ El capitulo 13, indica la determinación de las bases cambiables (Ca, 
+Mg, Na y K), mediante el metodo del Acetato de amonio 1N, pH 7.0 
+y su respectiva lectura en el espectro de absorción atomica. 
+ 
+ El capitulo 14, indica la determinación de la Acidez cambiable (Al y 
+H), utilizando el metodo de Yuan en la extracción con Cloruro de 
+potasio 1N. 
+ 
+ El capitulo 15, indica los cuadros de valores de interpretación para 
+análisis fisico y quimico de suelos, de acuerdo a las metodologias 
+mencionadas en los capitulos anteriores. 
+ 
+ El capitulo 16, indica puntos para considerar en la limpieza del 
+material del laboratorio. 
+ 
+ El capitulo 17, indica la correcta preparación de estandares de 
+calibración a partir de soluciones de una concentración dada, que 
+
+
+===== PÁGINA 7 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+7 
+seran utilizadas para calibrar el Espectro de absorcion 
+atomica y asi  poder realizar la curva de calibracion. 
+ 
+ 
+ El presente texto se ah tratado de realizar de la manera mas 
+entendible posible, tanto descriptiva como grafica, explicando cada detalle 
+como objetivos, alcance, fundamentos, cálculos, fórmulas,  etc; para que 
+el lector ya sea alumno, docente o laboratorista en el campo de suelos, 
+pueda realizarlo de una manera facil, practica, segura y responsable. 
+ 
+ 
+El autor considera que una adecuada utilización de este material, 
+sera de provecho para muchos en el area de la ciencia del suelo, por lo 
+que les hace la coordial invitacion a su uso, aparte de eso espera cualquier 
+sugerencia, comentario u observaciones constructivas, a fin de mejorar el 
+enfoque y utilizacion. 
+ 
+ 
+Sugerencias o comentarios lo pueden hacer llegar a: 
+ 
+Celular 
+ 
+: 
+#959085665 
+Celular 
+ 
+: 
+962751476 
+e-mail 
+ 
+: 
+leugim_gt@hotmail.com 
+ 
+ 
+Miguel Sánchez Rodríguez 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 8 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+8 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 9 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+9 
+ 
+ 
+ 
+CONTENIDO 
+ 
+ 
+INTRODUCCION ........................................................................................................................5 
+MUESTREO DE SUELOS TEJIDOS Y AGUAS ..............................................................................13 
+PREPARACION DE MUESTRAS ................................................................................................21 
+DETERMINACION DE LA CLASE TEXTURAL ..............................................................................27 
+DETERMINACION DE LA Da, Dr y %P ......................................................................................39 
+DETERMINACION DEL AGUA EN EL SUELO .............................................................................51 
+DETERMINACION DE LA VELOCIDAD DE INFILTRACION .........................................................63 
+DETERMINACION DEL pH Y COND. ELECTRICA .......................................................................71 
+DETERMINACION DEL CARBONATO DE CALCIO .....................................................................77 
+DETERMINACION DEL CARBONO ORGANICO .........................................................................83 
+DETERMINACION DEL NITROGENO TOTAL .............................................................................93 
+DETERMINACION DEL FOSFORO DISPONIBLE ......................................................................100 
+DETERMINACION DEL POTASIO DISPONIBLE ........................................................................110 
+DETERMINACION DE LA C.I.C ...............................................................................................120 
+DETERMINACION DE BASES CAMBIABLES ............................................................................127 
+DETERMINACION DE ACIDEZ CAMBIABLE ............................................................................140 
+INTERPRETACION DE ANALISIS DE SUELOS ..........................................................................168 
+LIMPIEZA DE MATERIAL DE LABORATORIO ..........................................................................174 
+ESTANDARES DE CALIBRACIÓN ............................................................................................180 
+FUENTES DE INFORMACIÓN .................................................................................................192 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 10 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 11 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+11 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MUESTREO DE SUELOS 
+CAPITULO 01 
+ 
+
+
+===== PÁGINA 12 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+12 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 13 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+13 
+ 
+MUESTREO DE SUELOS 
+ 
+1.1 
+OBJETIVOS 
+ 
+ 
+El presente documento  tiene el objetivo de dar los pasos a seguir para 
+el correcto muestreo de suelo, en el tema de fertilidad, clasificación, que más 
+adelante ingresaran al laboratorio, tratando de evitar así, las malas técnicas de 
+muestreo. 
+ 
+1.2 
+FUNDAMENTO 
+ 
+ 
+Si se quiere conocer alguna propiedad del suelo, generalmente se la 
+estima en base a un promedio de un numero determinados de muestras 
+analizadas en laboratorio. Sin embargo, estas propiedades presentan una gran 
+variabilidad en el espacio (en superficie y profundidad) y en el tiempo, siendo 
+difícil lograr exactitud y repetitividad en los resultados. Además en el laboratorio 
+se utilizan pocos gramos de suelo para interpretar las características de varios 
+millones de kilogramos. Por ese motivo la obtención de una muestra 
+representativa, se convierte en un punto crucial para lograr confiabilidad en los 
+análisis de suelo, que están basados en la ciencia, pero que no dejan de ser 
+mediciones indirectas e imperfectas, pues solo son estimaciones de lo que el 
+suelo realmente contiene. 
+ 
+1.3 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelos. 
+ 
+ 
+1.4 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor de campo o a quien se le designe en 
+su  ausencia la correcta aplicación de las indicaciones del presente documento. 
+El personal de muestreo tiene la responsabilidad de ejecutar adecuadamente e 
+informar a sus superiores las observaciones que pudieran imposibilitar la 
+aplicación del mismo. 
+ 
+1.5 
+DESCRIPCION. 
+ 
+ 
+Realizar un buen muestreo de suelos es una condición fundamental 
+para lograr un análisis representativo de la situación de campo que se quiere 
+evaluar, en consecuencia el muestreo de suelos debe ser realizado 
+preferiblemente por personal capacitado en la materia para ejecutar tal labor. 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 14 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+14 
+ 
+ 
+1.6 
+EQUIPOS Y MATERIALES 
+ 
+1.6.1 Equipos 
+ 
+- 
+GPS 
+ 
+1.6.2 Materiales 
+ 
+- 
+Croquis o mapa del terreno. 
+- 
+Machete 
+- 
+Tubo muestreador, barreno o pala 
+- 
+Balde 
+- 
+Cuchillo 
+- 
+Bolsas plásticas limpias 
+- 
+marcadores 
+- 
+Hoja de identificación de muestras. 
+- 
+Libreta de apuntes 
+ 
+ 
+1.7 
+DESARROLLO 
+ 
+1.7.1 Muestreo de Suelos 
+ 
+A. Delimitación de suelos.- Es necesario identificar los diferentes tipos de 
+suelos en el terreno y los límites que estos tienen dentro del paisaje 
+para definir las unidades de muestreo. Usualmente los límites del suelo 
+coinciden con el cambio en la pendiente del terreno (plano vs inclinado), 
+manejo (fertilizado vs no fertilizado), etc. Cada tipo de suelos se 
+considerara como un terreno homogéneo e independiente (unidad de 
+muestreo), que debe ser identificado con base en las características 
+mencionadas (pendiente, material parental, uso, manejo). 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 15 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+15 
+ 
+ 
+ 
+ 
+ 
+RESIDUAL 
+ 
+ 
+ 
+COLUVIAL 
+ 
+ 
+ALUVIAL 
+ 
+ 
+ 
+ 
+ 
+B. Toma de sub-muestras. - Dentro de cada unidad de muestreo, se 
+toma una muestra de suelo, que es en realidad una "muestra 
+compuesta". Es decir una muestra se compone de varias sub-muestras 
+tomadas aleatoriamente en el campo. El número de sub-muestras por 
+cada muestra es variable, como recomendación se sugiere que para 
+una unidad de muestreo se tomen entre 20 a 30 sub-muestras. 
+ 
+ 
+Es importante insistir que estas recomendaciones pueden ser 
+aplicadas en el campo y que la decisión final queda a juicio del 
+muestreador. Adicionalmente es necesario recordar que esta técnica de 
+muestreo es válida solo si el suelo dentro de cada unidad es 
+homogéneo, por lo que es importante hacer una buena definición de las 
+unidades de muestreo. 
+ 
+ 
+Una vez que se han definido los límites de cada unidad se 
+procede a tomar las sub-muestras. Para ello se hace un recorrido sobre 
+el terreno en zigzag, tomando muestras en cada vértice, donde se 
+cambie la dirección del recorrido. 
+ 
+ 
+ 
+
+
+===== PÁGINA 16 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+16 
+ 
+En cada sitio de muestreo se recomienda remover las 
+plantas y hojarasca fresca (1-3 cm), de un área de 40 cm x 40 cm, 
+luego introducir el tubo muestreador, barreno o pala a la profundidad 
+deseada y transferir aproximadamente 100 a 200 gr de suelo a un balde 
+plástico limpio. Las herramientas deben de limpiarse después de tomar 
+cada sub-muestra. 
+ 
+ 
+ 
+ 
+Si se usa una pala se puede hacer un hueco en forma de "V, 
+abra un hoyo de aproximadamente 25 x 25 cm de lado y 20 cm de 
+profundidad, retire los 2 cm primeros del suelo y extraiga la muestra. 
+Luego mezcle en un balde las sub-muestras hasta obtener una muestra 
+compuesta homogénea. 
+ 
+ 
+ 
+
+
+===== PÁGINA 17 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+17 
+ 
+ 
+En general la profundidad de muestreo está entre 2 y 20 cm que 
+es el área de acción de las raíces. Sin embargo, los pastos 
+acostumbran muestrearse a menor profundidad (0-10 cm) y para 
+algunos cultivos perennes puede ser importante realizar muestreos más 
+profundos. 
+ 
+ 
+Empaque aproximadamente 1 kg en bolsas plásticas o de papel 
+encerado que no hayan sido usadas antes. No usar bolsas o empaques 
+que contengan fertilizantes u otras sustancias químicas (herbicidas, 
+pesticidas, enmiendas, etc.). Proceda a identificar la muestra en forma 
+concisa y exacta; precise el número de lote o predio, el cultivo o uso 
+actual y el tipo y la cantidad de fertilizantes y enmiendas aplicadas. El 
+rótulo de identificación no debe estar en contacto directo con el suelo a 
+analizar 
+ 
+ 
+C. Cuidados al tomar muestras de suelo.- Es importante mantener en 
+mente que lo que se quiere es obtener una muestra lo más 
+representativa posible del suelo. Durante el muestreo evite fumar, 
+comer o manipular otros productos (cal, fertilizantes, cemento, etc.) 
+para evitar la contaminación de la muestra y obtener resultados falsos. 
+No tome muestras de los caminos, canales, viviendas, linderos, 
+establos, saladeros, estiércol, estanques o lugares donde se almacenan 
+productos químicos, materiales orgánicos o en lugares donde hubo 
+quemas recientes. Lávese bien las manos antes de realizar el 
+muestreo, no utilice bolsas o costales donde se hayan empacado 
+productos químicos, fertilizantes, cal o plaguicidas. No tome muestras 
+de un solo sitio del terreno. 
+ 
+ 
+D. Época de muestreo.- La época de muestreo es definida principalmente 
+por las condiciones climáticas, tipo de cultivo (anual de invierno o de 
+verano o perenne) y el sistema de manejo del suelo. 
+ 
+Cultivos anuales 
+  : 2-3 meses antes de la siembra o trasplante. 
+Cultivos perennes 
+  : Cada 02 años antes de la floración. 
+Pastos establecidos 
+: Cada 02 años luego del último corte o último 
+pastoreo. 
+ 
+ 
+E. Del uso del GPS.- Es necesario y fundamental tomar lecturas de geo- 
+referencia de los puntos a muestrear o del terreno en general, depende 
+si el muestreo es solo para aplicación de fertilidad o para algún trabajo 
+de investigación. 
+ 
+ 
+ 
+
+
+===== PÁGINA 18 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+18 
+ 
+ 
+ 
+Figura N° 01. Pasos a seguir para el muestreo de Suelos 
+1: RECONOCIMIENTO DE TERRENO 
+2: HERRAMIENTAS  
+3: DELIMITACION Y CROQUIS DEL MUESTREO 
+4: MUESTREO RESPECTIVO 
+5: MEZCLA DE LAS SUBMUESTRAS, HASTA LA OBTENCION DE UNA MUESTRA COMPUESTA. 
+6: EMPAQUE E IDENTIFICACION DE LA MUESTRA 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 19 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+19 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PREPARACION DE 
+MUESTRAS 
+CAPITULO 02 
+ 
+
+
+===== PÁGINA 20 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+20 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 21 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+21 
+ 
+PREPARACION DE MUESTRAS 
+ 
+ 
+2.1 
+OBJETIVOS 
+ 
+ 
+El presente documento  tiene el objetivo de dar los pasos a seguir para 
+la correcta preparación física y mecánica de las muestras que ingresan al 
+laboratorio para su respectivo análisis, evitando pérdidas y degradación de su 
+material genuino así como evitar la contaminación del mismo. 
+ 
+2.2 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelos y sedimentos. 
+ 
+ 
+2.3 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor del laboratorio o a quien se le 
+designe en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de análisis tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar la aplicación del mismo. 
+ 
+ 
+2.4 
+EQUIPOS Y MATERIALES 
+ 
+2.4.1 Equipos 
+ 
+- 
+Molino eléctrico de martillos 
+- 
+Cámara de aspiración de polvo 
+- 
+Aire comprimido (compresora, manguera y pistola) 
+ 
+2.4.2 Materiales 
+ 
+- 
+Mortero de ágata con pilón de 100 ml 
+- 
+Espátulas y cucharones de muestras 
+- 
+Juego de tamices 
+- 
+Bolsas de papel  (para muestras de suelo) 
+- 
+Escobillas de limpieza 
+- 
+Bandejas de plástico de 25 * 45 cm 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 22 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+22 
+2.5 
+DESARROLLO 
+ 
+2.5.1 Muestras de Suelos y Sedimentos 
+ 
+a. Después de la llegada de las muestras al laboratorio, se deben recibir 
+en la sala de preparación de muestras, se llevara las cajas o sacos, la 
+solicitud de análisis más las etiquetas de muestras a la mesa de trabajo, 
+inmediatamente se abrirá y revisara el contenido, (se debe firmar el 
+cargo de recepción) se extraerán las muestras una a una observando 
+su estado de preservación. 
+ 
+b. Luego se  abrirá la bolsa que las contiene y se vaciara el contenido en 
+las bandejas plástica y colocando en c/u la etiqueta correspondiente, 
+esparza la muestra con una espátula de manera uniforme sobre la 
+bandeja, trate de disgregar cualquier terrón de arcilla, y descarte 
+materia ajena mayor a 2 cm (ej.: piedras, semillas, restos de frutos, 
+tallos, raíces, hojas, animales, etc.). y deje secar la muestra al medio 
+ambiente. 
+ 
+c. También puede realizar un secado forzado en estufa a una temperatura 
+no mayor de 40 grados Celsius, para evitar la pérdida de sustancias 
+volátiles tales como: Fosforo, Nitrógeno, descomposición acelerada de 
+materia orgánica, etc. El secado debe realizarse hasta que se elimine la 
+mayor humedad posible; esto se puede verificar observando zonas 
+húmedas al remover la muestra en la bandeja. 
+ 
+d. Después proceda a llevar la muestra al molino de martillo y realice una 
+molienda en porciones pequeñas de muestras hasta que pase 
+completamente por el molino, luego realice un tamizado suave por 
+malla de 2mm, conserve la grava si su masa representa más de 5% de 
+la masa de la muestra total 
+ 
+ 
+Nota.- no todas las muestras pasaran al molino de martillo, será suficiente 
+con disgregarla con una espátula y pasarla directamente al tamiz malla 
+2mm, además no debe cargarse en la tolva del molino de martillo toda la 
+muestra, ya que esto demorara el molido y provoca que la arena pase al 
+estado de limo, las muestras arcillosas deberá pasar dos a tres veces la 
+muestra por el molino.  
+ 
+e. Para finalizar, extraiga la muestra molida del receptor del molino y lleve 
+a un sobre de muestra, el mismo que estará con su rotulo respectivo 
+(etiqueta), no debe conservarse menos de 250 g de muestra, si hay 
+más de un (01) Kg, realice un cuarteo  adecuado hasta obtener la masa 
+requerida (véase figura Nº 02). 
+ 
+ 
+ 
+
+
+===== PÁGINA 23 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+23 
+ 
+ 
+ 
+ 
+ 
+ 
+Con la muestra de más de 1 500 g se forma un cono, el que se divide en 4 
+partes, después de aplastarlo 
+ 
+ 
+ 
+ 
+ 
+De las 4 partes, se descartan 2 opuestas, y las otras 2 pasan a constituir la 
+base de la nueva muestra. 
+ 
+ 
+ 
+ 
+ 
+ 
+Con la nueva muestra, se forma otro cono, y se repite el procedimiento 
+hasta obtener una muestra de 250 g  
+ 
+ 
+ 
+ 
+ 
+Figura N° 02. Pasos para la preparación de muestras de Suelo 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 24 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+24 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 25 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+25 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DE LA 
+CLASE TEXTURAL 
+CAPITULO 03 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 26 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+26 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 27 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+27 
+ 
+DETERMINACION DE LA CLASE TEXTURAL 
+METODO DE BOUYOUCOS 
+ 
+ 
+ 
+3.1 
+OBJETIVOS 
+ 
+ 
+El presente documento  tiene el objetivo de dar a conocer el 
+procedimiento analítico para la determinación de la Clase Textural de las 
+muestras que ingresan al laboratorio. 
+ 
+3.2 
+FUNDAMENTO 
+ 
+ 
+Se basa en la  diferente velocidad  de sedimentación  de las partículas 
+primarias  del suelo (arena, limo y arcilla), de acuerdo a la ley de Stokes. La 
+densidad de la suspensión es medida con un hidrómetro o densímetro de 
+Bouyoucos a diferentes tiempos. 
+ 
+3.3 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelos y sedimentos. 
+ 
+3.4 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor del laboratorio o a quien se le 
+designe en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de análisis tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar la aplicación del mismo. 
+ 
+3.5 
+EQUIPOS, MATERIALES Y REACTIVOS 
+ 
+3.5.1 Equipo 
+ 
+- 
+Agitador de muestras 
+ 
+3.5.2 Materiales 
+ 
+- 
+Probeta de graduación única de 1000 ml. 
+- 
+Vaso de precipitado de 250 ml de plástico. 
+- 
+Cronometro con segundero. 
+- 
+Varilla de agitación con paleta de disco perforada. 
+- 
+Hidrómetro de suelos (gr/Lt). 
+- 
+Termómetro capaz de medir lecturas de 1 grado de diferencia. 
+ 
+ 
+
+
+===== PÁGINA 28 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+28 
+ 
+3.5.3 Reactivos 
+ 
+- 
+Solución de Hexametafosfato de sodio al 10%. 
+- 
+Alcohol amílico. 
+- 
+Agua des-ionizada. 
+ 
+ 
+3.6 
+DESARROLLO 
+ 
+3.6.1 Preparación de Soluciones 
+ 
+ Hexametafosfato de Sodio al 10% 
+ 
+Pesar 147.05 gr de poli-fosfato de sodio (68% de pureza), Diluir en 
+agua destilada caliente y enrazar a 1 Lt con agua destilada; podría usar 
+100 gr de poli-fosfato para 1 litro de agua destilada asumiendo que el 
+poli fosfato es a 100 % de pureza. 
+ 
+3.6.2 Determinación de Textura 
+ 
+a. Pesar 50 ± 0.5 g de muestra y trasvase a un vaso de precipitados de 
+250 ml. 
+ 
+b. Añada 15 ml de la solución de Hexametafosfato de sodio al 10%. 
+ 
+c. Añada agua destilada o des-ionizada hasta 3/4 partes del vaso. 
+ 
+d. Lleve al agitador  y encienda el equipo por un tiempo de 5 minutos para 
+suelos de textura gruesa y 10 minutos para suelos con textura muy fina. 
+ 
+e. Inmediatamente terminada la agitación, trasvase el contenido con 
+ayuda de una piceta con agua des-ionizada a la probeta. 
+ 
+f. Añada agua hasta completar 1000 ml, luego con ayuda de la varilla de 
+agitación  agite vigorosamente el contenido de la probeta, en cuanto 
+deje de agitar  inicie el conteo de cuarenta (40) segundos en el 
+cronometro. 
+ 
+g. Al término de la agitación, sumerja el hidrómetro en la solución y al 
+cabo de los cuarenta (40) segundos, registre la lectura del hidrómetro. 
+ 
+h. Deje la probeta en reposo sin agitación y después de dos (2) horas 
+registre nuevamente la lectura del hidrómetro. 
+ 
+i. 
+Realice paralelo a la lectura inicial (40 segundos) y final (2 horas) del 
+hidrómetro las lecturas de temperatura. 
+ 
+
+
+===== PÁGINA 29 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+29 
+Nota 1.-Es probable que algunas muestras después de la 
+agitación vigorosa formen espuma en la superficie; para poder realizar 
+la lectura en el hidrómetro añada una o dos gotas de alcohol amílico 
+sobre la parte superior del hidrómetro y deje que estas se deslicen 
+hasta llegar a la superficie (esto romperá la tensión superficial y 
+destruirá la espuma). 
+ 
+Nota 2.- la temperatura del laboratorio no debe variar en más de tres 
+(03) grados Celsius desde el inicio hasta el termino del experimento. 
+ 
+ 
+3.7 
+CALCULOS  
+ 
+3.7.1 Para el reporte de la clase textural realizaremos el siguiente 
+ejemplo: 
+ 
+Datos: 
+ 
+Peso de la muestra de suelo (Tierra fina seca al aire) 
+: 50 g 
+Tº de calibración del hidrómetro 
+ 
+ 
+ 
+: 68ºF 
+Lectura del hidrómetro a los 40" 
+ 
+ 
+ 
+: 25g/L 
+Tº de suspensión a los 40"  
+ 
+ 
+ 
+: 25.5ºC 
+Lectura del hidrómetro a las 2 horas 
+ 
+ 
+: 10 g/L 
+Tº de la suspensión a las 2 horas 
+ 
+ 
+ 
+: 17ºC 
+ 
+Cálculos: 
+ 
+ Conversión de temperatura (      )       
+ 
+ 
+Entonces:  
+ 
+A los 40" 
+ 
+(           )       
+(    )       
+        
+                
+ 
+A las 2 hs 
+ 
+(         )       
+(    )       
+        
+              
+
+
+===== PÁGINA 30 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+30 
+ 
+ Diferencia de temperatura                     
+ 
+ 
+A los 40" 
+ 
+                     
+ 
+ 
+ 
+ Corrección por efecto de temperatura                     
+ 
+A los 40" 
+ 
+            
+          
+   
+ 
+ 
+ Lectura corregida                             
+ 
+A los 40 seg 
+ 
+1.98
+  
+      
+  
+         
+  
+   
+ 
+ 
+ Porcentaje de Limo+ Arcilla                     
+     
+         (  ) 
+ 
+                       
+      
+               
+ 
+ 
+ Porcentaje de Arena     (        ) 
+ 
+                     
+ 
+ 
+ Diferencia de temperatura                     
+ 
+ 
+A las 2hs 
+ 
+                      
+ 
+ 
+ Corrección por efecto de temperatura                       
+ 
+A las 2 hs 
+ 
+             
+           
+   
+
+
+===== PÁGINA 31 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+31 
+ 
+ 
+ Lectura corregida                             
+ 
+A las 2 hs 
+ 
+        
+        
+          
+   
+ 
+ 
+ Porcentaje de Arcilla                    
+     
+         (  ) 
+ 
+                   
+      
+           
+ 
+ 
+ Porcentaje de Limo     (         ) 
+ 
+         (           ) 
+           
+ 
+Clase textural: FRANCO 
+ 
+ 
+3.7.2 Por Formula 
+ 
+ 
+Para el reporte de Textura se emiten cuatro (04) datos: 
+ 
+ 
+ Conversión de Temperatura 
+ 
+(      )       
+ 
+ 
+ Concentración de Arena 
+ 
+ 
+Para determinar la concentración de arena realice el siguiente cálculo: 
+ 
+ 
+                       
+ 
+                                    
+ 
+         (         ) 
+ 
+         (              
+ 
+ ) 
+
+
+===== PÁGINA 32 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+32 
+ 
+ 
+         (              
+      ) 
+ 
+         ((               )      
+      ) 
+ 
+         (((            )       )      
+      ) 
+ 
+         ((((              )     )       )   ) 
+ 
+ 
+         ((            )            )    
+ 
+ 
+Donde: 
+ 
+         
+= Temperatura en grados Fahrenheit a los 40".. 
+       
+= Lectura del hidrómetro a los 40 segundos. 
+      
+= Temperatura de calibración del hidrómetro (68 °F). 
+         
+= Diferencia de temperatura a los 40". 
+         
+= Corrección de temperatura a los 40". 
+   
+= Peso de la muestra de suelo 
+        
+= Lectura corregida a los 40" 
+ 
+Nota 3.- Se utiliza el valor de 68 debido a que el hidrómetro esta calibrado 
+de fábrica a 68º Fahrenheit y se aplica el factor de corrección de 0.2 grados 
+por cada diferencia de grado entre la temperatura de calibración y la del 
+experimento, cambie los datos según el certificado de calibración del 
+fabricante. 
+ 
+ 
+ 
+En caso de querer trabajar únicamente en grados centígrados para 
+facilitar los cálculos, la fórmula de porcentaje de arena es la siguiente: 
+ 
+ 
+         ((       )           )    
+ 
+ 
+Donde: 
+ 
+    
+= Temperatura en grados Centígrados a los 40".. 
+    
+= Lectura del hidrómetro a los 40 segundos. 
+    
+= Conversión a °C de la T° de calibración del hidrómetro (68 °F). 
+     
+= Factor de corrección por cada diferencia de grado en °C. 
+ 
+
+
+===== PÁGINA 33 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+33 
+ 
+ 
+ Concentración de Arcilla 
+ 
+ 
+Para determinar la concentración de arcilla realice el siguiente cálculo: 
+ 
+                   
+ 
+ 
+ 
+                    
+      
+ 
+     (               )      
+      
+ 
+     ((            )       )      
+      
+ 
+     (((              )     )        )    
+ 
+ 
+     ((           )                 
+ 
+ 
+Donde: 
+ 
+        
+= Temperatura en grados Fahrenheit a las 2 horas 
+       
+= Lectura del hidrómetro a las 2 horas 
+      
+= Temperatura de calibración del hidrómetro (68 °F). 
+         = Diferencia de temperatura a las 2 horas 
+         
+= Corrección de temperatura a las 2 horas 
+   
+= Peso de la muestra de suelo 
+        
+= Lectura corregida a las 2 horas 
+ 
+ 
+En caso de querer trabajar únicamente en grados centígrados para 
+facilitar los cálculos, la fórmula de porcentaje de arcilla es la 
+siguiente: 
+ 
+ 
+     ((      )           )    
+ 
+ 
+Donde: 
+ 
+    
+= Temperatura en grados Centígrados a las 2 horas. 
+    
+= Lectura del hidrómetro a las 2 horas. 
+    
+= Conversión a °C de la T° de calibración del hidrómetro (68 °F). 
+     
+= Factor de corrección por cada diferencia de grado en °C. 
+
+
+===== PÁGINA 34 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+34 
+ 
+ Concentración de Limo 
+ 
+ 
+Para la determinación  de la concentración de Limo realice el siguiente 
+cálculo: 
+ 
+                                    
+ 
+         (         ) 
+ 
+ 
+3.7.3 Clase textual 
+ 
+ 
+Para expresar la clase textual utilice el Triángulo de Textura (Figura N° 
+03). Es muy sencillo determinar la clase: solo deberá hacer coincidir las 
+líneas de las tres concentraciones de arena, limo y arcilla en el triángulo y 
+reporte la expresión del recuadro donde convergen las tres líneas. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 35 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+35 
+ 
+ 
+ 
+ 
+ 
+Fuente: Triangulo de textura de USDA 
+ 
+ 
+Figura N° 03. Triangulo de textura 
+ 
+ 
+=   Forma de entrar al triangulo por el componente 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 36 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+36 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 04. Descripción grafica de la prueba de determinación de textura 
+50 gr suelo 
+15 ml 
+Hexametafosfato 
+sodio al 10 % 
+H2O 3/4 partes 
+Agitar 5 min 
+Trasvasar a la probeta y enrazar a 
+1000 ml con H2O des-ionizada 
+Tomar lectura con el hidrómetro y 
+T° con el termómetro 
+Hidrómetro 
+Agitador 
+mecánico 
+
+
+===== PÁGINA 37 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+37 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DE LA 
+Da, Dr y %P 
+CAPITULO 04 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 38 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+38 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+ 
+
+
+===== PÁGINA 39 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+39 
+DETERMINACION DE LA Da, Dr y %P 
+ 
+4.1 
+OBJETIVOS 
+ 
+ 
+El presente documento  tiene el objetivo de dar a conocer el 
+procedimiento analítico para la determinación de la densidad aparente en 
+condiciones de campo y también la determinación de la densidad aparente y 
+real en condiciones de laboratorio, a partir de estos datos, calcular el espacio 
+poroso, espacio aéreo de un suelo determinado. 
+ 
+4.2 
+PRINCIPIO 
+ 
+ 
+El conocimiento de otras propiedades físicas del suelo, en este caso, la 
+densidad aparente, la densidad real, la porosidad, y el espacio aéreo, tienen 
+especial importancia para fines prácticos, tales como, la determinación del 
+peso de la capa arable, aireación, movimiento y disponibilidad de agua 
+necesario para plantas y microorganismos; a su vez constituyen conocimientos 
+básicos para tomar  decisiones en la aplicación de enmiendas químicas u 
+orgánicas así como para efectos de riego. Por otro lado, estas propiedades 
+tienen importancia directa en los procesos de erosión, principalmente hídrica, 
+a través de la interacción con otras propiedades físicas como la capacidad de 
+infiltración, flujo hipodérmico,  napa freática entre otros. 
+ 
+4.3 
+FUNDAMENTO 
+ 
+ 
+Los suelos minerales constan en general de los siguientes componentes 
+físicos: Materiales sólidos tales como minerales y materia orgánica; agua y 
+aire. En condiciones ideales, el 50% del volumen total del suelos está ocupado 
+por los sólidos y el 50% restante lo ocupa el agua y aire en proporciones más 
+o menos iguales cuando existe humedad optima para el crecimiento vegetal. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Es obvio que los suelos van a tener diferentes proporciones de estos 
+componentes, así como también, en un mismo suelo dichas proporciones 
+variarán de horizonte a horizonte. De modo que, en la medida que cambien las 
+proporciones de los componentes sólidos respecto a los otros, cambiarán 
+también los valores del peso del suelo por unidad de volumen. 
+
+
+===== PÁGINA 40 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+40 
+ 
+Estos componentes del suelo se hallan íntimamente unidos y, de esta 
+manera, tanto el agua como el aire se encuentra ocupando espacios vacíos de 
+diferente proporción, los espacios grandes o macro-poros también llamados 
+poros de aireación a su vez forman intersticios de circulación de agua y aire, 
+mientras 
+que 
+los 
+espacios 
+pequeños 
+o 
+micro-poros, 
+sirven 
+para 
+almacenamiento del agua. 
+ 
+a. Densidad aparente .-  
+ 
+ 
+Representa la relación que existe entre el peso de suelo seco o 
+peso solido (Ps) y el volumen total (Vt) de una muestra no disturbada, 
+cuyos valores se expresan generalmente en gr/cmᵌ, Kg/dmᵌ, T/mᵌ. 
+ 
+b. Densidad real .-  
+ 
+ 
+Representa la relación que existe entre el peso de una unidad de 
+volumen real del suelo (Ps) y el volumen de las partículas sólidas (Vs) 
+en estado compacto, sin considerar el volumen de los poros, sus 
+valores se expresan también en gr/cmᵌ, Kg/dmᵌ, T/mᵌ. 
+ 
+c. Porosidad .-  
+ 
+ 
+El suelo está constituido por tres fases: solida, liquida y gaseosa. 
+La fase liquida se denomina agua del suelo o solución del suelo; la 
+gaseosa es el aire del suelo. Estas dos fases, liquida y gaseosa, 
+ocupan los poros del suelo, es decir, el volumen no ocupado por la fase 
+sólida. 
+Al volumen total de poros del suelo, se llama porosidad total o 
+simplemente porosidad. 
+ 
+d. Espacio aéreo .- 
+ 
+ 
+ Es el espacio que está ocupado por aire o gases en los poros 
+del suelo, y se expresa en porcentaje del volumen total. En el desarrollo 
+vegetal, el tamaño de los poros tiene mayor importancia que el espacio 
+poroso total; los suelos de textura fina tiene un mayor volumen total de 
+poros, y debido a su tamaño muy pequeño el movimiento del agua y 
+aire se ve restringido, produciendo muchas veces una inadecuada 
+aireación para el crecimiento de cultivo y microorganismos. 
+ 
+ 
+4.4 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelo. 
+ 
+ 
+
+
+===== PÁGINA 41 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+41 
+ 
+4.5 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor de campo y laboratorio o a quien se 
+le designe en su ausencia la correcta aplicación de las indicaciones del 
+presente documento. El personal de análisis tiene la responsabilidad de 
+ejecutar adecuadamente e informar a sus superiores las observaciones que 
+pudieran imposibilitar la aplicación del mismo. 
+ 
+4.6 
+EQUIPOS, MATERIALES Y REACTIVOS 
+ 
+4.6.1 Equipo 
+ 
+- 
+Estufa. 
+- 
+Balanza analítica. 
+ 
+4.6.2 Materiales 
+ 
+- 
+Probeta de graduación única de 100 ml. 
+- 
+Tapones de jebe. 
+- 
+Baguetas de vidrio 
+- 
+Piceta. 
+- 
+Cilindros de muestra con tapa y anillo adicional. 
+- 
+Martillo. 
+- 
+Regla. 
+- 
+Capsula de porcelana o platillos de aluminio 
+ 
+4.6.3 Reactivos 
+ 
+- 
+Agua destilada. 
+ 
+4.7 
+DESARROLLO 
+ 
+4.7.1 Método de la Probeta 
+ 
+Es un método que se realiza sobre suelo disturbado, sin embargo, es rápido, 
+cómodo y permite la estimación de ambas densidades así como del espacio 
+poroso. 
+ 
+a) Pesar 50 gr de muestra secado a estufa (TFSE) 
+b) Anotar este peso. 
+c) Identificar la probeta y adicionar la muestra de suelo (adicionar poco a 
+poco, tratando de compactar el suelo, dejando caer la probeta sobre el 
+tapón de jebe). 
+d) Anotar el volumen final del suelo obtenido en la probeta. 
+e) Vaciar cuidadosamente la muestra de suelo en una pieza de papel. 
+f) A la probeta ya vacía echar 50 ml de agua destilada. 
+g) Anotar este volumen. 
+
+
+===== PÁGINA 42 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+42 
+ 
+h) Adicionar cuidadosamente el suelo a la probeta. 
+i) Agite la muestra con una bagueta durante la adición del suelo (con el fin 
+de expulsar completamente el aire). 
+j) Dejar reposar durante 05 minutos y leer el volumen de la mezcla suelo y 
+del agua. 
+k) Anote este resultado. 
+ 
+4.7.2 Método del cilindro 
+ 
+Se basa en la determinación de la masa de un volumen de suelo 
+inalterado, extraído con un cilindro de volumen conocido. se realiza 
+por lo tanto directamente en el campo. 
+ 
+a) Ubicar el campo a muestrear y limpiar dicha superficie. 
+b) Colocar el cilindro con sus bordes cortantes hacia el suelo y poner el 
+trozo de madera sobre él. 
+c) Intercalar entre la madera y el cilindro, un anillo de igual diámetro pero 
+de menor altura (esto con el fin de proteger la muestra de suelo de los 
+golpes del martillo). 
+d) Con el martillo golpear la madera sobre la zona donde se halla el 
+cilindro, hasta que este penetre completamente en el suelo. 
+e) Con una pala de jardinero retire la tierra de alrededor del cilindro hasta 
+el nivel bajo de la base inferior de este. 
+f) Con un cuchillo, cortar la tierra de alrededor del cilindro y luego de 
+extraído emparejar hasta el nivel de sus bases, inferior y superior. 
+g) Colocar las tapas y llevar al laboratorio. 
+h) Coloque el suelo en una capsula de porcelana o un platillo de aluminio y 
+llévelo a estufa a 105°C durante 24 horas. 
+i) Pesar el suelo y hacer los cálculos respectivos. 
+ 
+4.8 
+CALCULOS  
+ 
+4.8.1 Para el reporte de la Da, Dr y Espacio Poroso por el método de 
+la probeta haremos un ejemplo: 
+ 
+Datos: 
+ 
+Peso de la muestra de suelo (Tierra fina seca a estufa) 
+: 50 g 
+Volumen total del Suelo seco a estufa 
+ 
+ 
+: 34 ml 
+Volumen de agua añadida a la probeta 
+ 
+ 
+: 50 ml 
+Volumen de la mezcla suelo + agua  
+ 
+ 
+: 70 ml 
+ 
+Cálculos: 
+ 
+                                
+ 
+                 
+ 
+
+
+===== PÁGINA 43 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+43 
+ 
+ 
+                  
+    
+              
+ 
+        
+      
+ 
+                  
+ 
+ 
+                                          
+ 
+                                     
+ 
+                                             
+ 
+                         
+ 
+                   
+ 
+                                                           
+ 
+                               
+ 
+ 
+                         
+ 
+                                                     
+ 
+                             
+ 
+                          
+ 
+                  
+    
+                      
+ 
+           
+      
+ 
+                    
+ 
+ 
+                                  
+           
+     
+ 
+ 
+                 
+          
+ 
+                    
+
+
+===== PÁGINA 44 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+44 
+ 
+ 
+4.8.2 Para el reporte de Da, Dr y Espacio Poroso por el método del 
+cilindro haremos un ejemplo 
+ 
+ 
+Datos: 
+Peso de la muestra de suelo (Tierra fina seca a estufa) 
+: 248 g 
+Altura del cilindro 
+ 
+ 
+ 
+ 
+ 
+: 10 cm 
+radio del cilindro 
+ 
+ 
+ 
+ 
+ 
+: 05 cm 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+: 3.1415 
+ 
+                   
+    
+              
+ 
+ 
+                         
+ 
+                                 
+ 
+                                  
+ 
+                       
+ 
+ 
+                         
+      
+ 
+                             
+ 
+                            
+ 
+ 
+ 
+                       (   
+  
+   ) 
+ 
+                      (             
+           ) 
+ 
+                         
+ 
+ 
+Nota 01 .- En la mayoría de los suelos minerales, la densidad real (Dr) varia 
+dentro de límites muy estrechos (2.6 a 2.75 gr/cc) y para efectos prácticos 
+se considera un valor promedio de 2.65 gr/cc. 
+ 
+Nota 02 .- El espacio poroso varia con otros factores como la estructura, 
+materia orgánica, etc.. 
+ 
+
+
+===== PÁGINA 45 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+45 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 05. Descripción grafica de la prueba de Densidad aparente por el 
+método de la probeta. 
+50 gr suelo 
+Medir el volumen y 
+anotar 
+Vaciar la muestra 
+de suelo 
+Adicionar el suelo 
+Dejar reposar 
+05 minutos 
+50 ml de 
+Agua 
+destilada 
+Medir el volumen y 
+anotar 
+Medir el volumen 
+de la mezcla suelo 
+y agua, anotar 
+
+
+===== PÁGINA 46 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+46 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 06. Descripción grafica de la prueba de Densidad aparente por el 
+método del cilindro. 
+Limpiar el terreno 
+a muestrear 
+Colocar el cilindro 
+en el suelo
+Golpear con el martillo hasta que el 
+cilindro penetre completamente 
+Retirar el cilindro del suelo y 
+limpiar todos los bordes 
+Coloque las tapas de jebe y 
+traslade al laboratorio 
+LABORATORIO: 
+Coloque 
+la 
+muestra 
+a 
+estufa a 105°C por 24 
+horas, retire de la estufa y 
+pese la muestra, calcule 
+
+
+===== PÁGINA 47 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+47 
+ 
+ 
+CLASE TEXTURAL 
+DENSIDAD APARENTE 
+Arenoso 
+1.9 - 1.7 gr/cc 
+Franco Arenoso 
+1.7 - 1.5 gr/cc 
+Franco Limoso 
+1.5 - 1.3 gr/cc 
+Arcilloso 
+1.3 - 1.1 gr/cc 
+ 
+ 
+CLASE TEXTURAL 
+POROSIDAD (%) 
+Arenoso 
+28 – 36 
+Franco Arenoso 
+36 – 43 
+Franco Limoso 
+43 – 51 
+Arcilloso 
+51 – 58 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 48 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+48 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 49 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+49 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DEL 
+AGUA EN EL SUELO 
+CAPITULO 05 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 50 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+50 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 51 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+51 
+ 
+DETERMINACION DEL AGUA EN EL SUELO 
+ 
+5.1 
+OBJETIVOS 
+ 
+ 
+El presente documento  tiene el objetivo de dar a conocer el 
+procedimiento analítico para la determinación de agua en el suelo en 
+condiciones de laboratorio. 
+ 
+ 
+5.2 
+PRINCIPIO 
+ 
+ 
+El agua es un elemento indispensable para el aprovechamiento del 
+suelo como medio de cultivo, ya que la gran mayoría de las plantas cultivadas 
+requieren para desarrollarse normalmente de una adecuada provisión de 
+humedad en el suelo. La fase líquida del suelo se encuentra constituida por el 
+agua y iones sueltos en ella, formando la solución suelo. 
+ 
+ 
+5.3 
+FUNDAMENTO 
+ 
+La disponibilidad del agua para las plantas depende de la tensión por con 
+la cual es retenida por las partículas del suelo. A medida que el contenido de 
+agua disminuye, ya sea por la evaporación o por absorción de las plantas, estas 
+requerirán mayor energía para poder absorber agua. 
+La humedad del suelo es dinámica, se mueve constantemente de un 
+lugar a otro en respuesta a las fuerzas de movimiento del agua creadas por la 
+percolación, la evaporación, la irrigación, la lluvia, la temperatura y el uso de las 
+plantas. Para poder evaluar completamente las condiciones del agua del suelo 
+es necesario conocer la energía del agua, la cantidad de agua del suelo y la 
+forma en que las unidades están cambiando en relación con el tiempo. 
+ 
+5.4 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelo. 
+ 
+ 
+5.5 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor de laboratorio o a quien se le designe 
+en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de análisis tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar la aplicación del mismo. 
+
+
+===== PÁGINA 52 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+52 
+ 
+5.6 
+EQUIPOS, MATERIALES Y REACTIVOS 
+ 
+5.6.1 Equipo 
+ 
+- 
+Estufa. 
+- 
+Balanza analítica. 
+ 
+5.6.2 Materiales 
+ 
+- 
+Probeta de graduación única de 100 ml. 
+- 
+Recipiente de aluminio o papel (tara). 
+- 
+Suelo húmedo 
+- 
+Desecador. 
+- 
+Vasos Erlenmeyer. 
+- 
+Papel filtro. 
+- 
+Embudo. 
+- 
+Piceta. 
+ 
+5.6.3 Reactivos 
+ 
+- 
+Agua destilada. 
+ 
+5.7 
+DESARROLLO 
+ 
+5.7.1 Determinación 
+del 
+Porcentaje 
+de 
+Humedad 
+(método 
+gravimétrico) 
+ 
+a) Pesar 20 gr. de suelo húmedo (PSH). 
+b) Colocar en el recipiente y llevarlo a la estufa por 24 horas a 105°C. 
+c) Sacar de la estufa las muestras y pesar (PSS). 
+d) Determinar la humedad en porcentaje. 
+ 
+5.7.2 Determinación de la Capacidad de Campo (método de la 
+probeta) 
+ 
+a) Pesar una determinada cantidad de suelo, no mayor a 150 gr. 
+b) Llenar el suelo a las probetas y medir la altura. 
+c) Aplique suavemente 40 ml de agua al suelo. 
+d) Evaluar el paso de la humedad a través de la muestra en la probeta.  
+e) En función de la textura del suelo se deja la probeta por 24 a 48 hr. 
+f) Al término de este tiempo con una espátula retirar una muestra de suelo 
+húmedo (PSH) 
+g) Llevar a estufa por 24 horas a 105ºC. 
+h) Determinar el peso seco de la muestra (PSS) 
+i) Calcular el contenido de humedad a capacidad de campo. 
+ 
+ 
+
+
+===== PÁGINA 53 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+53 
+5.7.3 Determinación de la Retención de Agua (método de la 
+probeta) 
+ 
+a) En 02 probetas de 100 ml colocar embudos de 60mm 
+b) En los embudos colocar el papel filtro sin humedecer. 
+c) Pesar 20 gr de suelo seco y transferir a uno de los embudos con papel 
+filtro. 
+d) El 2° embudo será blanco para corrección. 
+e) Agregar 20ml de Agua destilada a cada embudo y tomar el tiempo en 
+que cae la primera gota.  
+f) Dejar drenar en su totalidad y tomar el tiempo en que cae la última gota. 
+g) Una vez terminada la filtración, extraer el total o una porción del suelo 
+que quedo en el papel filtro. 
+h) Determinar el peso húmedo (PSH). 
+i) Llevar a estufa a 105°C por 24 horas. 
+j) Determinar el peso seco del suelo (PSS). 
+k) Calcular la Máxima Capacidad de Retención. 
+l) Medir la cantidad de Agua drenada en la probeta y calcular el 
+porcentaje de retención 
+de humedad (% ret.), tomando en 
+consideración la corrección del blanco, que es el agua retenida con el 
+papel filtro. 
+m)  Pasar 
+todos 
+los datos a 
+la 
+tabla 
+de 
+resultados 
+para 
+los 
+correspondientes cálculos. 
+ 
+ 
+5.8 
+CALCULOS  
+ 
+5.8.1 Para el reporte de Porcentaje de Humedad por el método de la 
+probeta haremos un ejemplo: 
+ 
+ Aquí se determinan tanto la Humedad Gravimétrica como la 
+Volumétrica 
+Datos: 
+ 
+Peso de la muestra de suelo Húmeda (PSH) 
+ 
+: 20.00 gr 
+Peso de la muestra de suelo Seca (PSS) 
+ 
+ 
+: 14.89 gr 
+ 
+Cálculos: 
+ 
+ 
+                         
+   
+     
+ 
+ 
+                          
+     
+     
+ 
+                          
+
+
+===== PÁGINA 54 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+54 
+ 
+                                              
+                       
+     
+ 
+ 
+ 
+                                    
+            
+                  
+ 
+ Sabemos que la densidad del agua es 1 gr/cc y suponiendo que 
+nuestra densidad aparente del suelo muestreado sea de 1.25 
+gr/cc, entonces reemplazamos: 
+ 
+ 
+ 
+ 
+                                    
+           
+                          
+ 
+5.8.2 Para el reporte de Capacidad de Campo por el método de la 
+probeta haremos un ejemplo: 
+ 
+Datos: 
+ 
+Peso de la muestra de suelo Húmeda (PSH) 
+ 
+: 68.20 gr 
+Peso de la muestra de suelo Seca (PSS) 
+ 
+ 
+: 51.86 gr 
+ 
+Cálculos: 
+ 
+                                
+   
+     
+ 
+ 
+                                    
+     
+     
+ 
+                                 
+ 
+ 
+5.8.3 Para el reporte de Máxima Capacidad de Retención o 
+Porcentaje de Agua Retenida por el método de la probeta 
+haremos un ejemplo: 
+ 
+Datos: 
+ 
+Peso de la muestra de suelo Húmeda (PSH) 
+ 
+: 25.05 gr 
+Peso de la muestra de suelo Seca (PSS) 
+ 
+ 
+: 19.85 gr 
+Volumen de agua añadida 
+ 
+ 
+ 
+ 
+: 20.00 ml 
+
+
+===== PÁGINA 55 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+55 
+ 
+Cálculos: 
+ 
+ 
+                                       
+   
+     
+ 
+ 
+                                           
+     
+     
+ 
+                                        
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                                                  
+ 
+                                                                        
+ 
+                                                                 
+ 
+                          
+ 
+                    
+ 
+                                  
+                            
+ 
+           
+          
+ 
+            
+ 
+ 
+ 
+ 
+ 
+Hora de 
+Inicio 
+Hora 
+final 
+Tiempo de 
+drenaje 
+Agua 
+drenada 
+Agua 
+retenida 
+% 
+Ret. 
+Muestra 
+3:22 
+3:31 
+9 min 
+13ml 
+5ml 
+25% 
+Blanco 
+3:19 
+Agua 
+pura 
+ 
+18ml 
+2ml 
+10% 
+
+
+===== PÁGINA 56 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+56 
+ 
+Nota 01 .- La humedad gravimétrica expresa el contenido de humedad en 
+base al peso del  suelo. La humedad volumétrica expresa el contenido de 
+humedad del suelo en base al volumen de agua. 
+ 
+Nota 02 .- Los pesos propuestos en estas metodología de humedad solo 
+son como referencia, el encargado del laboratorio puede cambiarlas a 
+criterio dependiendo de la muestra que cuente, el principio será el mismo. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 57 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+57 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 07. Descripción grafica de la prueba de Humedad. 
+ 
+ 
+Pesar 20 gr de Suelo 
+húmedo
+Con los datos 
+obtenidos de 
+peso húmedo y 
+seco, calcule el 
+Porcentaje de 
+Humedad 
+Llevar a 
+estufa a 
+105°C * 24 Hs 
+Retirar de 
+la Estufa y 
+pesar 
+
+
+===== PÁGINA 58 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+58 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 08. Descripción grafica de la prueba de Capacidad de campo. 
+ 
+Adicionar 40 ml de 
+Agua 
+destilada 
+y 
+dejar pasar a través 
+de la Probeta 
+Pasar a la Probeta y 
+Medir la Altura
+Pesar un Suelo no 
+mayor a 150 gr
+Retires una muestra de 
+suelo húmedo de la probeta 
+Llevar a 
+estufa a 
+105°C * 24 Hs 
+Retirar de 
+la Estufa y 
+pesar 
+Calcule la Capacidad 
+de Campo 
+
+
+===== PÁGINA 59 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+59 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 09. Descripción grafica de la prueba de capacidad de retención. 
+ 
+ 
+Después del 
+suelo, adicionar 
+20 ml de Agua 
+Pesar 20 gr de Suelo 
+húmedo
+Medir la cantidad de 
+Agua drenada en las 
+02 probetas y calcular 
+el 
+Porcentaje 
+de 
+retención de Agua 
+Retirar el suelo 
+del papel filtro y 
+determinar su 
+peso húmedo 
+Llevar a 
+estufa a 
+105°C * 24 Hs 
+Retirar de 
+la Estufa y 
+pesar 
+Calcule la Máxima 
+Capacidad de 
+retención 
+
+
+===== PÁGINA 60 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+60 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 61 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+61 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DE LA 
+VELOCIDAD DE INFILTRACION 
+CAPITULO 06 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 62 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+62 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 63 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+63 
+ 
+DETERMINACION DE LA VELOCIDAD DE INFILTRACION 
+        METODO DE LOS CILINDROS INFILTROMETROS 
+ 
+6.1 
+OBJETIVOS 
+ 
+ 
+Las pruebas de infiltración tienen como objetivo primordial de obtener 
+los datos necesarios para el diseño de sistemas de riego como son surcos y 
+melgas, riego por aspersión, riego localizado y drenaje que están 
+en función de la velocidad básica promedio de infiltración y lamina acumulada 
+a infiltrase. 
+ 
+6.2 
+PRINCIPIO 
+ 
+ 
+Es la capacidad del suelo de absorber agua  a través de la superficie del 
+suelo: la velocidad de infiltración es la relación entre la lámina de agua 
+infiltrada y el tiempo en que se infiltra dicha lamina. Las unidades en que 
+normalmente se expresan son: cm/hora, cm/minuto, mm/hora o mm/minuto. 
+ 
+ 
+ 
+6.3 
+FUNDAMENTO 
+ 
+ 
+La infiltración es el movimiento del agua de la superficie hacia el interior 
+del suelo. La infiltración es un proceso de gran importancia económica, es 
+vista por el ingeniero como un proceso de pérdida y por el agricultor como una 
+ganancia. Del agua infiltrada se proveen casi todas las plantas terrestres y 
+muchos animales; alimenta al agua subterránea y a la vez a la mayoría de las 
+corrientes en el período de estiaje; reduce las inundaciones y la erosión del 
+suelo. 
+En el proceso de infiltración se pueden distinguir tres fases: 
+Intercambio. Se presenta en la parte superior del suelo, donde el agua 
+puede retornar a la atmósfera por medio de la evaporación debido al 
+movimiento capilar o por medio de la transpiración de las plantas. 
+ 
+Transmisión. Ocurre cuando la acción de la gravedad supera a la de la 
+capilaridad y obliga al agua a deslizarse verticalmente hasta encontrar 
+una capa impermeable. 
+ 
+Circulación. Se presenta cuando el agua se acumula en el subsuelo 
+debido a la presencia de una capa impermeable y empieza a circular 
+por la acción de la gravedad, obedeciendo las leyes del escurrimiento 
+subterráneo. 
+ 
+
+
+===== PÁGINA 64 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+64 
+a. Capacidad de infiltración 
+Es la cantidad máxima de agua que un suelo puede absorber por unidad de 
+superficie horizontal y por unidad de tiempo. Se mide por la altura de agua que 
+se infiltra, expresada en mm/hora. 
+ 
+La capacidad de infiltración disminuye hasta alcanzar un valor casi 
+constante a medida que la precipitación se prolonga, y es entonces cuando 
+empieza el escurrimiento. A la lluvia que es superior a la capacidad de 
+infiltración se le denomina lluvia neta (es la que escurre). A la lluvia que cae en 
+el tiempo en que hay lluvia neta se le llama lluvia eficaz, por lo tanto, la lluvia 
+neta equivale a la lluvia eficaz. 
+b. Factores que intervienen en la capacidad de infiltración: 
+ 
+ Tipo de suelo. Entre mayor sea la porosidad, el tamaño de las 
+partículas y el estado de fisura miento del suelo, mayor será la 
+capacidad de infiltración. 
+ 
+ Grado de humedad del suelo. La infiltración varía en 
+proporción inversa a la humedad del suelo, es decir, un suelo 
+húmedo presenta menor capacidad de infiltración que un suelo 
+seco. 
+ 
+6.4 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica directamente en campo 
+ 
+6.5 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor de campo o a quien se le designe en 
+su ausencia la correcta aplicación de las indicaciones del presente documento. 
+El personal de monitoreo  tiene la responsabilidad de ejecutar adecuadamente 
+e informar a sus superiores las observaciones que pudieran imposibilitar la 
+aplicación del mismo. 
+ 
+6.6 
+EQUIPOS, MATERIALES Y REACTIVOS 
+ 
+ 
+6.6.1 Materiales 
+ 
+- 
+Juego de cilindros infiltrometros de acero galvanizado de 2 mm 
+de espesor. 
+- 
+Una plancha metálica o tablones de madera. 
+- 
+gancho sujetador de la regla graduada. 
+- 
+cronometro. 
+- 
+comba 
+- 
+Nivel. 
+- 
+Plástico. 
+
+
+===== PÁGINA 65 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+65 
+ 
+6.6.2 Reactivos 
+ 
+- 
+Agua destilada. 
+ 
+6.7 
+DESARROLLO 
+Instalación 
+ 
+Seleccionar el sitio para la instalación asegurando que esté libre de fisuras, 
+piedras, hóyales de animales, materia orgánica. Evitar sitios donde hay 
+mucho pisoteo de animales o maquinaria. 
+ 
+Asegurar que el suelo escogido sea representativo del área bajo 
+consideraciones o de variabilidad que se requiere medir. 
+ 
+Colocar el cilindro interior y con mucho cuidado introducirlo al terreno con 
+el tablón y comba. El cilindro debe entrar verticalmente al terreno. Nunca 
+se tratara de introducir el cilindro pegando primero a un lado y luego al 
+otro. 
+ 
+La profundidad de entrada al suelo debe ser de por lo menos 15 cm. La 
+buena instalación del cilindro interior es mucho mas critica que el de 
+cilindro exterior. La instalación de este cilindro es más profunda que le del 
+exterior este cilindro es más largo. 
+ 
+Prueba: 
+ 
+Llenar el cilindro exterior con agua a una altura de por lo menos 05 cm y 
+mantener un nivel durante la prueba. La profundidad de este no 
+es crítica pero siempre debe haber agua en este cilindro durante la prueba. 
+ 
+Coloque el plástico en el fondo del cilindro interior, para protección contra 
+el golpe del agua, se llena el cilindro con agua a una altura de 10 – 12 cm 
+lo más rápido posible. 
+ 
+Quitar del cilindro interior el plástico. 
+ 
+Hacer la medida inicial rápidamente después de echar agua en el cilindro 
+para minimizar el error de infiltración durante el tiempo inicial. 
+ 
+El cilindro debe estar marcado para que las medidas siguientes siempre se 
+hagan en el mismo lugar. 
+ 
+Registrar la medida y el tiempo correspondiente. 
+ 
+Hacer medidas siguientes a intervalos periódicos y registrar los datos. Los 
+intervalos iníciales pueden ser de 1, 3, 5, 10, 20, 40 minutos al comenzar la 
+
+
+===== PÁGINA 66 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+66 
+prueba y luego de la primera hora se puede alargar estos 
+intervalos cada 30 – 60 minutos. 
+ 
+La duración de la prueba varia de acorde a la clase textural del suelo. 
+ 
+6.8 
+CALCULOS  
+ 
+6.8.1 Para el reporte de la Velocidad de infiltración por el 
+método de los cilindros de Infiltración haremos un 
+ejemplo: 
+ 
+HORA 
+Tiempo de 
+oportunidad (min) 
+Lamina Infiltrada 
+(cm) 
+Velocidad de Infiltración 
+(cm/hr) 
+Parcial 
+Acumulado 
+Parcial 
+Acumulado 
+Instantánea 
+Promedio 
+9:00 
+00 
+00 
+00 
+00 
+00 
+00 
+9:01 
+01 
+01 
+0.90 
+0.90 
+54.00 
+54.00 
+9:02 
+01 
+02 
+0.50 
+1.40 
+30.00 
+42.00 
+9:03 
+01 
+03 
+0.70 
+2.10 
+42.00 
+42.00 
+9:04 
+01 
+04 
+0.40 
+2.50 
+24.00 
+37.50 
+9:05 
+01 
+05 
+0.35 
+2.85 
+21.00 
+34.20 
+9:06 
+01 
+06 
+0.30 
+3.15 
+18.00 
+31.50 
+9:07 
+01 
+07 
+0.35 
+3.50 
+21.00 
+30.00 
+9:10 
+03 
+10 
+0.75 
+4.25 
+15.00 
+25.50 
+9:13 
+03 
+13 
+0.70 
+4.95 
+14.00 
+22.80 
+9:16 
+03 
+16 
+0.80 
+5.75 
+16.00 
+21.60 
+9:21 
+05 
+21 
+1.30 
+7.05 
+15.60 
+20.1 
+9:26 
+05 
+26 
+1.80 
+8.85 
+21.60 
+20.40 
+9:31 
+05 
+31 
+1.20 
+10.05 
+14.40 
+19.40 
+9:41 
+10 
+41 
+2.60 
+12.65 
+15.60 
+18.50 
+9:51 
+10 
+51 
+2.80 
+15.45 
+16.8 
+18.10 
+10:01 
+10 
+61 
+2.80 
+18.25 
+16.80 
+17.90 
+10:21 
+20 
+81 
+4.90 
+23.15 
+14.7 
+17.10 
+11:41 
+20 
+101 
+4.20 
+27.35 
+12.60 
+16.20 
+12:21 
+40 
+141 
+8.40 
+35.75 
+12.60 
+15.20 
+13:21 
+60 
+201 
+12.30 
+48.05 
+12.30 
+14.30 
+ 
+ 
+Realizaremos un ejemplo calculando solo los resultados de la fila del 
+cuadro de las 9:02 horas para todos los parámetros: 
+ 
+Cálculos: 
+ 
+                                             
+ 
+                                                     
+ 
+                      
+ 
+                   
+
+
+===== PÁGINA 67 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+67 
+ 
+ 
+                                                     
+ 
+                                         
+ 
+                        
+ 
+                    
+ 
+ 
+                          
+                   
+ 
+                  
+        
+ 
+                        
+ 
+ 
+                       
+                  
+ 
+                  
+        
+ 
+                        
+ 
+ 
+ 
+                                                     
+ 
+                      
+ 
+                   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 68 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+68 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 10. Descripción grafica de la prueba de Infiltración. 
+ 
+Limpiar la zona de Prueba 
+Plástico 
+Registre la 
+medida en cm y 
+controle el 
+tiempo 
+correspondiente 
+Adicionar agua en 
+ambos cilindros, 
+luego retirar el 
+plástico del cilindro 
+central
+En Gabinete realice 
+el cuadro 
+correspondiente y 
+calcule la Velocidad 
+de Infiltración en 
+cm/hr. 
+Colocar los 
+cilindros de 
+Infiltración 
+ 
+ 
+Regla 
+Graduada 
+
+
+===== PÁGINA 69 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+69 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DEL pH 
+Y C.E 
+CAPITULO 07 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 70 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+70 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 71 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+71 
+ DETERMINACION DEL pH Y COND. ELECTRICA 
+          RELACION SUELO-AGUA 1 : 1 
+ 
+7.1 
+OBJETIVOS 
+ 
+ 
+El presente documento  tiene el objetivo de dar a conocer el 
+procedimiento analítico para la determinación del parámetro “pH” de las 
+muestras que ingresan al laboratorio. 
+ 
+7.2 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelos, sedimentos, 
+fertilizantes, tejido vegetal (foliar), compost, humus y aguas. 
+ 
+7.3 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor del laboratorio o a quien se le 
+designe en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de análisis tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar a aplicación del mismo. 
+ 
+7.4 
+INSTRUMENTOS, MATERIALES Y REACTIVOS 
+ 
+7.4.1 Instrumento 
+ 
+- 
+pH-metro.- Debe contarse con un pH-metro de mesa o portátil 
+con una resolución de 0.01 unidad internacionales de pH. 
+- 
+Conductimetro.- Debe medir la conductividad eléctrica con 
+resolución de 10 µS/cm. 
+ 
+7.4.2 Materiales 
+ 
+- 
+Agitador de muestras (para 33 muestras) 
+- 
+B-11 (rack de polietileno de 11 frascos) 
+- 
+Dispensador de laboratorio capas de dispensar 25 ml 
+- 
+Tara de muestra de 10 ml  
+- 
+Espátula 
+ 
+7.4.3 Reactivos 
+ 
+- 
+Buffer de calibración de pH de 4.01 
+- 
+Buffer de calibración de pH de 7.00 
+- 
+Buffer de calibración de pH de 10.01 
+- 
+Estándar de conductividad eléctrica de 1412 µS/cm 
+- 
+Estándar de conductividad eléctrica de 0.0146 mS/cm 
+- 
+Agua destilada fresca 
+
+
+===== PÁGINA 72 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+72 
+ 
+ 
+7.5 
+DESARROLLO 
+ 
+a. Antes de realizar la determinación de pH y Conductividad Eléctrica 
+(C.E.) el instrumento debe calibrarse según las instrucciones del 
+fabricante. 
+ 
+b. Seleccione las muestras a analizar en la mesa de trabajo y con la tara de 
+10 ml extraiga 20 ml de la  muestra del interior del sobre. Luego vierta la 
+muestra sobre los frascos del rack (B-11). 
+ 
+c. Con un dispensador de laboratorio dispense 20 ml de agua destilada 
+fresca. (relación 1:1) 
+ 
+d. Lleve el rack B-11 al agitador de muestras y agite las muestras por 
+espacio de 10 minutos, luego apague el agitador y deje 05 minutos en 
+reposo, a continuación tome la lectura de pH, en el pH-metro 
+ 
+e. Inmediatamente tape los frascos y dejar las muestras en reposo por 4 
+horas a más. 
+ 
+f. Destape los frascos y a continuación realice la lectura de C.E en el 
+sobrenadante de las muestras. 
+ 
+g. En el caso de muestras tipo fertilizante, tejido vegetal, compost y humus; 
+prepare  en la relación muestras: agua 1:2 (10 ml de muestras (tara) más 
+20 ml de agua) o en pasta saturada (según observe la muestra), y en 
+caso de muestras de agua, simplemente introduzca los electrodos en el 
+frasco de la muestra. 
+ 
+h. Registre los datos en el Hoja de trabajo 
+ 
+ 
+7.6 
+CALCULOS  
+ 
+ 
+No es necesario realizar cálculo alguno para el reporte de pH, los datos 
+se toman tal como indica el instrumento informando la relación muestra: agua 
+utilizada para el ensayo. 
+ 
+Para el reporte de Conductividad Eléctrica debe realizar el siguiente cálculo: 
+ 
+ 
+ 
+dS/m  =   Lectura (µS/cm) / 1000 
+ 
+ 
+En el caso de muestras cuyos valores den mayor a 1.0 mS/cm; repita el 
+experimento en pasta saturada (añada agua lentamente en 10 g de muestra 
+hasta “punto de espejo”) 
+ 
+
+
+===== PÁGINA 73 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+73 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 11. Descripción grafica de la prueba de pH y C.E. 
+ 
+20 ml  suelo 
+20 ml Agua 
+destilada 
+Agitar 10 min, dejar 
+reposar 05 min 
+Medir lectura 
+de pH en el 
+potenciómetro 
+Dejar reposar 
+por 04 horas y 
+medir lectura de 
+Conductividad 
+eléctrica 
+Potenciómetro 
+Conductimetro 
+
+
+===== PÁGINA 74 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+74 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 75 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+75 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DE 
+CARBONATOS 
+CAPITULO 08 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 76 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+76 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 77 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+77 
+ 
+DETERMINACION DEL CARBONATO DE CALCIO 
+         MÉTODO GASO-VOLUMETRICO 
+ 
+ 
+8.1 
+OBJETIVOS 
+ 
+ 
+El presente documento  tiene el objetivo de dar a conocer el 
+procedimiento analítico para la determinación de Carbonato de Calcio en 
+muestras de suelos, aunque no necesariamente el método utilizado exhiba  la 
+presencia de Carbonato como tal. 
+ 
+8.2 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelos y sedimento 
+para lo cual se utiliza el Método de Collins. 
+ 
+8.3 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor del laboratorio o a quien se le 
+designe en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de análisis tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar a aplicación del mismo. 
+ 
+8.4 
+INTRUMENTO, EQUIPOS, MATERIALES Y REACTIVOS 
+ 
+8.4.1 Instrumento 
+ 
+- 
+Balanza analítica con una precisión de 0.001 g 
+ 
+8.4.2 Equipo y Materiales 
+ 
+- 
+Generador de CO2 según Collins (véase anexo 1) 
+- 
+Cubeta porta muestra de 5 ml 
+ 
+8.4.3 Reactivos 
+ 
+- 
+Ácido clorhídrico al 50% (uso comercial) 
+- 
+Agua des-ionizada o destilada 
+ 
+8.5 
+DESARROLLO 
+ 
+a. Pesar 1.00 ± 0.01 g de muestra en una cubeta porta muestra, llevarla 
+con una pinza al interior del frasco de reacción. 
+ 
+
+
+===== PÁGINA 78 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+78 
+b. Luego tape herméticamente el frasco de reacción y abra la 
+llave de purga de aire del Calcímetro. 
+ 
+c. Cuando las presiones internas y externa del sistema se equilibren; 
+nivele la marca de agua en el tubo de lectura a menos diez (-10) 
+levantando o bajando el reservorio de agua, luego cierre lentamente la 
+llave de purga 
+ 
+d. Abra la llave de paso de la solución de acido y deje caer 10 ml de este 
+al interior del frasco de reacción (observe el tubo graduado), luego 
+cierre la llave. 
+ 
+e. Con una mano sostenga firmemente el frasco de reacción y con la otra 
+mantenga tapado el frasco proceda a agitar levemente hasta conseguir 
+que la cubeta porta muestra  derrame el contenido de la muestra sobre 
+el fondo del frasco y se produzca una reacción completa de la muestra 
+con la solución acida. 
+ 
+f. Inmediatamente registre el valor máximo alcanzado por el CO2 en el 
+desplazamiento de agua en el tubo de lectura del calcímetro.  
+ 
+ 
+8.6 
+CALCULOS  
+ 
+Para el reporte de Carbonato se debe realizar el siguiente cálculo: 
+ 
+Vol. de CO2 * 0.44    
+ 
+ 
+      % CaCO3   =  ----------------------------------- 
+     Peso (g) 
+ 
+ 
+8.7 
+CONTROL DE CALIDAD 
+ 
+Este método debe tener una precisión de ± 1 %. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 79 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+79 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+   
+ 
+ 
+Figura N° 12. Calcímetro de COLLINS 
+Reservorio 
+Llave de 
+purga 
+Tubo de 
+lectura 
+Frasco de 
+reacción 
+Contenedor de 
+HCl  
+
+
+===== PÁGINA 80 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+80 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 81 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+81 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DE 
+CARBONO ORGANICO 
+CAPITULO 09 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 82 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+82 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 83 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+83 
+DETERMINACION DEL CARBONO ORGANICO 
+          METODO DE WALKLEY Y BLACK 
+ 
+9.1 
+OBJETIVOS 
+ 
+ 
+El presente documento  tiene el objetivo de dar a conocer el 
+procedimiento analítico para la determinación del Carbono  Orgánico, Materia 
+Orgánica usando la técnica de Walkley y Black. 
+ 
+9.2 
+FUNDAMENTO 
+ 
+La materia orgánica es evaluada por medio del carbono orgánico, el 
+cual se determina en forma directa por combustión cuantitativa o indirecta 
+basada en la reducción del ión Cr2  O7
+=2  por la materia orgánica. 
+ 
+ 
+Consiste en oxidar la materia orgánica mediante dicromato de potasio; 
+la materia oxidable es oxidada por Cr2O7
+=2, el exceso de este ión es 
+determinado por titulación con una solución valorada de Fe ( NH4 )2 ( SO4 )20.5 
+N y la cantidad de sustancia oxidada es calculada en la cantidad de dicromato 
+reducida que multiplicado por el factor   de Van Vammelen 1.724, nos da en 
+contenido de materia orgánica  
+ 
+ 
+Este método  es un proceso de óxido - reducción: El agente oxidante es 
+el dicromato de potasio ( K2Cr207) . La semireacción de oxidación del dicromato 
+es : 
+                                      Cr2  O7
+=+  14 H + + 6 e      2 Cr+++  +  7 H2 O 
+ 
+ 
+La adición del H2 SO4 a la solución tiene dos razones: 
+ 
+a ) Que la fuerza oxidante del dicromato depende de la concentración del ión 
+H+, cuando más bajo es el pH, mayor fuerza de oxidación. En soluciones 
+neutras o alcalinas el ión crómico, Cr+++, forma un óxido hidratado insoluble y el 
+ión dicromato se convierte en ión cromato. Según la reacción:              
+                        Cr2  O7
+=     + 2 OH       2 Cr O4
+=    +  H2 0 
+ 
+b ) La reacción  
+ 
+H2 SO4   +    H2 O         H SO4 +    H3 O+ 
+ 
+ 
+Es una reacción muy exotérmica, causando un fuerte incremento de 
+temperatura y ésta alta temperatura favorece la oxidación de la materia 
+orgánica. Al final de la oxidación, el exceso de K2  Cr2  07   es titulado con una 
+solución de Fe++
+. 
+ 
+ 
+El punto final de la titulación es establecido con el uso del indicador de 
+óxido-reducido. En el cual, a un exceso de iones ferrosos, el indicador cambia 
+de un color azul a un color verde brillante 
+
+
+===== PÁGINA 84 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+84 
+ 
+ 
+9.3 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo suelos 
+ 
+9.4 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor del laboratorio o a quien se le 
+designe en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de analistas tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar la aplicación del mismo. 
+ 
+9.5 
+INSTRUMENTOS, MATERIALES Y REACTIVOS 
+ 
+9.5.1 Instrumento 
+ 
+- 
+Balanza analítica con una precisión de 0.001 gr. 
+ 
+9.5.2 Equipos y Materiales 
+ 
+- 
+Erlenmeyer de 125 ml. 
+- 
+Espátula. 
+- 
+Dispensador de laboratorio capas de dispensar 25 ml. 
+- 
+Picetas. 
+- 
+Vasos Beacker de 100 ml. 
+- 
+Valorador o titulador automático. 
+ 
+9.5.3 Reactivos 
+ 
+- 
+Dicromato de Potasio 1 N. 
+- 
+Ácido sulfúrico concentrado. 
+- 
+Solución de sulfato ferroso 0.5 N. 
+- 
+Agua destilada. 
+ 
+9.6 
+DESARROLLO 
+ 
+9.6.1 Preparación de soluciones 
+ 
+Solución de Dicromato de Potasio 1N 
+ 
+Pesar 49.024 g de la sal previamente secada a 110 ºC por 4 
+horas, (haga las correcciones de peso según el peso 
+molecular y el porcentaje de pureza según el fabricante), 
+disuelva en un litro de agua. 
+ 
+ 
+
+
+===== PÁGINA 85 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+85 
+ 
+Solución de Sal de Mohr 0.5 N 
+ 
+Pesar 196 gr de Sulfato ferroso amoniacal y disolver en 500 
+ml de agua, agite, luego añada 20 ml de ácido sulfúrico, 
+disuelva completamente la sal y complete a un litro. 
+Mantenga la solución en un frasco oscuro. 
+ 
+Solución de di-fenilamina sulfúrico 
+ 
+Pesar 0.5 gr de di-fenilamina, echarlo en un vaso beacker 
+con 20 ml de agua destilada, añadir 50 ml de ácido sulfúrico. 
+ 
+ 
+9.6.2 Determinación de Carbono Orgánico 
+ 
+a) Pese 0.50 ±0.01 g de muestra en un Erlenmeyer. 
+ 
+b) Con un dispensador añadir 10.00 ml de la solución de Dicromato 
+de potasio 1 N, agitar manualmente. 
+ 
+c) Luego con mucho cuidado añada 10 ml de ácido sulfúrico y agite 
+manualmente por un tiempo de un minuto. 
+ 
+d) Observe si se ha obtenido un color pardo, de no obtener el color 
+pardo y la coloración obtenida es verdusca, agregamos 10 ml 
+más de dicromato de potasio 1N. 
+ 
+e) Deje la mezcla en reposo a temperatura ambiente por 30 
+minutos. 
+ 
+f) Enrazar a 100 ml con agua destilada y dejar reposar por un 
+espacio de 2 h. 
+ 
+g) Tomar 10 ml de esta solución en un vaso de precipitado y 
+agregar de 2 a 3 gotas del indicador  di-fenilamina sulfúrica. 
+ 
+h) Titular con la solución de sulfato ferroso 0.5 N. El cambio de 
+color verde oscuro a verde brillante indicará el final de la 
+titulación, anotar el gasto de la solución de la sal de Morh. 
+ 
+i) Paralelamente realizar un blanco (sin muestra). 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 86 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+86 
+ 
+9.7 
+CALCULOS  
+ 
+ 
+Para el reporte de carbono orgánico por el método de Walkley y Black 
+haremos un ejemplo: 
+ 
+(1) Calculo del  contenido de materia orgánica considerando los siguientes 
+valores: 
+ 
+ 
+Datos:  
+ 
+  
+Peso Muestra   
+ 
+: 0.5 g 
+    
+ 
+Vol. Dic. 1N   
+ 
+: 10 ml 
+ 
+  
+ 
+Vol. total    
+ 
+ 
+: 100 ml 
+ 
+  
+ 
+Alícuota  
+ 
+ 
+: 10 ml 
+ 
+  
+ 
+Gasto Sal de Mohr 0.5 N  
+: En el blanco    
+2.3 ml 
+ 
+  
+ 
+ 
+ 
+ 
+              En la muestra   
+1.95 ml 
+ 
+(2) Determinación del volumen de dicromato que no reacciono con la M.O. 
+ 
+Prueba en Blanco: 
+2.3 ml Sal de Mohr 
+ 
+10 ml de alícuota 
+ 
+x 
+ 
+ 
+100 ml 
+ 
+x = 23 ml de Sal de Mohr 
+ 
+ regla de 3 inversa 
+ 
+23 ml Sal de Mohr 
+ 
+1.0 N 
+ 
+x 
+ 
+ 
+0.5 N 
+ 
+x = 11.50 ml de Sal de Mohr 
+ 
+ Factor de corrección 
+ 
+  
+                          
+                              
+                 
+ 
+  
+ 
+ 
+ 
+En muestra de suelo 
+ 
+1.95 ml Sal de Mohr 
+ 
+10 ml de alícuota 
+ 
+x 
+ 
+ 
+100 ml 
+ 
+x = 19.5 ml de Sal de Mohr 
+ 
+ regla de 3 inversa 
+ 
+19.5 ml Sal de Mohr 
+ 
+1.0 N 
+ 
+x 
+ 
+ 
+0.5 N 
+ 
+x = 9.75 ml de Sal de Mohr (gasto técnico) 
+ 
+
+
+===== PÁGINA 87 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+87 
+ 
+                            
+ 
+                                            
+ 
+ 8.4786 ml, es el dicromato en exceso que no reacciono con la M.O. 
+ El gasto real es también llamado el gasto corregido de la muestra. 
+ 
+(3) Determinación del volumen del dicromato que reacciono en la oxidación 
+del Carbono Orgánico de la Materia orgánica. 
+ 
+                                             
+ 
+                                               
+ 
+(4) Conversión del volumen de gasto a porcentaje de Carbono 
+ 
+                                                
+ 
+                           
+                
+ 
+ se debe considerar que en el método de Walkley-Black se oxida el 75% 
+del Carbono orgánico y que por lo tanto el peso equivalente se toma 
+como 4: 
+ 
+ 
+ 
+Por lo tanto:  
+         
+       
+ 
+ donde 12 es la masa o peso atómico, el resultado en gr se lleva a mg. 
+ 
+        
+  
+ 
+                       
+ 
+ los 3 mg C se considera como 4 mg C 
+ 
+(5) Hallando el porcentaje de Carbono Orgánico 
+ 
+   
+ 
+Entonces decimos que: 
+ 
+1 meq C 
+ 
+4 mg C 
+ 
+1.5214 meq C  
+x 
+ 
+x = 6.0856 mg C 
+ 
+ 
+6.0856 mg C 
+ 
+500 mg suelo 
+ 
+x 
+ 
+ 
+100 mg suelo 
+ 
+x = 1.2171 % C 
+ 
+ 
+   
+ 
+El porcentaje de Carbono Orgánico es 1.2296 % 
+ 
+
+
+===== PÁGINA 88 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+88 
+(6) Hallando el porcentaje de Materia Orgánica 
+ 
+                  
+ 
+                     
+               
+ 
+      
+= Factor de Van Vammelen (considera que el 58% de M.O es      
+carbón; así tenemos 100/58=1.724 
+ 
+(7) Hallando el porcentaje de Nitrógeno total 
+ 
+                
+ 
+                   
+            
+ 
+     
+    = Se considera que el 5 % de la M.O es N.T. 
+ 
+Formula final 
+ 
+                         
+            (  )  
+ 
+Donde: 
+ 
+ 
+VD  = Volumen de dicromato que reacciono en la oxidación del carbono orgánico. 
+ 
+ 
+               
+ 
+ 
+Donde: 
+ 
+10= Volumen de Dicromato usado en el Blanco 
+Gm    = Gasto en la titulación de la muestra. 
+Gb= Gasto en la titulación del blanco. 
+Gb= En caso se adicionara 10 ml más de dicromato a la muestra, nuestro  
+ 
+ gasto de titulación en la muestra seria mayor que en el blanco, en ese  
+ 
+ caso GB se multiplicaría por 2 antes de reemplazarlo en la formula 
+Gcm  = Gasto corregido en la muestra 
+ 
+ 
+Factor de corrección: 
+ 
+ 
+𝒇𝒄 
+     
+(
+                                          
+                   
+) 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 89 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+89 
+𝒇𝒄 
+     
+(
+          
+  
+) 
+                      𝒇𝒄 
+     
+           
+ 
+ 
+𝒇𝒄        
+     
+ 
+ 
+ 
+Gasto Corregido en la muestra: 
+ 
+ 
+ 𝒄  (                    
+                    )                           
+ 
+ 
+ 𝒄  (          
+   
+)     
+ 
+ 𝒄            
+ 
+ 
+ 𝒄       
+ 
+ 
+La Formula final seria 
+ 
+ 
+       (         )               
+            (  ) 
+ 
+ 
+ 
+      
+ (   (    ) (
+  
+    ))              
+             (  )
+ 
+ 
+ 
+     
+(        
+    )             
+             (  )
+ 
+ 
+ 
+9.8 
+CONTROL DE CALIDAD 
+ 
+ 
+En las muestras de suelos por el Método Walkley y Black debe existir 
+una precisión de 5 %. 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 90 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+90 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 13. Descripción grafica de la prueba de Carbono orgánico 
+0.5 gr de suelo 
+10 ml de dicromato de potasio 
+10 ml de Ácido Sulfúrico 
+Debe ponerse de color Pardo, si 
+esta Verde adicionar 10 ml de 
+Dicromato de Potasio 
+Enrazar a 100 
+ml con Agua 
+Destilada 
+Alícuota de 10 ml 
+3 gotas de di-fenilamina 
+Titular con Sal de Mohr 
+Para el blanco realizar el mismo procedimiento 
+pero sin muestra de suelo
+
+
+===== PÁGINA 91 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+91 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DEL 
+NITROGENO TOTAL 
+CAPITULO 10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 92 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+92 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 93 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+93 
+ 
+DETERMINACION DEL NITROGENO TOTAL 
+   METODO DE KJELDHAL 
+ 
+10.1 
+OBJETIVOS 
+ 
+ El presente documento  tiene el objetivo de dar a conocer el procedimiento 
+analítico para la determinación de Nitrógeno Total por digestión, destilación y 
+titulación (DDT).. 
+ 
+ 
+10.2 
+PRINCIPIO 
+ 
+Un número bastante grande de compuestos nitrogenados son 
+encontrados en los suelos. El método clásico para el análisis de N es el 
+procedimiento Kjeldahl. En el correr de los años. Diferentes intentos para 
+mejorar o remplazar el procedimiento Kjeldahl han sido realizados. Sin 
+embargo. El procedimiento clásico se mantiene como estándar. 
+ 
+10.3 
+FUNDAMENTO 
+                
+ 
+La muestra sufre un proceso de digestión con una mezcla catalizadora 
+que contiene H2SO4 y K2SO4. La digestión se realiza en presencia de calor y 
+se usa un balón de cuello alargado. 
+ 
+La presencia de H2SO4 cumple con la finalidad de destruir el material 
+carbonaceo, liberando el N en la forma NH3 y a la vez captura el NH3 y forma 
+un compuesto de tipo (NH4)2SO4. La reacción química es:  
+H2SO4 + compto carbonaceo + calor             CO2 + H2O + SO3 + NH3 (g) . (1)   
+                                 NH3 (g) + H2SO4              (NH4)2SO4 
+ 
+ 
+          (2) 
+ 
+El K2SO4 usado sirve para elevar el punto de ebullición del H2SO4; 
+acelerar la reacción y prevenir las pérdidas de N por volatizacion. 
+ 
+ La mezcla catalizadora acelera la reacción del H2SO4 con los 
+compuesto orgánicos. 
+ 
+El cuello alargado del balo Kjeldahl sirve como un condensador para 
+prevenir las pérdidas del H2SO4. Una pérdida excesiva del líquido en el balón, 
+de tal forma que el contenido interno da la apariencia de estar seco, puede 
+producir perdidas del N, de acuerdo a la siguiente ecuación: 
+                               (NH4)2SO4 + calor           2NH3 + H2SO4                                       (3) 
+ 
+Cuando el proceso de digestión se inicia, la mezcla de muestra y 
+solución de ataque se vuelve oscura (negra). Esto es causado por la formación 
+de compuesto de carbón. Pero como el proceso continua, el material oscuro  
+
+
+===== PÁGINA 94 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+94 
+ 
+desaparece a medida que el carbono es oxidado a CO2 con la consiguiente 
+reducción del H2SO4 a H2O y formación de gases sulfurosos. Por lo tanto, un 
+sistema de escape es necesario para la remoción de estos gases. Una 
+coloración clara de toda la mezcla es un indicador de que todos los 
+compuestos nitrogenados han sido destruidos. 
+ 
+Un sistema de destilación es usado para realizar la determinación 
+cuantitativa del (NH4)2SO4 (o nitrógeno) en la solución que ha sufrido la 
+digestión. Una cantidad de NAOH es adicionada en el proceso de destilación y 
+que tiene la finalidad de neutralizar el H2SO4 no usado durante la digestión y a 
+la vez dar un carácter alcalino a la solución. El N es así liberado en la forma de 
+NH3 de este sistema alcalino y cuya ecuación de reacción es:       
+ NaOH + H2SO4                                                   Na2SO4 + H2O                     (4) 
+ (NH4)2SO4 + calor + ph alcalino                       2NH3 + H2SO4                        (5) 
+H2SO4 + NaOH           
+    Na2SO4 + H2O                     (6) 
+ 
+El condensador usado en el sistema de destilación sirve para enfriar el 
+flujo gaseoso, el cual reacciona con el NH3 para formar NH4OH, de acuerdo a 
+la siguiente reacción:                   
+                                   NH3 + H2O                         NH4 (OH)  
+ 
+       (7) 
+ 
+El NH4 (OH) destilado es recolectado en una solución acida (ácido 
+bórico), de tal forma que se produce la siguiente ecuación:                                         
+                               NH4 + H3BO3                           H2O + NH3H2BO3                     (8) 
+ 
+El pH del ácido débil, bórico, es menor que 5.0; pero como el NH4 (OH) 
+es destilado dentro de la solución de ácido bórico, el pH de la solución tiende a 
+incrementarse. La presencia de un indicador disuelto en el ácido bórico 
+cambiara de color a medida que la solución se hace más alcalina. 
+ 
+El ácido bórico más la mezcla de la solución destilada, es titulada con 
+un ácido, HCL o H2SO4, de normalidad conocida, hasta que el indicador 
+muestre un cambio a su coloración inicial. La reacción es:  
+                            HCL + NH4H2BO3                         NH4CL + H3BO3                     (9) 
+ 
+Los mili equivalentes (me) de ácido usado en esta titulación, son iguales 
+a los meq dé N en la muestra del suelo. 
+ 
+10.4 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelos y sedimentos.  
+ 
+ 
+ 
+
+
+===== PÁGINA 95 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+95 
+ 
+ 
+10.5 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor del laboratorio o a quien se le 
+designe en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de análisis tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar a aplicación del mismo. 
+ 
+ 
+10.6 
+EQUIPOS, MATERIALES Y REACTIVOS 
+ 
+10.6.1 Instrumentos 
+ 
+- 
+Balanza técnica(0.01 g) 
+- 
+Equipo de digestión micro Kjeldahl. 
+- 
+Equipo de destilación micro Kjeldahl. 
+ 
+10.6.2 Materiales 
+ 
+- 
+Balones de destilación tipo micro Kjeldahl de 100 ml.. 
+- 
+Macro pipeta hasta 5 ml de capacidad. 
+- 
+Dispensador capas de dispensar hasta 10 ml. 
+- 
+Matraz Erlenmeyer de 250 ml.  
+- 
+Buretas para titulación. 
+ 
+10.6.3 Reactivos 
+ 
+- 
+Sulfato de potasio-mezcla catalizadora. 
+- 
+Ácido sulfúrico (H2SO4). 
+- 
+Hidróxido de sodio 10 N (NaOH). 
+- 
+Ácido bórico 2 % (H3BO3). 
+- 
+Ácido clorhídrico 0.2 N (HCl). 
+- 
+Agua destilada. 
+ 
+ 
+10.7 
+DESARROLLO 
+ 
+10.7.1 Preparación  de soluciones 
+ 
+ 
+      Sulfato de potasio-mezcla catalizadora. 
+ 
+Prepara una mezcla de 150 gr de K2SO4(sulfato de potasio, 
+10 gr de CuSO4.5H2O(sulfato de cobre)  y 1.0 gr de 
+selenium. 
+Pulverizar los reactivos en forma separada antes de mezclar 
+y moler la mezcla en un mortero 
+
+
+===== PÁGINA 96 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+96 
+      Hidróxido de sodio 10 N (NaOH). 
+ 
+Disolver 400 gr de NaOH en 700 ml de agua destilada, dejar 
+enfriar y llevar a volumen de 1000 ml. 
+ 
+Disolver 1.0 gr de fenolftaleína 
+ 
+      Ácido bórico 2 % (H3BO3). 
+ 
+Disolver 20 gr de H3BO3 en 900 ml de agua destilada. 
+ 
+Adicionar 20 ml del indicador, que es una solución que 
+contiene: 0.059 gr de verde de bromocresol y 0.066 gr de 
+rojo de metilo disueltos en 100 ml de etanol al 95 %. 
+ 
+Llevar a volumen de 1000 ml, ajustar a un color violeta 
+mediante la adición de 0.1 N de NaOH o HCl de acuerdo a 
+la necesidad. 
+ 
+ 
+10.7.2 Determinación de Fosforo. 
+Fase de extracción. 
+ 
+a. En un balón micro Kjeldahl  de 100 ml colocar 1.0 g muestra de 
+suelo (TFSA) 
+b. Adicionar  1.0 g de muestra catalizadora. 
+c. Adicionar 3 ml de H2SO4 concentrado. 
+d. Calentar en la unidad de digestión hasta que el color de la 
+solución sea claro. 
+e. Dejar enfriar, adicionar agua destilada para dar volumen (más o 
+menos 15 ml) 
+f. Llevar a la unidad de destilación. Adicionar por el tubo de 
+seguridad NaOH que contiene fenolftaleína hasta que la solución 
+cambie a color rojo claro ( indicación de neutralización de la 
+acidez). Iniciar el proceso de destilación, recibiendo en 10 ml. 
+H3BO3. El tiempo de destilación es de 3 a 5 minutos. 
+g. Titular el destilación con HCL o  H2SO4 estandarizado. 
+ 
+10.8 
+CALCULOS 
+ 
+                                                          
+ 
+                                  
+
+
+===== PÁGINA 97 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+97 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 14. Descripción grafica de la prueba de Nitrógeno total. 
+1 gr de suelo 
+1 gr catalizador 
+3 ml de H2SO4 
+Calentar en la Unidad de Digestión hasta 
+que el color de la solución sea claro. 
+Deje enfriar para dar volumen a 15 ml. 
+Unidad de Destilación
+Titular el 
+destilado 
+
+
+===== PÁGINA 98 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+98 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 99 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+99 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DEL 
+FOSFORO DISPONIBLE 
+CAPITULO 11 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 100 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+100 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 101 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+101 
+ DETERMINACION DEL FOSFORO DISPONIBLE 
+              METODO DE OLSEN MODIFICADO 
+ 
+ 
+11.1 
+OBJETIVOS 
+ 
+ 
+El presente documento  tiene el objetivo de dar a conocer el 
+procedimiento analítico para la determinación de Fosforo por la técnica de 
+espectrometría Visible. 
+ 
+ 
+11.2 
+PRINCIPIO 
+ 
+La determinación del fósforo disponible consiste en la extracción del 
+fósforo por medio de una solución extractiva ( generalmente sales de ácidos 
+débiles ) 
+ 
+En suelos ácidos uno espera encontrar compuestos de tipo P- Fe, Al, 
+Mn ( fosfatos de Fierro, Aluminio o fosfato de Manganeso ) , mientras que en 
+los suelos alcalinos, compuestos de tipo P - Ca, Mg ( fosfato de calcio, fosfato 
+de magnesio ). 
+ 
+ 
+Este método emplea una solución extractora de bicarbonato de sodio  
+Na H CO 3     0.5 M    pH 8.5. 
+ 
+ 
+11.3 
+FUNDAMENTO 
+                
+ 
+Se basa en la determinación cuantitativa del P obtenido por la solución  
+extractante en forma colorimétrica. Los métodos de azul de molibdeno son los 
+más sensitivos y por lo tanto los más usados para suelos que contienen 
+pequeñas cantidades de P. Estos métodos se basan en el principio de que en 
+una solución ácida de molibdato, conteniendo iones orto-fosfato se forma un 
+complejo de fosfomolibdato que puede ser reducido por ácido ascórbico y otros 
+reductores, para dar un color azul de molibdato. La intensidad de color varia 
+con la cantidad de P. 
+ 
+ 
+11.4 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelos y sedimentos.  
+ 
+ 
+11.5 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor del laboratorio o a quien se le 
+designe en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de análisis tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar a aplicación del mismo. 
+
+
+===== PÁGINA 102 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+102 
+ 
+ 
+11.6 
+EQUIPOS, MATERIALES Y REACTIVOS 
+ 
+11.6.1 Instrumentos 
+ 
+- 
+Balanza técnica(0.01 g) 
+- 
+Espectrómetro UV-Visible capaz de leer a 670 nm y con ancho 
+de banda de 1 nm y celda de muestra de 1 cm. 
+ 
+11.6.2 Materiales 
+ 
+- 
+Agitador de suelos de 33 muestras. 
+- 
+Rack de polietileno de 11 muestras. 
+- 
+Macro pipeta hasta 5 ml de capacidad. 
+- 
+Dispensador capas de dispensar hasta 25 ml. 
+- 
+Tubos de ensayo. 
+- 
+Gradilla porta tubos. 
+- 
+Papel Filtro Whatman. 
+ 
+11.6.3 Reactivos 
+ 
+- 
+Bicarbonato de Sodio  0.5 M pH 8.5. 
+- 
+Tartrato de anti amonio y potasio (KSbOC4H4O6.1/2H2O). 
+- 
+Carbón activado (lavado). 
+- 
+Ácido sulfúrico. 
+- 
+Ácido ascórbico. 
+- 
+Hidróxido de sodio (NaOH). 
+- 
+Molibdato de amonio (NH4)6Mo7O24. 
+- 
+Agua destilada. 
+ 
+ 
+11.7 
+DESARROLLO 
+ 
+ 
+11.7.1 Preparación  de soluciones 
+ 
+ 
+       Bicarbonato de sodio 0.5 M pH 8.5. 
+ 
+Pesar 42.05 gr bicarbonato sodio. 
+Enrazar hasta 1lt con agua destilada,  valorar con NaOH en 
+solución hasta obtener pH 8.5 
+ 
+ 
+Molibdato de amonio. 
+ 
+Pesar y disolver 1g de molibdato de amonio (NH4)6Mo7O24 
+en agua destilada 
+
+
+===== PÁGINA 103 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+103 
+ 
+Adicionar 0.024g de tartrato de anti-amonio y potasio 
+(KSbOC4H4O6.1/2H2O). 
+Añadir 16 ml Ácido sulfúrico QP, enrazar a 1lt con agua 
+destilada. 
+ 
+ 
+Reductor para fosforo. 
+ 
+Pesar 1g de Ácido ascórbico para 1 Lt de Molibdato de 
+amonio  
+ 
+ 
+Estándares de Fosforo 
+Pesar 4.3934 g de Fosfato di-acido de Potasio previamente 
+secado a 105 ºC por 2 horas, disolver en agua destilada, 
+completar hasta 1000 ml (haga las correcciones de peso 
+según el peso molecular y el porcentaje de pureza según el 
+fabricante).  
+ 
+Esta solución tiene una concentración de 1000 ppm de P. 
+De allí preparar soluciones de menor concentración tal como 
+describe el siguiente diagrama: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1000 ppm 
+50 ppm 
+A = 5 ml   
+V = 100 ml 
+1 ppm 
+A = 0,5 ml      
+V = 25 ml (*) 
+2 ppm 
+3 ppm 
+4 ppm 
+5 ppm 
+A = 1 ml      
+V = 25 ml (*) 
+A = 1.5 ml      
+V = 25 ml (*) 
+A = 2  ml      
+V = 25 ml (*) 
+A = 2.5 ml      
+V = 25 ml (*) 
+A = Alícuota 
+V = Volumen 
+(*) = Olsen 
+0,1 ppm 
+A = 2 ml        
+Color =10 ml 
+Agua = 8 ml 
+0,2 ppm 
+0,3 ppm 
+0,4 ppm 
+0,5 ppm 
+A = 2 ml        
+Color =10 ml 
+Agua = 8 ml 
+A = 2 ml        
+Color =10 ml 
+Agua = 8 ml 
+A = 2 ml        
+Color =10 ml 
+Agua = 8 ml 
+A = 2 ml        
+Color =10 ml 
+Agua = 8 ml 
+
+
+===== PÁGINA 104 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+104 
+ 
+11.7.2 Determinación de Fosforo. 
+Fase de extracción. 
+ 
+a. Pesar 2 gr de suelo. 
+b. Agregar una cucharada de carbón activado. 
+c. Agregar 20 ml de bicarbonato de sodio 0.5 M pH 8.5 con el 
+dispensador. 
+d. Agitar por 30 minutos en el agitador de muestras. 
+e. Filtrar hasta obtener el extracto del suelo. 
+ 
+Fase de dosaje. 
+ 
+a. Realizar la  curva patrón: en  4 tubos de prueba  agregar a cada 
+uno  3 ml  de las soluciones estándar de  0, 1, 2, 3 ppm P  y  
+adicionar  10 ml de la solución  molibdato de amonio más 
+reductor, a cada tubo (volumen final, 13 ml). 
+b. Preparar  el extracto de lectura: en un  tubo de prueba añadir 3 
+ml del  extracto de suelo y agregar  10 ml de la solución de 
+molibdato de amonio más reductor(volumen final 13 ml). 
+c.  Dejar  reposar por 15 minutos.  
+d. Leer en el espectrofotómetro a 660 nm. 
+ 
+11.8 
+CALCULOS 
+ 
+Para la determinación de Fosforo haremos un ejemplo: 
+ 
+ 
+Lecturas de Patrones: 
+0 ppm : 0 
+1 ppm : 0.123 
+2 ppm : 0.205 
+3 ppm : 0.302   
+ 
+Lecturas de muestra : 
+muestra: 0.102 
+ 
+Realizaremos nuestra curva patrón: 
+  
+ 
+decimos que  C1*V1=C2*V2 
+ 
+ C1  1 ppm * 3ml         ppm 
+ 
+   
+13 ml 
+ 
+ C2  2 ppm * 3ml         ppm 
+ 
+   
+13 ml 
+ 
+ C3  3 ppm * 3ml         ppm 
+ 
+   
+13 ml 
+
+
+===== PÁGINA 105 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+105 
+ 
+PATRONES 
+X 
+Y 
+X Y 
+X² 
+absorbancia 
+concentración 
+1 
+0 
+0 
+0 
+0 
+2 
+0.123 
+0.23 
+0.0283 
+0.0151 
+3 
+0.205 
+0.46 
+0.0943 
+0.0420 
+4 
+0.302 
+0.69 
+0.2084 
+0.0912 
+Ʃ 
+0.630 
+1.38 
+0.3310 
+0.1483 
+ 
+ 
+ 
+Entonces decimos que: 
+ 
+Y= a + b x 
+ 
+  Y 
+  
+ 
+ 
+ 
+ a + b x 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+X 
+ 
+ 
+                  
+         (    )  
+ 
+             
+ 
+ 
+ 
+  
+(       ) (         )
+(        )  (    ) 
+       
+              
+ 
+ 
+       (           )
+ 
+         
+ 
+b =  2.3125 
+a = -0.0198 
+ 
+ 
+Nuestra ecuación seria: 
+ 
+y = 2.3125 ( x ) - 0.0198 
+ 
+Reemplazando la lectura de la muestra en la ecuación: 
+ 
+y = 2.3125 ( 0.102 ) - 0.0198 
+y = 0.2161 mg 
+
+
+===== PÁGINA 106 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+106 
+ 
+Entonces decimos: 
+ 
+                              
+      
+ 
+      
+                                      
+        
+ 
+ 
+ 
+                     
+             
+         
+     
+ 
+                  
+ 
+           
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 107 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+107 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 15. Descripción grafica de la prueba de Fosforo disponible. 
+ 
+ 
+2 gr suelo 
+Carbón Activo 
+20 ml 
+Bicarbonato de 
+sodio 
+Agitar 30 min 
+Filtrar 
+3 ml
+13 ml
+3 ml del 
+filtrado 
+10 ml de 
+molibdato de 
+amonio mas 
+reductor
+0 
+ppm 
+1 
+ppm 
+2 
+ppm 
+3 
+ppm 
+muestra 
+Leer en el 
+espectrofotómetr
+o a 660 nm 
+
+
+===== PÁGINA 108 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+108 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 109 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+109 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DEL 
+POTASIO DISPONIBLE 
+CAPITULO 12 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 110 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+110 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 111 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+111 
+ DETERMINACION DEL POTASIO DISPONIBLE 
+           METODO DE SATURACION CON ACETATO DE AMONIO 1 N pH 7.0 
+ 
+ 
+12.1 
+OBJETIVOS 
+ 
+ 
+El presente documento tiene el objetivo de dar a conocer el 
+procedimiento analítico para la determinación del Potasio disponible. 
+ 
+12.2 
+PRINCIPIO 
+ 
+ 
+El método emplea como solución extractora acetato de amonio 1 N pH 
+7.0, se extrae el potasio intercambiable adsorbido en las superficies de los 
+coloides del suelo y el potasio soluble en agua. 
+ 
+12.3 
+FUNDAMENTO 
+ 
+ 
+Consiste en determinar el potasio cambiable más soluble, extraído por 
+el acetato de amonio 1 N pH 7.0 y cuantificada por el espectrofotómetro  de 
+adsorción o emisión atómica. 
+ 
+12.4 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelos. 
+ 
+12.5 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor del laboratorio o a quien se le 
+designe en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de análisis tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar la aplicación del mismo. 
+ 
+12.6 
+EQUIPOS, MATERIALES Y REACTIVOS 
+ 
+12.6.1 Instrumentos 
+ 
+- 
+Balanza técnica(0.01 g) 
+- 
+Espectrómetro de Absorción o Emisión atómica con lámpara de 
+Potasio. 
+ 
+12.6.2 Materiales 
+ 
+- 
+Agitador de suelos de 33 muestras. 
+- 
+Rack de polietileno de 11 muestras. 
+- 
+Micro pipeta hasta 5 ml de capacidad. 
+- 
+Dispensador capas de dispensar hasta 25 ml. 
+
+
+===== PÁGINA 112 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+112 
+ 
+- 
+Tubos de ensayo 
+- 
+Gradilla porta tubos 
+- 
+Papel Filtro Whatman 
+ 
+ 
+12.6.3 Reactivos 
+ 
+- 
+Acetato de amonio 1 N, pH 7 
+- 
+Agua destilada 
+ 
+12.7 
+DESARROLLO 
+ 
+ 
+12.7.1 Preparación de soluciones. 
+ 
+Acetato de amonio 1 N pH 7.0 
+ 
+ Adicionar 40ml de Ácido Acético glacial. Adicionar 80ml de 
+Hidróxido de Amonio y enrazar en 800ml de Agua destilada y 
+controlar que llegue en pH : 7 agregando 2 – 3 gotas de Ácido 
+Acético o poco a poco agregar Hidróxido de Amonio una vez optimo 
+el pH indicado enrazar a 1 Litro. 
+ 
+12.7.2 Determinación de Potasio. 
+ 
+a. Pesar 5 gr de suelo en un vaso de plástico. 
+b. Agregar 25 ml de Acetato de amônio 1N pH 7.0 
+c. Agitar por espacio de 15 minutos.  
+d. Filtrar hasta obtener el extracto. 
+e. Realizar diluciones de 1/100. 
+f. Tomar lectura en el espectrofotómetro de absorción o emisión 
+atómica. 
+ 
+ 
+12.8 
+CALCULOS 
+ 
+12.8.1 Para el reporte de Potasio disponible realizaremos el 
+siguiente ejemplo sin el uso del peso de la capa arable: 
+ 
+Datos: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de acetato usado 
+: 25 ml 
+Dilución  
+ 
+ 
+: 100 
+Lectura del espectro 
+ 
+: 0.225 
+
+
+===== PÁGINA 113 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+113 
+ 
+Entonces decimos que: 
+ 
+0.225 
+ 
+ 
+1000 ml  
+ 
+X 
+ 
+ 
+100 ml 
+ 
+x = 0.0225 mg K 
+ 
+ 
+ 
+5.0 gr de suelo  
+  25 ml de acetato 
+ 
+X 
+ 
+ 
+    1 ml de acetato 
+ 
+x = 0.2 gr de suelo 
+ 
+ 
+0.0225 mg K 
+ 
+   0.2 gr de suelo 
+ 
+X 
+ 
+ 
+  1000 gr de suelo 
+ 
+x = 112.5 mg de K 
+ 
+ 
+      
+                     
+ 
+      
+            
+ 
+Donde: 
+ 
+1.2046 = Factor para convertir a K2O 
+2.4 
+ = Factor Kg/ha 
+ 
+ 
+12.8.2 Ahora veremos  otro ejemplo considerando el peso de la 
+capa arable: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de acetato usado 
+: 25 ml 
+Dilución  
+ 
+ 
+: 100 
+Lectura del espectro 
+ 
+: 0.5 
+ 
+Entonces decimos que: 
+ 
+0.5 
+ 
+ 
+1000 ml  
+ 
+x 
+ 
+ 
+100 ml 
+ 
+x = 0.05 mg K 
+ 
+ 
+0.05 mg K 
+ 
+1 ml  
+ 
+x 
+ 
+ 
+25 ml 
+ 
+x = 1.25 mg K 
+ 
+ 
+ 
+1.25 mg K 
+ 
+5gr suelo 
+ 
+X 
+ 
+ 
+100 gr suelo 
+ 
+x = 25 mg K 
+
+
+===== PÁGINA 114 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+114 
+ 
+ 
+25 mg K = 0.025 gr K/0.1 kg suelo 
+ 
+ 
+ 
+                       
+               
+ 
+ 
+ 
+0.030115 gr K O 
+ 
+0.1 Kg  
+ 
+X 
+ 
+ 
+ 
+28x105Kg/ha 
+ 
+x = 843220gr/ha K O 
+ 
+ 
+ 
+1 000gr/ha K O  
+ 
+1 Kg/ha K O 
+ 
+842 800 gr/ha K O 
+ 
+x 
+ 
+x = 843.22 Kg/ha K O 
+ 
+Donde: 
+ 
+28x105=Peso de la capa arable (cambia de acuerdo a su textura y densidad aparente). 
+1.2046 = Factor para convertir a K2O. 
+ 
+12.8.3 Formula Final ( sin el uso de la capa arable) 
+ 
+ 
+     
+   (
+   
+ 
+         
+  
+ 
+  
+)             
+ 
+ 
+     
+   (    
+   
+  
+)            
+ 
+     
+   (    
+   )            
+ 
+ 
+     
+   (    
+   )        
+ 
+ 
+Donde: 
+ 
+Le 
+  =Lectura del espectro. 
+D 
+  = Dilución. 
+P 
+  = Peso de la muestra de suelo. 
+Va 
+  = Volumen del extractante (Acetato de amonio). 
+1.2046 = factor para convertir a K2O. 
+2.4 
+  = Factor Kg/ha. 
+
+
+===== PÁGINA 115 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+115 
+ 
+ 
+12.8.4 Formula Final ( con el uso de la capa arable) 
+ 
+     
+   
+(
+(      
+    )   
+     
+ 
+    
+             )
+   
+ 
+ 
+     
+ 
+ 
+     
+   
+   
+ 
+        
+   
+        
+    
+      
+         
+ 
+     
+   
+   
+ 
+        
+   
+        
+    
+ 
+   
+         
+ 
+ 
+     
+   
+   
+ 
+           
+        
+    
+ 
+   
+         
+ 
+     
+   
+   
+ 
+                 
+    
+ 
+   
+         
+ 
+     
+   
+   
+ 
+               
+    
+    
+    
+ 
+ 
+     
+   
+   
+ 
+          
+    
+    
+    
+ 
+ 
+     
+      
+ 
+          
+        
+    
+ 
+ 
+     
+      
+ 
+               
+    
+ 
+ 
+     
+      
+ 
+           
+   
+      
+ 
+     
+      
+ 
+                   
+ 
+ 
+
+
+===== PÁGINA 116 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+116 
+ 
+Donde: 
+ 
+Le 
+  =Lectura del espectro. 
+D  
+  = Dilución. 
+P 
+  = Peso de la muestra de suelo. 
+Va 
+  = Volumen del extractante (Acetato de amonio). 
+1.2046 = Factor para convertir a K2O. 
+Wca   = Peso de la capa arable. 
+ 
+12.8.5 Calculo del peso de la capa arable (Wca) 
+ 
+             
+ 
+                         
+ 
+                       
+ 
+Ejemplo: 
+ 
+ 
+suponiendo que nuestra textura es Franco Arcilloso, entonces decimos 
+que nuestra densidad aparente es 1.4 gr/cm3 
+ 
+                        
+ 
+             
+ 
+Pero nosotros necesitamos en Kg, entonces simplemente se multiplica por 
+1000. 
+ 
+               
+ 
+                    
+ 
+Donde: 
+ 
+L 
+=Largo de 01 hectárea. 
+A 
+= Ancho de 01 hectárea 
+H 
+= Altura de la capa arable. 
+Da 
+= Densidad aparente del suelo 
+1000 = Factor para convertir a Kg 
+ 
+ 
+12.9 
+9.   CONTROL DE CALIDAD 
+ 
+Cada treinta (30) muestras deberá realizarse dos (02) repeticiones  con un ± 10% 
+y un (01) blanco. 
+ 
+
+
+===== PÁGINA 117 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+117 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 16. Descripción grafica de la prueba de Potasio disponible. 
+ 
+5 gr suelo 
+25 ml Acetato 
+de Amonio 1 N 
+pH 7.0 
+Agitar 15  min 
+Filtrar 
+1 ml del 
+filtrado 
+9 ml de Agua 
+destilada 
+Dilución 
+1/100 
+Dilución 
+1/10 
+Leer en el EAA o 
+EEA 
+9 ml de 
+Agua 
+destilada
+1 ml de la 
+dilución 
+
+
+===== PÁGINA 118 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+118 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 119 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+119 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DE LA 
+C.I.C 
+CAPITULO 13 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 120 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+120 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 121 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+121 
+ 
+ DETERMINACION DE LA C.I.C 
+         METODO DEL ACETATO DE AMONIO 1 N pH7.0 
+ 
+ 
+13.1 
+OBJETIVOS 
+ 
+ 
+El presente documento  tiene el objetivo de dar a conocer el 
+procedimiento analítico para la determinación de la Capacidad de Intercambio 
+Catiónico en suelos  
+ 
+13.2 
+PRINCIPIO 
+ 
+ 
+Una de las propiedades más importantes de los suelos es su capacidad 
+de intercambio catatónico. La CIC se puede definir como la capacidad del suelo 
+para retener iones cargados positivamente (cationes), esta retención se debe a 
+que en el suelo, el complejo coloidal presenta cargas negativas originadas por 
+procesos de: sustitución isomorfica en las láminas tetraédricas u octaédricas; 
+por procesos de rotura en los bordes de las arcillas o por hidrolisis de los 
+grupos -COOH y OH en los coloides orgánicos. 
+ 
+13.3 
+FUNDAMENTO 
+ 
+ 
+El complejo es saturado con el catión amonio (NH4+), luego el exceso 
+de este catión es lavado con alcohol etílico. El NH4+ absorbido es determinado 
+cuantitativamente por destilación, por titulación o por colorimetría. 
+ 
+                                  Ca                            NH4 
+    NH4 AcO +  Na  SUELO  K     NH4  SUELO NH4   + KAcO + NaAcO + 1/2 CaAcO   +  ½ MgAcO 
+                                  Mg                            NH4 
+ 
+ 
+13.4 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelos y sedimentos 
+con un pH comprendido entre 5,6 y 7,0 usando el extractante de Acetato de 
+Amonio. Para suelos y sedimentos con pH menor a 5.5 usando la fórmula 
+matemática. 
+ 
+13.5 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor del laboratorio o a quien se le 
+designe en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de análisis tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar a aplicación del mismo. 
+
+
+===== PÁGINA 122 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+122 
+ 
+13.6 
+INSTRUMENTOS, EQUIPO Y MATERIALES 
+ 
+ Suelos y sedimentos con pH de 5.6 a 7.0 
+ 
+13.6.1 Instrumentos 
+ 
+- 
+Balanza técnica (0.01 g) 
+- 
+Bureta de cero automática de 0.05 ml de precisión. 
+ 
+ 
+13.6.2 Materiales 
+ 
+- 
+Rack de madera porta-embudos 
+- 
+Dispensador capas de dispensar hasta 10ml. 
+- 
+Papel Filtro cualitativo 
+- 
+Fiolas de 100 ml 
+- 
+Erlenmeyer de 125 ml 
+- 
+Embudos de pp de  60 mm de Ø y vástago largo 
+- 
+Vasos de precipitado de 250 ml 
+ 
+13.6.3 Reactivos 
+ 
+- 
+Acetato de Amonio 1 N (pH=7.0) 
+- 
+Ethanol  de 90 ºGL (comercial) 
+- 
+Reactivo de Nessler A 
+- 
+Indicador de Fenolftaleína 0.1% 
+- 
+Formaldehido  al 37% 
+- 
+Hidróxido de Sodio 0.1 N 
+- 
+Cloruro de Sodio al 10% 
+- 
+Ácido Acético 
+- 
+Hidróxido de Amonio 
+ 
+13.7 
+DESARROLLO 
+ 
+13.7.1 Preparación de Soluciones 
+ 
+Acetato de Amonio 1 N (pH=7.0) 
+ 
+Pesar 77.08 g de Acetato de Amonio y disolver en 500 ml de 
+agua, luego llevar hasta 950 ml y allí ajustar el pH en un 
+potenciómetro con  Ácido acético y/o Hidróxido de amonio 
+hasta pH= 7.0, luego completar a volumen  de 1000 ml.  
+ 
+Cloruro de Sodio al 10% 
+ 
+Pesar 50.84 g de Cloruro de Sodio y disolver en 200 ml y 
+luego completar a 1000 ml. 
+
+
+===== PÁGINA 123 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+123 
+Hidróxido de Sodio 1N 
+ 
+Pesar 40.01 gr de NaOH en un litro de agua destilada. 
+ 
+Hidróxido de Sodio 0.1N. 
+ 
+Pesar 4.01 gr de NaOH en un litro de agua destilada. 
+ 
+Hidróxido de Sodio 0.01N. 
+ 
+Pesar 0.401 gr de NaOH en un litro de agua destilada. 
+ 
+Fenolftaleína 0.1% 
+ 
+Pesar 0.1 gr de fenolftaleína y disolver en 100 ml de alcohol 
+etílico. 
+Luego añada gotas de NaOH 0.01 N hasta que observe un 
+muy débil tinción del color grosella. 
+ 
+Se recomienda realizar diluciones a partir del NaOH 1 N, 
+para la obtención de NaOH 0.1 y 0.01 N. 
+ 
+13.7.2 Determinación de C.I.C. 
+ 
+ Suelos y sedimentos con pH entre 5.6 y  7.0 
+ 
+a) Pesar 5 g de muestra y transferir al cartucho de papel filtro 
+colocado en el embudo.. 
+ 
+b) Añadir una pequeña porción de agua con la piceta cubriendo la 
+muestra hasta el ras del cono del papel filtro (esto eliminara 
+iones solubles), dejar que filtre el agua y descartarla. 
+ 
+c) Añadir 100 ml de solución de acetato de amonio en varias 
+etapas y recibir la solución filtrada en una fiola de 100 ml, en la 
+muestra quedara retenida parte de la solución pero la fiola 
+deberá enrasarse con solución de acetato de amonio. Esta 
+solución de la fiola se utiliza para las determinaciones de Ca, 
+Mg, Na y K según los métodos ML-007 (Ca y Mg) y ML-009 (K). 
+ 
+d) Luego lavar la muestra con alcohol etílico para remover el 
+exceso de Acetato de Amonio, el lavado termina cuando la 
+prueba con el reactivo de Nessler es negativa (amarillo pálido), 
+la solución lavada se descarta. 
+ 
+e) Luego añadir  50 ml de solución de Cloruro de Sodio en 5 
+etapas de 10 ml cada una y recepcionar el filtrado en un 
+Erlenmeyer. 
+
+
+===== PÁGINA 124 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+124 
+ 
+f) Al Erlenmeyer añadir 10 ml de Formaldehido, agitar, luego 
+agregar 2-4 gotas de indicador de fenolftaleína y titular con la 
+solución de Hidróxido de Sodio hasta viraje de color a un leve 
+rojo grosella. 
+ 
+ Suelos y sedimentos con pH menor a 5.5 y mayores 
+a 7.0 
+ 
+ 
+En este Método se realiza el cálculo de C.I.C mediante el 
+uso de fórmulas matemáticas, no se lleva a cabo trabajo de 
+laboratorio alguno, para muestras con pH menores a 5.5 se 
+utiliza los datos de Ca, Mg y K extraídos con Cloruro de Potasio 
+y para muestras con pH mayores a 7.0 se utiliza los datos de Ca, 
+Mg, K y Na extraídos con Acetato de Amonio, cabe comentar 
+que estos datos obtenidos serán de uso referencial.  
+ 
+ 
+13.8 
+CÁLCULOS  
+ 
+Para muestras de pH entre 5.5 y 7.0 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+C.I.C.(meq/100g) =  Vol *  N  *   ___ 100 gr_____ 
+ 
+ 
+ 
+ 
+ 
+Masa de mtra 
+ 
+Donde: 
+ 
+Vol.  
+ = volumen de solución gastada en la titulación 
+N 
+ = Normalidad estandarizada del Hidróxido de Sodio 
+ 
+ 
+Para muestras de pH menor 5.5 y mayor a 7.0 
+ 
+C.I.C. (meq/100g) = Ca+2 + Mg+2 + K+ + Na+ + Acidez 
+ 
+Donde: 
+ 
+Ca+2    = meq/100 g 
+Mg+2      = meq/100 g 
+K+       = meq/100 g 
+Na+    =meq/100 g 
+Acidez =meq/100 g 
+ 
+Otros datos se interés 
+ 
+Suma de Bases =  Ca+2 + Mg+2 + K+ + Na+ 
+ 
+Saturación de bases   =  Suma de Bases / C.I.C. 
+
+
+===== PÁGINA 125 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+125 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DE 
+BASES CAMBIABLES 
+CAPITULO 14 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 126 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+126 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 127 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+127 
+ 
+DETERMINACION DE BASES CAMBIABLES 
+           DETERMINACION EN EL EXTRACTO DE AMONIO 
+ 
+ 
+14.1 
+OBJETIVOS 
+ 
+ 
+El presente documento  tiene el objetivo de dar a conocer el 
+procedimiento analítico para la determinación de Ca, Mg, Na y K para pH 
+mayores a 5.6por el extracto de acetato de amonio pH 7.0 y su respectiva 
+lectura en el EAA o EEA.. 
+ 
+ 
+14.2 
+PRINCIPIO 
+ 
+Los extractos obtenidos durante el proceso de saturación con acetato 
+de amonio (NH4OAc) en la determinación de la CIC, contienen los cationes 
+cambiables desplazados por el catión saturante (NH4). 
+ 
+14.3 
+FUNDAMENTO 
+ 
+ 
+Los cationes desplazados son principalmente Ca++, Mg++, K+ y Na+, si 
+se trata de suelos de reacción alcalina; pero si los suelos son ácidos se 
+encontrara además la presencia de H+ y Al+++. 
+ 
+ 
+En la solución de NH4OAc, los cationes Ca, Mg, Na y k pueden ser 
+determinados por fotometría de absorción o de emisión. 
+ 
+ 
+Las reacciones Involucradas en este proceso, pueden ser resumidas en 
+la siguiente gráfica: 
+ 
+ 
+          Ca 
+ 
+ 
+ 
+ 
+ NH4 
+K    coloide     Na+ NH4 
+ 
+NH4coloideNH4   +  Ca, Mg, Na, K 
+ 
+Mg 
+ 
+ 
+ 
+ 
+ NH4 
+ 
+ 
+14.4 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelos y sedimentos.  
+ 
+ 
+ 
+
+
+===== PÁGINA 128 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+128 
+ 
+ 
+14.5 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor del laboratorio o a quien se le 
+designe en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de análisis tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar la aplicación del mismo. 
+ 
+ 
+ 
+14.6 
+EQUIPOS, MATERIALES Y REACTIVOS 
+ 
+14.6.1 Instrumentos 
+ 
+- 
+Balanza técnica(0.01 g) 
+- 
+Espectrómetro de Absorción o Emisión Atómica 
+ 
+14.6.2 Materiales 
+ 
+- 
+Agitador de suelos de 33 muestras. 
+- 
+Rack de polietileno de 11 muestras. 
+- 
+Macro pipeta hasta 5 ml de capacidad. 
+- 
+Dispensador capas de dispensar hasta 25 ml. 
+- 
+Tubos de ensayo 
+- 
+Gradilla porta tubos 
+- 
+Papel Filtro Whatman 
+- 
+Matraces de 125 ml 
+ 
+14.6.3 Reactivos 
+ 
+- 
+Acetato de Amonio 1 N pH 7.00 
+- 
+Oxido de Lantano 0.5 N 
+- 
+Agua destilada 
+ 
+ 
+14.7 
+DESARROLLO 
+ 
+ 
+14.7.1 Preparación  de soluciones 
+ 
+Acetato de Amonio 1 N (pH=7.0) 
+ 
+Pesar 77.08 g de Acetato de Amonio y disolver en 500 ml de 
+agua, luego llevar hasta 950 ml y allí ajustar el pH en un 
+potenciómetro con  Ácido acético y/o Hidróxido de amonio 
+hasta pH= 7.0, luego completar a volumen  de 1000 ml.  
+
+
+===== PÁGINA 129 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+129 
+Oxido de Lantano 0.5 N 
+ 
+En 200 ml de agua destilada, adicionar 50 ml de HCl (agua 
+acidulada). 
+Agregar 6 gr de óxido de lantano 
+Enrazar a 1lt con agua destilada. 
+ 
+ 
+14.7.2 Determinación de Ca, Mg, Na y K. 
+ 
+ 
+Fase de extracción. 
+ 
+a. Pesar 5 gr de suelo. 
+b. Transferir el suelo al cartucho de papel filtro colocado en el 
+embudo. 
+c. Agregar 100 ml de agua destilada cubriendo la muestra  en el 
+papel filtro (esto eliminara iones solubles), dejar que filtre. 
+d. Descartar el filtrado obtenido. 
+e. Adicionar 100 ml de Acetato de Amonio 1 N pH 7.0 cubriendo la 
+muestra en el papel filtro. 
+f. Recibir la solución filtrada en un matraz de 125 ml. 
+ 
+ 
+Fase de dilución. 
+ 
+a. Para Ca y Mg: Realizar diluciones 1:100 con Oxido de lantano 
+0.5 N, luego leer en el EAA o EEA. 
+b. Para Na y K: Realizar diluciones 1:10 con agua destilada, luego 
+leer en el EAA o EEA. 
+ 
+14.8 
+CALCULOS 
+ 
+14.8.1 Para el reporte de meq Ca/100gr de suelo, realizaremos el 
+siguiente ejemplo: 
+ 
+Datos: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de acetato usado 
+: 100 ml 
+Dilución  
+ 
+ 
+: 100 
+Lectura del espectro 
+ 
+: 1.6 ppm 
+ 
+Entonces decimos que: 
+ 
+1.6 mg Ca 
+ 
+1000 ml  
+ 
+x 
+ 
+ 
+100 ml 
+ 
+x = 0.16 mg Ca 
+ 
+
+
+===== PÁGINA 130 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+130 
+ 
+ 
+0.16 mg Ca 
+ 
+       1 ml de acetato 
+ 
+x 
+ 
+ 
+   100 ml de acetato 
+ 
+x = 16 mg Ca 
+ 
+ 
+16  mg Ca 
+ 
+      5 gr de suelo 
+ 
+x 
+ 
+ 
+  100 gr de suelo 
+ 
+ 
+x = 320 mg de Ca/100 gr suelo 
+ 
+ El peso equivalente del Ca = peso atómico/equivalencia 
+ Peq=40/2=20 
+ 
+ 
+ 1 meq Ca 
+ 
+     20mg Ca 
+ 
+x 
+ 
+ 
+   320 mg Ca 
+ 
+x = 16 meq Ca/100 gr suelo 
+ 
+14.8.2 Para el reporte de meq Mg/100gr de suelo, realizaremos el 
+siguiente ejemplo: 
+ 
+Datos: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de acetato usado 
+: 100 ml 
+Dilución  
+ 
+ 
+: 100 
+Lectura del espectro 
+ 
+: 0.525 ppm 
+ 
+Entonces decimos que: 
+ 
+0.525 mg Mg 
+ 
+1000 ml  
+ 
+x 
+ 
+ 
+100 ml 
+ 
+x = 0.0525 mg Mg 
+ 
+ 
+0.0525 mg Mg  
+       1 ml de acetato 
+ 
+x 
+ 
+ 
+   100 ml de acetato 
+ 
+x = 5.25 mg Mg 
+ 
+ 
+5.25  mg Mg 
+ 
+      5 gr de suelo 
+ 
+x 
+ 
+ 
+  100 gr de suelo 
+ 
+ 
+x = 105 mg de Mg/100 gr suelo 
+ 
+ El peso equivalente del Mg = peso atómico/equivalencia 
+ Peq=24/2=12 
+ 
+ 
+ 1 meq Ca 
+ 
+     12 mg Mg 
+ 
+x 
+ 
+ 
+   105 mg Mg 
+ 
+x = 8.75 meq Mg/100 gr suelo 
+ 
+
+
+===== PÁGINA 131 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+131 
+14.8.3 Para el reporte de meq Na/100gr de suelo, 
+realizaremos el siguiente ejemplo: 
+ 
+Datos: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de acetato usado 
+: 100 ml 
+Dilución  
+ 
+ 
+: 10 
+Lectura del espectro 
+ 
+: 0.878 ppm 
+ 
+Entonces decimos que: 
+ 
+0.878 mg Na 
+ 
+1000 ml  
+ 
+x 
+ 
+ 
+10 ml 
+ 
+x = 0.00878 mg Na 
+ 
+ 
+0.00878 mg Na  
+       1 ml de acetato 
+ 
+x 
+ 
+ 
+   100 ml de acetato 
+ 
+x = 0.878 mg Na 
+ 
+ 
+0.878  mg Na 
+ 
+      5 gr de suelo 
+ 
+x 
+ 
+ 
+  100 gr de suelo 
+ 
+ 
+x = 17.56 mg de Na/100 gr suelo 
+ 
+ El peso equivalente del Na = peso atómico/equivalencia 
+ Peq=23/1=23 
+ 
+ 
+ 1 meq Ca 
+ 
+        23mg Na 
+ 
+x 
+ 
+ 
+  17.56 mg Na 
+ 
+x = 0.763 meq Na/100 gr suelo 
+ 
+ 
+14.8.4 Para el reporte de meq K/100gr de suelo, realizaremos el 
+siguiente ejemplo: 
+ 
+Datos: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de acetato usado 
+: 100 ml 
+Dilución  
+ 
+ 
+: 10 
+Lectura del espectro 
+ 
+: 0.692 ppm 
+ 
+Entonces decimos que: 
+ 
+0.692 mg K 
+ 
+1000 ml  
+ 
+x 
+ 
+ 
+10 ml 
+ 
+x = 0.00692 mg K 
+
+
+===== PÁGINA 132 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+132 
+ 
+ 
+0.00692 mg K   
+       1 ml de acetato 
+ 
+x 
+ 
+ 
+   100 ml de acetato 
+ 
+x = 0.692 mg K 
+ 
+ 
+0.692  mg K 
+ 
+      5 gr de suelo 
+ 
+x 
+ 
+ 
+  100 gr de suelo 
+ 
+ 
+x = 13.84 mg de K/100 gr suelo 
+ 
+ El peso equivalente del K = peso atómico/equivalencia 
+ Peq=39/1=39 
+ 
+ 
+ 1 meq K  
+ 
+       39mg K 
+ 
+x 
+ 
+ 
+  13.84 mg K 
+ 
+x = 0.354 meq K/100 gr suelo 
+ 
+ 
+14.8.5 Formula Final (para determinar meq Ca/100 gr de suelo) 
+ 
+ 
+                          
+((    
+    )    
+ )    
+ 
+  
+   
+ 
+ 
+                          
+((   
+   
+    )    )    
+    
+   
+ 
+ 
+ 
+                                        
+    
+ 
+ 
+ 
+                                 
+    
+ 
+ 
+ 
+                                 
+   
+ 
+ 
+ 
+                                 
+    
+ 
+ 
+                                
+ 
+
+
+===== PÁGINA 133 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+133 
+ 
+ 
+Dónde: 
+ 
+Le 
+= lectura del espectrofotómetro absorción o emisión atómica. 
+0.1 
+=  
+                 
+    
+ 
+   
+     
+100 
+= volumen del Acetato de amonio usado para la extracción. 
+20 
+= peso de 1 meq (mili equivalente) de Ca expresado en  miligramos. 
+P 
+= peso de la muestra de suelo: 5 gramos. 
+100 
+= 100 gr de suelo: los cationes se expresan en meq/100gr de suelo.  
+ 
+ 
+14.8.6 Formula Final (para determinar meq Mg/100 gr de suelo) 
+ 
+ 
+                          
+((
+    
+    ) 
+   
+ )    
+ 
+  
+   
+ 
+ 
+                          
+((      
+    )    )    
+    
+   
+ 
+ 
+ 
+                                        
+    
+ 
+ 
+ 
+                                 
+    
+ 
+ 
+ 
+                                 
+  
+ 
+ 
+ 
+                                 
+   
+ 
+ 
+                                   
+ 
+
+
+===== PÁGINA 134 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+134 
+ 
+ 
+ 
+Dónde: 
+ 
+Le 
+= lectura del espectrofotómetro. 
+0.1 
+=  
+        
+    
+ 
+   
+     
+100 
+= volumen de cloruro de potasio. 
+12 
+= peso de 1 meq (mili equivalente) de Mg expresado en miligramos. 
+P 
+= peso de la muestra de suelo. 
+100 
+= 100 gr de suelo: los cationes se expresan en meq/100gr de suelo. 
+ 
+ 
+ 
+14.8.7 Formula Final (para determinar meq Na/100 gr de suelo) 
+ 
+                          
+((
+    
+    ) 
+   
+ )    
+ 
+  
+   
+ 
+ 
+                          
+((   
+  
+    )    )    
+    
+   
+ 
+ 
+ 
+                                         
+    
+ 
+ 
+ 
+                                
+     
+ 
+ 
+                                
+   
+ 
+ 
+ 
+                                
+    
+ 
+ 
+                                   
+ 
+ 
+
+
+===== PÁGINA 135 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+135 
+ 
+ 
+Dónde: 
+ 
+Le 
+= lectura del espectrofotómetro. 
+0.01 
+=  
+        
+    
+ 
+     
+      = 
+  
+     
+100 
+= volumen de Acetato de amonio. 
+ 
+23 
+= peso de 1 meq (mili equivalente) de Na expresado en miligramos. 
+P 
+= peso de la muestra de suelo. 
+100 
+= 100 gr de suelo: los cationes se expresan en meq/100gr de suelo 
+ 
+ 
+14.8.8 Formula Final (para determinar meq K/100 gr de suelo) 
+ 
+                         
+((
+    
+    ) 
+   
+ )    
+ 
+  
+   
+ 
+ 
+                         
+((   
+  
+    )    )    
+    
+   
+ 
+ 
+ 
+                                        
+    
+ 
+ 
+ 
+                               
+     
+ 
+ 
+                               
+   
+ 
+ 
+ 
+                               
+    
+ 
+ 
+                                  
+
+
+===== PÁGINA 136 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+136 
+ 
+Dónde: 
+ 
+Le 
+= lectura del espectrofotómetro de absorción atómica. 
+0.01 
+=  
+        
+    
+ 
+     
+      = 
+  
+     
+100 
+= volumen de cloruro de potasio. 
+ 
+39 
+= peso de 1 meq (mili equivalente) de K expresado en miligramos. 
+P 
+= peso de la muestra de suelo. 
+100 
+= 100 gr de suelo: los cationes se expresan en meq/100gr de suelo. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 137 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+137 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 17. Descripción grafica de la prueba de Cationes cambiables 
+ 
+ 
+5 gr suelo 
+100 ml de 
+agua 
+Descartar el 
+filtrado 
+9 ml del 
+diluyente  
+1 ml del 
+filtrado 
+Dilución 
+1/10 
+Leer en el EAA o 
+EEA 
+100 ml de Acetato 
+de amonio 1 N pH 
+7.0
+1 ml de la 
+dilución 
+9 ml del 
+diluyente  
+Dilución 
+1/100 
+
+
+===== PÁGINA 138 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+138 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 139 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+139 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DE 
+ACIDEZ CAMBIABLE 
+CAPITULO 15 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 140 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+140 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 141 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+141 
+ DETERMINACION DE ACIDEZ CAMBIABLE 
+          METODO DE YUAN: EXTRACCION CON KCl 1 N 
+ 
+ 
+15.1 
+OBJETIVOS 
+ 
+ 
+El presente documento  tiene el objetivo de dar a conocer el 
+procedimiento analítico para la determinación de Ca y Mg para pH menores a 
+5.6 por el extracto de cloruro de potasio 1 N y su respectiva lectura en el EAA o 
+EEA, también de AL y H por el método de Yuan. 
+ 
+ 
+15.2 
+PRINCIPIO 
+Se usa como extractante el KCL; el K+, desplazara al Al cambiable 
+absorbido por la micela coloidal; luego el aluminio es determinado por 
+titulación con hidróxido de sodio. 
+ 
+ 
+15.3 
+FUNDAMENTO 
+              
+ 
+El Al+++, es titulado con una solución valorada de una base; en este 
+caso el NaOH 
+ 
+ 
+AlCl3   +   3 NaOH  
+ 
+ 
+Al(OH) 3   +   3 NaCl 
+ 
+15.4 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelos y sedimentos.  
+ 
+ 
+15.5 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor del laboratorio o a quien se le 
+designe en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de análisis tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar a aplicación del mismo. 
+ 
+ 
+15.6 
+EQUIPOS, MATERIALES Y REACTIVOS 
+ 
+15.6.1 Instrumentos 
+ 
+- 
+Balanza técnica(0.01 g) 
+- 
+Espectrómetro de Absorción o Emisión Atómica 
+
+
+===== PÁGINA 142 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+142 
+ 
+15.6.2 Materiales 
+ 
+- 
+Agitador de suelos de 33 muestras. 
+- 
+Rack de polietileno de 11 muestras. 
+- 
+Macro pipeta hasta 5 ml de capacidad. 
+- 
+Dispensador capas de dispensar hasta 25 ml. 
+- 
+Tubos de ensayo. 
+- 
+Gradilla porta tubos. 
+- 
+Papel Filtro Whatman. 
+- 
+Vasos precipitados de 125 ml. 
+- 
+Bureta cero automático. 
+ 
+15.6.3 Reactivos 
+ 
+- 
+Cloruro de potasio 1 N. 
+- 
+Oxido de Lantano 0.5 N. 
+- 
+Agua destilada. 
+- 
+Fenolftaleína. 
+- 
+Hidróxido de sodio 0.01 N. 
+- 
+Ácido clorhídrico 0.01 N. 
+- 
+Fluoruro de sodio al 4%. 
+ 
+ 
+15.7 
+DESARROLLO 
+ 
+15.7.1 Preparación  de soluciones 
+ 
+Acetato de Amonio 1 N (pH=7.0) 
+ 
+Pesar 77.08 g de Acetato de Amonio y disolver en 500 ml de 
+agua, luego llevar hasta 950 ml y allí ajustar el pH en un 
+potenciómetro con  Ácido acético y/o Hidróxido de amonio 
+hasta pH= 7.0, luego completar a volumen  de 1000 ml.  
+ 
+Oxido de Lantano 0.5 N 
+ 
+En 200 ml de agua destilada, adicionar 50 ml de HCl (agua 
+acidulada). 
+Agregar 6 gr de óxido de lantano 
+Enrazar a 1lt con agua destilada. 
+ 
+Fluoruro de Sodio 4% 
+ 
+En 200 ml de agua destilada, adicionar 40 gr de fluoruro de 
+sodio. 
+Enrazar a 1 Lt con agua destilada. 
+
+
+===== PÁGINA 143 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+143 
+Cloruro de Potasio 1 N 
+ 
+Disolver 74.56 gr de KCL en un litro de agua destilada. 
+ 
+Hidróxido de Sodio 1N 
+ 
+Pesar 40.01 gr de NaOH en un litro de agua destilada. 
+ 
+Hidróxido de Sodio 0.1N. 
+ 
+Pesar 4.01 gr de NaOH en un litro de agua destilada. 
+ 
+Hidróxido de Sodio 0.01N. 
+ 
+Pesar 0.401 gr de NaOH en un litro de agua destilada. 
+ 
+Fenolftaleína 0.1% 
+ 
+Pesar 0.1 gr de fenolftaleína y disolver en 100 ml de alcohol 
+etílico. 
+Luego añada gotas de NaOH 0.01 N hasta que observe un 
+muy débil tinción del color grosella. 
+ 
+Ácido Clorhídrico 1N 
+ 
+Disolver 82 ml de HCL  en un litro de agua destilada. 
+ 
+Ácido Clorhídrico  0.1N. 
+ 
+Disolver 8.2 ml de HCL  en un litro de agua destilada. 
+ 
+Ácido Clorhídrico 0.01N. 
+ 
+Disolver 0.82 ml de HCL  en un litro de agua destilada. 
+ 
+Se recomienda realizar diluciones a partir del NaOH 1 N, 
+para la obtención de NaOH 0.1 y 0.01 N y de HCL 1 N, para la 
+obtención de HCL 0.1 y 0.01 N. 
+ 
+15.7.2 Determinación de Ca, Mg, Na y K. 
+ 
+ 
+Fase de extracción. 
+ 
+a. Pesar 5 gr de suelo y  colocar en recipientes de agitación. 
+b. Añadir 50 ml de cloruro de potasio KCL 1 N: primero adicionar  
+20 ml de KCl y agitar por 15 minutos, luego  filtrar adicionando  
+30 ml más de KCl. 
+ 
+
+
+===== PÁGINA 144 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+144 
+15.7.3 Determinación de las bases cambiables (Ca + 
+Mg). 
+ 
+ 
+Método 
+del 
+espectrofotómetro 
+de 
+absorción 
+atómica. 
+ 
+a. Realizar diluciones 1/100 con el extracto  (filtrado) y oxido de 
+lantano: tomar con una micro-pipeta 100 micro-litros  del extracto 
+y echar a un tubo de ensayo, adicionar 900 micro-litros de óxido 
+de lantano,  con una pipeta tomar 9 ml más de óxido de lantano 
+y agregar al tubo de ensayo (volumen final 10 ml). 
+b. Realizar la lectura en el espectrofotómetro de absorción o 
+emisión atómica. 
+ 
+15.7.4 Determinación de la acidez cambiable (Al + H). Método 
+de Yuan 
+ 
+ 
+Determinación de Al + H. 
+ 
+a. De lo obtenido del extracto del suelo, tomar 10 ml. 
+b. Agregar 3 gotas de fenolftaleína y titular con  hidróxido de sodio 
+0.01 N hasta virar un color  rosado pálido y anotar el gasto. 
+ 
+ 
+Determinación del aluminio(Al). 
+ 
+a. Utilizar el mismo extracto que se utilizó para determinar la acidez 
+cambiable. 
+b. Agregar 2-3 gotas de HCl  0.01 N para decolorar el filtrado 
+anterior. 
+c. Agregar10 ml de fluoruro de sodio al 4%.  
+d. Retitular con HCl 0.01 N hasta que vire  a incoloro y anotar el 
+gasto. 
+15.8 
+CALCULOS 
+ 
+15.8.1 Para el reporte de meq Ca/100gr de suelo, realizaremos el 
+siguiente ejemplo: 
+ 
+Datos: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de KCl usado  
+: 50 ml 
+Dilución  
+ 
+ 
+: 100 
+Lectura del espectro 
+ 
+: 1.6 ppm 
+
+
+===== PÁGINA 145 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+145 
+Entonces decimos que: 
+ 
+1.6 mg Ca 
+ 
+1000 ml  
+ 
+x 
+ 
+ 
+100 ml 
+ 
+x = 0.16 mg Ca 
+ 
+ 
+0.16 mg Ca 
+ 
+       1 ml de KCl 
+ 
+x 
+ 
+ 
+     50 ml de KCl 
+ 
+x = 8 mg Ca 
+ 
+ 
+8  mg Ca 
+ 
+      5 gr de suelo 
+ 
+x 
+ 
+ 
+  100 gr de suelo 
+ 
+ 
+x = 160 mg de Ca/100 gr suelo 
+ 
+ El peso equivalente del Ca = peso atómico/equivalencia 
+ Peq=40/2=20 
+ 
+ 1 meq Ca 
+ 
+     20mg Ca 
+ 
+x 
+ 
+ 
+   160 mg Ca 
+ 
+x = 8 meq Ca/100 gr suelo 
+ 
+15.8.2 Para el reporte de meq Mg/100gr de suelo, realizaremos el 
+siguiente ejemplo: 
+ 
+Datos: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de KCl usado  
+: 100 ml 
+Dilución  
+ 
+ 
+: 100 
+Lectura del espectro 
+ 
+: 0.525 ppm 
+ 
+Entonces decimos que: 
+ 
+0.525 mg Mg 
+ 
+1000 ml  
+ 
+x 
+ 
+ 
+100 ml 
+ 
+x = 0.0525 mg Mg 
+ 
+ 
+0.0525 mg Mg  
+       1 ml de KCl 
+ 
+x 
+ 
+ 
+     50 ml de KCl 
+ 
+x = 2.625 mg Mg 
+ 
+ 
+2.625  mg Mg 
+ 
+      5 gr de suelo 
+ 
+x 
+ 
+ 
+  100 gr de suelo 
+ 
+ 
+x = 52.5 mg de Mg/100 gr suelo 
+ 
+ El peso equivalente del Mg = peso atómico/equivalencia 
+ Peq=24/2=12 
+ 
+ 1 meq Ca 
+ 
+      12 mg Mg 
+ 
+x 
+ 
+ 
+   52.5 mg Mg 
+ 
+x = 4.375 meq Mg/100 gr suelo 
+
+
+===== PÁGINA 146 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+146 
+ 
+15.8.3 Formula Final (para determinar meq Ca/100 gr de suelo) 
+ 
+ 
+                          
+((    
+    )   
+ )    
+ 
+  
+   
+ 
+ 
+                          
+((      
+    )   )    
+    
+   
+ 
+ 
+ 
+                                       
+    
+ 
+ 
+ 
+                                
+     
+ 
+ 
+                                
+   
+ 
+ 
+ 
+                                
+    
+ 
+ 
+                               
+ 
+Dónde: 
+ 
+Le = lectura del espectrofotómetro. 
+0.1 =  
+        
+    
+ 
+   
+     
+50 = volumen de cloruro de potasio. 
+ 
+20 = peso de 1 meq(mili equivalente) de Ca. 
+P 
+= peso de la muestra de suelo. 
+100 = 100 gr de suelo: los cationes se expresan en meq/100gr de suelo. 
+ 
+ 
+
+
+===== PÁGINA 147 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+147 
+ 
+15.8.4 Formula Final (para determinar meq Mg/100 gr de suelo) 
+ 
+ 
+                          
+((    
+    )   
+ )    
+ 
+  
+   
+ 
+ 
+                          
+((      
+    )   )    
+    
+   
+ 
+ 
+ 
+                                       
+    
+ 
+ 
+ 
+                                
+     
+ 
+ 
+                                
+  
+ 
+ 
+ 
+                                
+   
+ 
+ 
+                                   
+ 
+Dónde: 
+ 
+Le = lectura del espectrofotómetro. 
+0.1 =  
+        
+    
+ 
+   
+     
+50 = volumen de cloruro de potasio. 
+ 
+12 = peso de 1 meq(mili equivalente) de Mg. 
+P 
+= peso de la muestra de suelo. 
+100 = 100 gr de suelo: los cationes se expresan en meq/100gr de suelo. 
+ 
+ 
+
+
+===== PÁGINA 148 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+148 
+ 
+15.8.5 Formula Final (para determinar meq (H+ Al) /100 gr de 
+suelo) 
+ 
+ 
+ 
+     (    )                                 
+ 
+ 
+ 
+Dónde: 
+ 
+G 
+= Gasto de HCl en la titulación. 
+N 
+= Concentración (normalidad) de HCl usadoen la titulación. 
+5 
+= 
+                                      
+                                              = 
+    
+     
+P 
+= peso de la muestra de suelo. 
+ 
+15.8.6 Formula Final (para determinar meq Al /100 gr de suelo) 
+ 
+ 
+ 
+                                        
+ 
+ 
+ 
+Dónde: 
+ 
+G 
+= Gasto de HCl en la titulación. 
+N 
+= Concentración (normalidad) de HCl usado en la titulación. 
+5 
+= 
+                                      
+                                               = 
+    
+     
+P 
+= peso de la muestra de suelo. 
+ 
+15.8.7 Formula Final (para determinar meq H /100 gr de suelo) 
+ 
+ 
+                              (    )        
+ 
+ 
+ 
+
+
+===== PÁGINA 149 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+149 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 18. Descripción grafica de la prueba de Cationes cambiables (Ca y Mg) 
+ 
+ 
+5 gr suelo 
+50 ml de 
+Cloruro de 
+Potasio 1 N 
+Agitar 5 min 
+Filtrar 
+1 ml del 
+filtrado 
+9 ml de Oxido 
+de Lantano 
+Dilución 
+1/100 
+Dilución 
+1/10 
+Leer en el EAA o 
+EEA 
+9 ml de 
+Oxido de 
+Lantano
+1 ml del 
+filtrado 
+
+
+===== PÁGINA 150 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+150 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 19. Descripción grafica de la prueba de Acidez  cambiable (AL y H). 
+ 
+ 
+5 gr suelo 
+50 ml de 
+Cloruro de 
+Potasio 1 N 
+Agitar 15 
+Filtrar 
+10 ml del 
+filtrado 
+2 a 3 gotas de 
+fenolftaleína 
+10 ml de 
+NaF al 4% 
+Decolorar 
+con gotas de 
+HCl 0.01 N 
+Titular con 
+NaOH 0.01 N 
+Titular con HCl 
+0.01 N
+ 
+Calcular Al +H 
+ 
+Calcular Al 
+ 
+Por diferencia calcular H 
+
+
+===== PÁGINA 151 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+151 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DE CADMIO 
+Y PLOMO DISPONIBLE 
+CAPITULO 16 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 152 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+152 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 153 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+153 
+ 
+DETERMINACION DEL CADMIO Y PLOMO DISPONIBLE 
+           METODO DE EDTA pH 7.0 
+ 
+ 
+16.1 
+OBJETIVOS 
+ 
+ 
+El presente documento tiene el objetivo de dar a conocer el 
+procedimiento analítico para la determinación del Cadmio y Plomo disponible. 
+ 
+16.2 
+PRINCIPIO 
+ 
+ 
+El método emplea como solución extractora EDTA 0.05 M pH 7.0. 
+ 
+16.3 
+FUNDAMENTO 
+ 
+ 
+Consiste en determinar el Cadmio y Plomo cambiable más soluble, 
+extraído por el EDTA 0.05 M pH 7.0 y cuantificada por el espectrofotómetro  de 
+adsorción o emisión atómica. 
+ 
+16.4 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelos. 
+ 
+16.5 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor del laboratorio o a quien se le 
+designe en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de análisis tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar la aplicación del mismo. 
+ 
+16.6 
+EQUIPOS, MATERIALES Y REACTIVOS 
+ 
+16.6.1 Equipos 
+ 
+- 
+Balanza técnica(0.01 g) 
+- 
+Espectrómetro de Absorción o Emisión atómica con lámparas de 
+Cadmio y Plomo. 
+ 
+16.6.2 Materiales 
+ 
+- 
+Floculador de suelos de 33 muestras. 
+- 
+Rack de polietileno de 11 muestras. 
+- 
+Micro pipeta hasta 5 ml de capacidad. 
+- 
+Dispensador capas de dispensar hasta 25 ml. 
+- 
+Tubos de ensayo 
+
+
+===== PÁGINA 154 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+154 
+- 
+Gradilla porta tubos 
+- 
+Papel Filtro Whatman 
+ 
+16.6.3 Reactivos 
+ 
+- 
+EDTA 0.05 M, pH 7 
+- 
+Agua destilada 
+ 
+16.7 
+DESARROLLO 
+ 
+ 
+16.7.1 Preparación de soluciones. 
+ 
+EDTA 0.05 M pH 7.0 
+ 
+Pesar 18.8 gr de EDTA (Titriplex III) ISA. 
+Disolver En Agua Destilada y Enrazar a 1 Lt con esta. 
+ 
+16.7.2 Determinación de Cadmio y Plomo 
+ 
+Fase de Extracción 
+g. Pesar 5 gr de suelo en un vaso de plástico. 
+h. Agregar 20 ml de Solución Extractante EDTA 0.05 M pH 7.0 
+i. 
+Agitar por espacio de 20 minutos.  
+j. 
+Filtrar hasta obtener el extracto. 
+k. Realizar diluciones si fuese necesario. 
+l. 
+Tomar lectura en el espectrofotómetro de absorción o emisión 
+atómica. 
+ 
+ 
+16.8 
+CALCULOS 
+ 
+16.8.1 Para el reporte de Cadmio disponible realizaremos el 
+siguiente ejemplo: 
+ 
+Datos: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de EDTA usado 
+: 20 ml 
+Lectura del espectro 
+ 
+: 0.134 
+ 
+Entonces decimos que: 
+ 
+ 
+
+
+===== PÁGINA 155 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+155 
+ 
+0.134 mg Cd 
+ 
+1000 ml ext.  
+ 
+X 
+ 
+ 
+     1 ml ext. 
+ 
+x = 0.000134 mg Cd 
+ 
+ 
+5.0 gr de suelo                 20 ml ext. 
+ 
+X 
+ 
+ 
+      1 ml ext. 
+ 
+x = 0.25 gr suelo 
+ 
+ 
+0.00013 mg Cd                 0.25 gr de suelo 
+ 
+X 
+ 
+ 
+     1000 gr de suelo 
+ 
+x = 0.536 ppm Cd 
+ 
+ 
+16.8.2 Para el reporte de Plomo disponible realizaremos el 
+siguiente ejemplo: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de EDTA usado 
+: 20 ml 
+Lectura del espectro 
+ 
+: 10.76 
+ 
+Entonces decimos que: 
+ 
+ 
+10.76 mg Pb 
+ 
+1000 ml ext.  
+ 
+X 
+ 
+ 
+     1 ml ext. 
+ 
+x = 0.01076 mg Pb 
+ 
+ 
+5.0 gr de suelo                 20 ml ext. 
+ 
+X 
+ 
+ 
+      1 ml ext. 
+ 
+x = 0.25 gr suelo 
+ 
+ 
+0.01076 mg Pb                 0.25 gr de suelo 
+ 
+X 
+ 
+ 
+   1000 gr de suelo 
+ 
+x = 43.04 ppm Pb 
+ 
+ 
+ 
+ 
+16.8.3 Formula Final (Para determinar ppm Cd) 
+ 
+ 
+       
+(
+     
+     )     
+(   
+  )
+ 
+ 
+ 
+       
+(
+     
+     )     
+(    
+   )
+ 
+ 
+ 
+
+
+===== PÁGINA 156 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+156 
+ 
+         
+     
+ 
+            
+ 
+ 
+Dónde: 
+ 
+Le  
+   =Lectura del espectro. 
+V 
+  = Volumen del Extractante. 
+P 
+  = Peso de la muestra de suelo. 
+ 
+16.8.4 Formula Final ( Para determinar ppm Pb) 
+ 
+       
+(     
+     )     
+(
+   
+  )
+ 
+ 
+ 
+       
+(     
+     )     
+(    
+   )
+ 
+ 
+         
+     
+ 
+p           
+ 
+ 
+Dónde: 
+ 
+Le  
+   =Lectura del espectro. 
+V 
+  = Volumen del extractante. 
+P 
+  = Peso de la muestra de suelo. 
+ 
+ 
+16.9 
+CONTROL DE CALIDAD 
+ 
+Cada treinta (30) muestras deberá realizarse dos (02) repeticiones  con un ± 10% 
+y un (01) blanco. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 157 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+157 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 20. Descripción grafica de la prueba de Cd y Pb disponible. 
+ 
+5 gr suelo 
+20 ml EDTA 0.05 
+M pH 7.0 
+Agitar 20  min 
+Filtrar 
+Trasvasar a 
+un Tubo de 
+Ensayo 
+Leer en el EAA o 
+EEA 
+
+
+===== PÁGINA 158 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+158 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACION DE 
+MICROELEMENTOS 
+CAPITULO 17 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 159 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+159 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú.   
+
+
+===== PÁGINA 160 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+160 
+DETERMINACION MICROELEMENTOS (Fe, Zn, Mn, 
+Cu) METODO DE MELICH III 
+ 
+17.1 
+OBJETIVOS 
+ 
+ 
+El presente documento tiene el objetivo de dar a conocer el 
+procedimiento analítico para la determinación Fe, Zn, Mn y Cu. 
+ 
+17.2 
+PRINCIPIO 
+ 
+ 
+El método emplea como solución extractora solución de Melich III. 
+ 
+17.3 
+FUNDAMENTO 
+ 
+ 
+Consiste en determinar el Fe, Zn, Mn y Cu cambiable más soluble, 
+extraído por solución de Melich III y cuantificada por el espectrofotómetro  de 
+adsorción o emisión atómica. 
+ 
+17.4 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a las muestras tipo: suelos. 
+ 
+17.5 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del Supervisor del laboratorio o a quien se le 
+designe en su ausencia la correcta aplicación de las indicaciones del presente 
+documento. El personal de análisis tiene la responsabilidad de ejecutar 
+adecuadamente e informar a sus superiores las observaciones que pudieran 
+imposibilitar la aplicación del mismo. 
+ 
+17.6 
+EQUIPOS, MATERIALES Y REACTIVOS 
+ 
+17.6.1 Equipos 
+ 
+- 
+Balanza técnica(0.01 g) 
+- 
+Espectrómetro de Absorción o Emisión atómica con lámparas de 
+Fe, Zn, Mn y Cu. 
+ 
+17.6.2 Materiales 
+ 
+- 
+Floculador de suelos de 33 muestras. 
+- 
+Rack de polietileno de 11 muestras. 
+- 
+Micro pipeta hasta 5 ml de capacidad. 
+- 
+Dispensador capas de dispensar hasta 25 ml. 
+- 
+Tubos de ensayo 
+- 
+Gradilla porta tubos 
+- 
+Papel Filtro Whatman 
+
+
+===== PÁGINA 161 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+161 
+ 
+ 
+ 
+17.6.3 Reactivos 
+ 
+- 
+Solución extractora Melich III 
+- 
+Agua destilada 
+ 
+17.7 
+DESARROLLO 
+ 
+ 
+17.7.1 Preparación de soluciones. 
+ 
+Solución Stock (NH4F 1 M, EDTA 0.25 M) 
+ 
+En una Fiola de 200 ml añadir 120 ml de Agua destilada 
+Añadir 27.78 gr de NH4F y disolver 
+Añadir 14.61 gr de EDTA (Tritriplex III) ISA. 
+Disolver y Enrazar a 200 ml 
+Homogenizar la solución. 
+ 
+Solución extractora de Melich III 
+ 
+En una Fiola de 1000 ml añadir 100 ml de Agua destilada 
+Añadir 20 gr de NH4NO3 (nitrato de amonio). 
+Disolver 
+Adicionar 4 ml de la solución stock y  
+Adicionar 0.82 ml de HNO3 (ácido nítrico) 
+Adicionar 11.5 ml de CH3COOH (ácido acético glacial) 
+Homogenizar la solución y aforar a 1000 ml. 
+ 
+17.7.2 Determinación de Fe, Zn, Mn y Cu 
+ 
+Fase de Extracción 
+a. Pesar 2.5 gr de suelo en un vaso de plástico. 
+b. Agregar 25 ml de Solución Extractante Melich II 
+c. Agitar por espacio de 15 minutos.  
+d. Filtrar hasta obtener el extracto. 
+e. Realizar diluciones si fuese necesario. 
+f. Tomar lectura en el espectrofotómetro de absorción o emisión 
+atómica. 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 162 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+162 
+17.8 
+CALCULOS 
+ 
+17.8.1 Para el reporte de Fe, realizaremos el siguiente ejemplo: 
+ 
+Datos: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de Extractante  
+: 25 ml 
+Lectura del espectro 
+ 
+: 28.896 
+ 
+Entonces decimos que: 
+ 
+28.896 mg Fe 
+ 
+1000 ml ext.  
+ 
+X 
+ 
+ 
+     1 ml ext. 
+ 
+x = 0.028896 mg Fe 
+ 
+ 
+2.5 gr de suelo                 25 ml ext. 
+ 
+X 
+ 
+ 
+      1 ml ext. 
+ 
+x = 0.1 gr suelo 
+ 
+ 
+0.028896 mg Fe                 0.1 gr de suelo 
+ 
+X 
+ 
+ 
+   1000 gr de suelo 
+ 
+x = 288.96 ppm Fe 
+ 
+ 
+ 
+17.8.2 Para el reporte de Zn realizaremos el siguiente ejemplo: 
+ 
+Datos: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de Extractante  
+: 25 ml 
+Lectura del espectro 
+ 
+: 0.520 
+ 
+Entonces decimos que: 
+ 
+0.520 mg Zn 
+ 
+1000 ml ext.  
+ 
+X 
+ 
+ 
+     1 ml ext. 
+ 
+x = 0.00052 mg Zn 
+ 
+ 
+2.5 gr de suelo                 25 ml ext. 
+ 
+X 
+ 
+ 
+      1 ml ext. 
+ 
+x = 0.1 gr suelo 
+ 
+ 
+0.00052 mg Zn                 0.1 gr de suelo 
+ 
+X 
+ 
+ 
+   1000 gr de suelo 
+ 
+x = 5.2 ppm Zn 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 163 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+163 
+ 
+17.8.3 Para el reporte de Mn realizaremos el siguiente ejemplo: 
+ 
+Datos: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de Extractante  
+: 25 ml 
+Lectura del espectro 
+ 
+: 0.240 
+ 
+Entonces decimos que: 
+ 
+0.240 mg Mn 
+ 
+1000 ml ext.  
+ 
+X 
+ 
+ 
+     1 ml ext. 
+ 
+x = 0.00024 mg Mn 
+ 
+ 
+2.5 gr de suelo                 25 ml ext. 
+ 
+X 
+ 
+ 
+      1 ml ext. 
+ 
+x = 0.1 gr suelo 
+ 
+ 
+0.00024 mg Mn                 0.1 gr de suelo 
+ 
+X 
+ 
+ 
+   1000 gr de suelo 
+ 
+x = 2.4 ppm Mn 
+ 
+ 
+ 
+17.8.4 Para el reporte de Cu realizaremos el siguiente ejemplo: 
+ 
+Datos: 
+ 
+Peso de suelo 
+ 
+ 
+: 5.0 gr 
+Volumen de Extractante  
+: 25 ml 
+Lectura del espectro 
+ 
+: 0.843 
+ 
+Entonces decimos que: 
+ 
+0.843 mg Cu 
+ 
+1000 ml ext.  
+ 
+X 
+ 
+ 
+     1 ml ext. 
+ 
+x = 0.000843 mg Cu 
+ 
+ 
+2.5 gr de suelo                 25 ml ext. 
+ 
+X 
+ 
+ 
+      1 ml ext. 
+ 
+x = 0.1 gr suelo 
+ 
+ 
+0.000843mg Cu                 0.1 gr de suelo 
+ 
+X 
+ 
+ 
+   1000 gr de suelo 
+ 
+x = 8.43 ppm Cu 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 164 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+164 
+17.8.5 Formula Final (Para determinar ppm Fe, Zn, Mn y 
+Cu) 
+ 
+ 
+       
+(
+     
+     )     
+(   
+  )
+ 
+ 
+ 
+       
+(     
+     )     
+(      
+   )
+ 
+ 
+         
+    
+ 
+             
+ 
+ 
+       
+(     
+     )     
+(   
+  )
+ 
+ 
+ 
+       
+(     
+     )     
+(   
+  )
+ 
+ 
+ 
+       
+(     
+     )     
+(
+   
+  )
+ 
+ 
+ 
+Dónde: 
+ 
+Le  
+   =Lectura del espectro. 
+V 
+  = Volumen del Extractante. 
+P 
+  = Peso de la muestra de suelo. 
+ 
+ 
+17.9 
+CONTROL DE CALIDAD 
+ 
+Cada treinta (30) muestras deberá realizarse dos (02) repeticiones  con un ± 10% 
+y un (01) blanco. 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 165 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+165 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figura N° 21. Descripción grafica de la prueba de Micro elementos 
+2.5 gr suelo 
+25 ml Solución 
+Melich III 
+Agitar 15  min 
+Filtrar 
+Trasvasar a 
+un Tubo de 
+Ensayo 
+Leer en el EAA o 
+EEA 
+
+
+===== PÁGINA 166 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+166 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTERPRETACION DE 
+ANALISIS DE SUELOS 
+CAPITULO 18 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 167 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+167 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+ 
+
+
+===== PÁGINA 168 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+168 
+ 
+INTERPRETACION DE ANALISIS DE SUELOS 
+ 
+ 
+18.1 
+OBJETIVOS 
+ 
+ 
+La presente instrucción ayudara a realizar un trabajo de interpretación 
+en cuanto a los resultados de los análisis de suelos obtenidos, según los 
+métodos aquí descritos. 
+ 
+18.2 
+ALCANCE 
+ 
+ 
+Este procedimiento se aplica a los resultados de análisis de suelos.  
+ 
+18.3 
+DESARROLLO 
+ 
+ 
+18.3.1 Interpretación de la Clase textural. 
+Nombre textural 
+Límites en porcentaje 
+Arena 
+Limo 
+Arcilla 
+Arena 
+85 – 100 
+0 - 15 
+0 - 10 
+Arena franca 
+70 – 90 
+0 - 30 
+0 - 15 
+Franco arenoso                  
+43 – 80 
+0 - 50 
+0 - 20 
+Franco   
+23 – 52 
+28 - 50 
+7 - 27 
+Franco limoso 
+0 – 50 
+50 - 88 
+0 - 27 
+Limoso 
+0 – 20 
+8 - 10 
+0 - 12 
+Franco arcillo arenoso        
+45 – 80 
+0 - 28 
+20 - 35 
+Franco arcilloso                  
+20 – 45 
+15 - 53 
+27 - 40 
+Franco arcillo limoso          
+0 – 20 
+40 - 73 
+27 - 40 
+Arcillo arenoso                    
+45 – 65 
+0 - 20 
+35 - 45 
+Arcillo limoso                      
+0 – 20 
+40 - 60 
+40 - 60 
+Arcilla 
+0 – 45 
+0 - 40 
+40 - 100 
+                           
+18.3.2 Interpretación del pH. 
+Según Scheffer y 
+Schachtschabel 
+pH en KCl 
+UNALM 
+pH en agua 
+Extremadamente ácido 
+ 4.0 
+Fuertemente acido 
+ 5.5 
+Fuertemente ácido  
+4.0 - 4.9 
+Moderadamente acido 
+5.5 - 6.0 
+Medianamente ácido 
+5.0 - 5.9 
+Ligeramente acido 
+6.1 - 6.5 
+Ligeramente ácido 
+6.0 - 6.9 
+Neutro 
+7.0 
+Neutro 
+7.0 
+Ligeramente alcalino 
+7.2- 7.8 
+Ligeramente alcalino 
+7.1 - 8.0 
+Moderadamente alcalino 
+7.9- 8.4 
+Mediana alcalino 
+8.1 - 9.0 
+Fuertemente alcalino 
+ 8.5 
+Fuertemente alcalino 
+9.1 - 10 
+ 
+ 
+Extremadamente alcalino 
+ 10 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 169 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+169 
+18.3.3 Interpretación de Salinidad. 
+ 
+Interpretación 
+Rango (dS/m) 
+No salino 
+0-2 
+Muy ligeramente salino 
+2-4 
+Ligeramente salino 
+4-8 
+Moderadamente salino 
+8-16 
+Fuertemente salino 
+> 16 
+ 
+ 
+18.3.4 Interpretación de carbonato de Calcio. 
+ 
+Interpretación 
+Rango (%) 
+Bajo 
+< 1 
+Medio 
+1-5 
+Alto 
+5-15 
+Muy alto 
+> 15 
+ 
+ 
+18.3.5 interpretación de Materia orgánica. 
+ 
+Interpretación 
+Rango (%) 
+Bajo 
+< 2 
+Medio 
+2-4 
+Alto 
+> 4 
+ 
+ 
+18.3.6 Interpretación de Nitrógeno Total. 
+ 
+Interpretación 
+Rango (%) 
+Bajo 
+< 0.1 
+Medio 
+0.1-0.2 
+Alto 
+> 0.2 
+ 
+ 
+18.3.7 Interpretación de Fosforo Disponible. 
+ 
+Interpretación 
+Rango (ppm) 
+Bajo 
+< 7 
+Medio 
+7-14 
+Alto 
+> 14 
+ 
+ 
+18.3.8 Interpretación de Potasio disponible. 
+ 
+Interpretación 
+Rango (Kg 
+K2O/ha) 
+Rango (ppm) 
+Bajo 
+< 300 
+< 100 
+Medio 
+300-600 
+100-240 
+Alto 
+> 600 
+> 240 
+ 
+
+
+===== PÁGINA 170 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+170 
+ 
+ 
+18.3.9 Interpretación de las Relaciones catiónicas. 
+ 
+Interpretación 
+Rango 
+Ca/Mg 
+5-8 
+Ca/K 
+14-16 
+Mg/K 
+1.8-2.5 
+K/Na 
+> 1.5 
+ 
+ 
+18.3.10 
+Interpretación del Porcentaje de saturación de Bases 
+ 
+Interpretación 
+Rango (%) 
+Bajo 
+< 35 
+Medio 
+35-80 
+Alto 
+> 80 
+ 
+ 
+18.3.11 
+Interpretación del Aluminio Cambiable 
+ 
+Interpretación 
+Rango (%) 
+Bajo 
+< 50 
+Medio 
+50-70 
+Alto 
+> 70 
+ 
+ 
+18.3.12 
+Resultados de Análisis de Caracterización de suelos 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 171 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+171 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 172 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+172 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+LIMPIEZA DE MATERIAL 
+DE LABORATORIO 
+CAPITULO 19 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 173 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+173 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 174 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+174 
+ 
+LIMPIEZA DE MATERIAL DE LABORATORIO 
+ 
+ 
+17.1 
+OBJETIVOS 
+ 
+ 
+La presente instrucción ayudara a realizar un trabajo de mejor calidad 
+en cuanto a la limpieza del material utilizado dentro del marco de las buenas 
+prácticas de laboratorio. 
+ 
+17.2 
+ALCANCE 
+ 
+ 
+Esta instrucción se aplica a todo el material de vidrio y de plástico 
+utilizado en el laboratorio. 
+ 
+17.3 
+RESPONSABILIDAD 
+ 
+ 
+Es responsabilidad del analista del laboratorio y/o auxiliar de aplicar las 
+instrucciones recomendadas en este documento. 
+ 
+17.4 
+MATERIALES Y REACTIVOS 
+ 
+17.4.1 Materiales 
+ 
+- 
+Baldes de 5 y 10 litros de capacidad. 
+- 
+Escobillas de limpieza (esponjas) 
+- 
+Lavador de pipetas 
+- 
+Pesetas 
+ 
+17.4.2 Soluciones 
+ 
+- 
+Ácido nítrico al 10% (v/v) 
+- 
+Mezcla sulfocrómica (25g de dicromato de potasio, 250 ml de 
+ácido sulfúrico y 225 ml de agua   des ionizada) 
+- 
+Detergente comercial 
+- 
+Detergente Extran (libre de fosfatos) 5% (v/v) 
+- 
+Hipoclorito de sodio al 1% (v/v) 
+ 
+17.4.3  
+Equipo de Seguridad 
+ 
+- 
+Guardapolvo 
+- 
+Delantal de plástico 
+- 
+Guantes de nitrilo 
+- 
+Otros (según el riesgo químico) 
+ 
+  
+ 
+
+
+===== PÁGINA 175 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+175 
+ 
+ 
+17.5 
+DESARROLLO 
+ 
+17.5.1 Limpieza de rutina 
+Pipetas.-  después de usar las pipetas estas deberán ser introducidas 
+en el lavador de pipetas o balde con la solución  de ácido nítrico y 
+dejarla en remojo por un tiempo máximo de 12 hs, luego retirar y lavarla 
+con abundante agua de caño, al final enjuagarlas con agua des 
+ionizada. En que se utilice para soluciones de Plata la pipeta deberá ser 
+enjuagada con agua des ionizada libre de cloruros antes de introducirla 
+en el lavador de pipetas. 
+Tubos, fiolas, vasos, matraces, embudos, lunas de reloj, probetas, 
+otros.-  después de su uso retirar las manchas de escritura con agua y 
+detergente o con alcohol de grado comercial; lavar con agua y 
+detergente luego y si requiere introducirlas en un balde conteniendo la 
+solución de ácido nítrico y dejarla por un tiempo máximo de 12 hs, luego 
+retirar y lavarla con agua de caño, utilizar una escobilla o esponja y 
+detergente en las partes donde se observe la presencia de suciedad  al 
+final enjuagarlas con agua des ionizada. 
+Puntas de pipeta (cánulas).- después de usar las puntas de pipeta  
+deberán introducirlas en el balde que contenga la solución de ácido 
+nítrico por un tiempo máximo de 12 horas, luego  proceder a enjuagar 
+con agua de caño y finalmente con agua des ionizada, para facilitar su 
+secado puede sopletear  aire comprimido por la boca ancha de las 
+puntas  teniendo cuidado de no lastimarse. 
+ 
+17.5.2 Limpieza por sustancias grasosas 
+ 
+Para la limpieza de materiales con restos de materia grasa este 
+deberá  lavarse con esponja y detergente, de persistir la suciedad, 
+proceda con el siguiente paso. 
+ 
+17.5.3 Limpieza profunda. 
+ 
+Introduzca el material en el balde que contenga la solución 
+Sulfocrómica,  o añada esta solución al material calentando levemente y 
+dejando en reposo por 24 horas, luego deberá retirarse la solución 
+Sulfocrómica y lavarse con agua de caño, y finalmente con agua des 
+ionizada. Observar al final de la limpieza si aún persisten restos de 
+alguna sustancia en las paredes internas  en el material, se debe repetir 
+el proceso por 24 horas adicionales. 
+ 
+
+
+===== PÁGINA 176 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+176 
+ 
+17.5.4 Renovación de soluciones de lavado 
+ 
+El cambio de las soluciones de lavado no está sujeta a un 
+periodo exacto, esto depende de la carga de material a lavarse y del 
+nivel de contaminación que haya tenido el material, una referencia 
+básica para ello es observando el cambio de coloración de la solución  
+sobre el fondo blanco del recipiente que la contiene, también se debe de 
+renovar  por indicación de los supervisores de áreas; suele practicarse 
+un cambio cada  treinta (30) días. En el caso de la solución 
+Sulfocrómica, si esta cambia de coloración a un tono verde requiere ser 
+cambiada ya que ha perdido su capacidad oxidante (limpieza). 
+ 
+17.5.5  Aspectos generales 
+ 
+ 
+Para 
+limpieza 
+de 
+materiales 
+especiales 
+(buretas, 
+picnómetros, antorchas de cuarzo,    otros) el analista debe realizar este 
+trabajo. 
+ 
+Los residuos líquidos de muestras de Medio Ambiente deben ser 
+eliminados en las pozas de tratamiento de efluentes. 
+Los residuos ácidos, deben ser depositados en los recipientes de 
+tratamiento  especial. 
+ 
+ Todo material al final del lavado debe enjuagarse dos o tres 
+veces con agua   des ionizada. 
+ 
+Después del lavado, el material debe dejarse  en escurridores de 
+plástico, si se desea  un secado más rápido, puede aplicarse un poco 
+de alcohol por las paredes internas del material y  dejarse en los 
+escurridores, también es posible usar las estufas de secado para 
+conseguir un rápido secado de material. 
+ 
+ En caso de usar el material con  medios cianurados, antes de 
+proceder con su lavado, debe  eliminarse todo resto de solución 
+cianurada en un recipiente adecuado y luego colocar el material en  un 
+balde conteniendo  la solución de hipoclorito de sodio  por un tiempo 
+máximo de 12 horas, después de ello proceder según los pasos 5.1 
+hacia delante. 
+ 
+Para limpieza de material y mesas de trabajo contaminadas con 
+agentes biológicos, deberá limpiar las mismas con la solución de 
+Hipoclorito de sodio. 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 177 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+177 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 178 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+178 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTANDARES DE 
+CALIBRACIÓN 
+CAPITULO 20 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 179 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+179 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ing. En Conservacion de Suelos y 
+Agua 
+ 
+ Facultad de Recursos Naturales 
+Renovables.. 
+ 
+ Universidad Nacional Agraria de 
+la Selva(UNAS). 
+ 
+Tingo Maria - Perú. 
+
+
+===== PÁGINA 180 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+180 
+ 
+ESTANDARES DE CALIBRACIÓN 
+ 
+18.1 
+OBJETIVOS 
+ 
+La presente instrucción nos indica la forma de preparar los estándares para 
+análisis por absorción atómica. 
+ 
+ 
+18.2 
+ALCANCE 
+ 
+Esta instrucción se aplica a los estándares a prepararse para todo tipo de 
+muestra. 
+ 
+ 
+18.3 
+RESPONSABILIDAD 
+ 
+Es responsabilidad del analista del laboratorio aplicar las instrucciones 
+recomendadas 
+en 
+este 
+documento 
+para 
+operar 
+correctamente 
+el 
+espectrómetro. 
+ 
+ 
+18.4 
+MATERIALES y Reactivos 
+ 
+18.4.1 Materiales 
+ 
+- 
+Micro-pipetas de 0,2 a 1000  µl. 
+- 
+Macro-pipetas de 1 a 10 ml. 
+- 
+Fiolas clase a de 25 ml 
+- 
+Fiolas clase A de 50 ml. 
+- 
+Fiolas clase A de 100 ml. 
+- 
+Pipetas clase A volumétricas de varios volúmenes. 
+ 
+ 
+18.4.2 Reactivos 
+ 
+- 
+Solución estándar de Ca de 1000 mg/l. 
+- 
+Solución estándar de Mg de 1000 mg/l 
+- 
+Solución estándar de K de 1000 mg/l 
+- 
+Solución estándar de Na de 1000 mg/l 
+- 
+Solución estándar de Fe de 1000 mg/l 
+- 
+Solución estándar de Cu de 1000 mg/l 
+- 
+Solución estándar de Mn de 1000 mg/l 
+- 
+Solución estándar de Zn de 1000 mg/l 
+ 
+ 
+
+
+===== PÁGINA 181 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+181 
+ 
+ 
+18.5 
+DESARROLLO 
+ 
+a. Existen cinco (05) clases de matrices en la preparación de estándares 
+para análisis por absorción atómica, para ello se ha diseñado 5 
+diagramas donde se da a conocer la preparación de los mismos: 
+ 
+ 
+ 
+Ca (análisis de suelos) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Leyenda: 
+ 
+A    = alícuota 
+V    = volumen final de la solución 
+(*)  = adicionar 20 ml de solución de KCl 1N + 100 ml de solución de La+3 al 0.5% ó 20 ml de Acetato 
+de Amonio 1N + 100 ml de la solución de La+3 al 0.5%, según el método que corresponda 
+ 
+ 
+ 
+C1*V1=C2*V2 
+ 
+ V1    1 ppm * 200 ml    2 ml 
+ 
+   
+  100 ppm 
+ 
+Entonces decimos que se necesitaran 2 ml de la concentración de 100 
+ppm, para obtener una concentración de 1 ppm para 200 ml de 
+solución. 
+ 
+1000 ppm 
+A= 10 ml 
+V= 100 ml 
+100 ppm 
+1 ppm 
+3 ppm 
+20 ppm 
+10 ppm 
+5 ppm 
+2 ppm 
+A= 4 ml 
+V= 200 ml (*) 
+A= 10 ml 
+V= 200 ml (*) 
+A= 20 ml 
+V= 200 ml (*) 
+A= 4 ml 
+V= 200 ml (*) 
+A= 6 ml 
+V= 200 ml (*) 
+A= 2 ml 
+V= 200 ml (*) 
+
+
+===== PÁGINA 182 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+182 
+ 
+ 
+ 
+Mg (análisis de suelos) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Leyenda: 
+ 
+A    = alícuota 
+V    = volumen final de la solución 
+(*) = adicionar 20 ml de solución de KCl 1N + 100 ml de solución de La+3 al 0.5%ó 20 ml de Acetato 
+de Amonio 1N + 100 ml de la solución de La+3 al 0.5%, según el método que corresponda 
+ 
+ 
+ 
+C1*V1=C2*V2 
+ 
+ V1     0.2 ppm * 200 ml      ml 
+ 
+   
+    10 ppm 
+ 
+Entonces decimos que se necesitaran 4 ml de la concentración de 10 
+ppm, para obtener una concentración de 0.2 ppm para 200 ml de 
+solución. 
+ 
+ 
+A= 10 ml 
+V= 100 ml 
+100 ppm 
+1.5 ppm 
+5 ppm 
+2 ppm 
+1 ppm 
+0,5 ppm 
+0,2 ppm 
+A= 4 ml 
+V= 200 ml (*) 
+A= 10 ml 
+V= 200 ml (*) 
+A= 20 ml 
+V= 200 ml (*) 
+A= 30 ml 
+V= 200 ml (*) 
+A= 10 ml 
+V= 200 ml (*) 
+A= 20 ml 
+V= 200 ml (*) 
+1000 ppm 
+10 ppm 
+A= 10 ml 
+V= 100 ml 
+
+
+===== PÁGINA 183 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+183 
+ 
+ 
+ 
+K (análisis de suelos) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Leyenda: 
+ 
+A    = alícuota 
+V    = volumen final de la solución 
+(*) = adicionar 20 ml de solución de Olsen Modificado ó 20 ml de la solución de Acetato de Amonio 1 
+N, según el método que corresponda 
+ 
+ 
+ 
+C1*V1=C2*V2 
+ 
+ V1     0.5 ppm * 200 ml       ml 
+ 
+   
+     10 ppm 
+ 
+Entonces decimos que se necesitaran 10 ml de la concentración de 10 
+ppm, para obtener una concentración de 0.5 ppm para 200 ml de 
+solución. 
+ 
+A= 10 ml 
+V= 100 ml 
+100 ppm 
+10 ppm 
+5 ppm 
+2 ppm 
+1 ppm 
+A= 20 ml 
+V= 200 ml (*) 
+A= 40 ml 
+V= 200 ml (*) 
+A= 10 ml 
+V= 200 ml (*) 
+A= 20 ml 
+V= 200 ml (*) 
+10 ppm 
+A= 10 ml 
+V= 100 ml 
+1000 ppm 
+0,5 ppm 
+A= 10 ml 
+V= 200 ml (*) 
+
+
+===== PÁGINA 184 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+184 
+ 
+ 
+ 
+Na (análisis de suelos) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Leyenda: 
+ 
+A    = alícuota 
+V    = volumen final de la solución 
+(*) = los estándares deben prepararse en medio de Acetato de Amonio 1N 
+ 
+ 
+ 
+C1*V1=C2*V2 
+ 
+ V1     0.1 ppm * 200 ml      ml 
+ 
+   
+    10 ppm 
+ 
+Entonces decimos que se necesitaran 2 ml de la concentración de 10 
+ppm, para obtener una concentración de 0.1 ppm para 200 ml de 
+solución. 
+ 
+ 
+A= 10 ml 
+V= 100 ml 
+100 ppm 
+5 ppm 
+1 ppm 
+0.8 ppm 
+A= 20 ml 
+V= 200 ml (*) 
+A= 16 ml 
+V= 200 ml (*) 
+A= 10 ml 
+V= 200 ml (*) 
+A= 8 ml 
+V= 200 ml (*) 
+10 ppm 
+A= 10 ml 
+V= 100 ml 
+1000 ppm 
+0.4 ppm 
+0.2 ppm 
+0.1 ppm 
+A= 4 ml 
+V= 200 ml (*) 
+A= 2 ml 
+V= 200 ml (*) 
+
+
+===== PÁGINA 185 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+185 
+ 
+ 
+ 
+Fe (análisis de suelos) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Leyenda: 
+ 
+A    = alícuota 
+V    = volumen final de la solución 
+(*) = todos los volúmenes deben ser completados con la solución de Olsen modificado 
+ 
+ 
+ 
+C1*V1=C2*V2 
+ 
+ V1     1 ppm * 100 ml      ml 
+ 
+   
+    100 ppm 
+ 
+Entonces decimos que se necesitaran 1 ml de la concentración de 100 
+ppm, para obtener una concentración de 1 ppm para 100 ml de 
+solución. 
+ 
+ 
+A= 10 ml 
+V= 100 ml (*) 
+100 ppm 
+20 ppm 
+10 ppm 
+5 ppm 
+2 ppm 
+A= 2 ml 
+V= 100 ml (*) 
+A= 5 ml 
+V= 100 ml (*) 
+A= 10ml 
+V= 100 ml (*) 
+A= 20 ml 
+V= 100 ml (*) 
+1000 ppm 
+50 ppm 
+A= 50 ml 
+V= 100 ml (*) 
+1 ppm 
+A= 1 ml 
+V= 100 ml (*) 
+
+
+===== PÁGINA 186 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+186 
+ 
+ 
+ 
+Cu / Mn (análisis de suelos) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Leyenda: 
+ 
+A    = alícuota 
+V    = volumen final de la solución 
+(*) = todos los volúmenes deben ser completados con la solución de Olsen modificado 
+ 
+ 
+ 
+C1*V1=C2*V2 
+ 
+ V1     0.5  ppm * 100 ml      ml 
+ 
+   
+    10 ppm 
+ 
+Entonces decimos que se necesitaran  5 ml de la concentración de 10 
+ppm, para obtener una concentración de 0.5 ppm para 100 ml de 
+solución. 
+ 
+ 
+A= 10 ml 
+V= 100 ml (*) 
+100 ppm 
+10 ppm 
+5 ppm 
+1 ppm 
+0,5 ppm 
+A= 5 ml 
+V= 100 ml (*) 
+A= 20 ml 
+V= 100 ml (*) 
+A= 5 ml 
+V= 100 ml (*) 
+A= 10 ml 
+V= 100 ml (*) 
+10 ppm 
+A= 10 ml 
+V= 100 ml (*) 
+1000 ppm 
+2 ppm 
+A= 10 ml 
+V= 100 ml (*) 
+3 ppm 
+A= 30 ml 
+V= 100 ml (*) 
+
+
+===== PÁGINA 187 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+187 
+ 
+ 
+ 
+Zn (análisis de suelos) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Leyenda: 
+ 
+A    = alícuota 
+V    = volumen final de la solución 
+(*) = todos los volúmenes deben ser completados con la solución de Olsen modificado 
+ 
+ 
+ 
+C1*V1=C2*V2 
+ 
+ V1     0.1  ppm * 100 ml      ml 
+ 
+   
+    10 ppm 
+ 
+Entonces decimos que se necesitaran 1 ml de la concentración de 10 
+ppm, para obtener una concentración de 0.1 ppm para 100 ml de 
+solución. 
+ 
+ 
+A= 10 ml 
+V= 100 ml 
+100 ppm 
+2 ppm 
+1 ppm 
+0,2 ppm 
+0,1 ppm 
+A= 1 ml 
+V= 100 ml (*) 
+A= 5 ml 
+V= 100 ml (*) 
+A= 10 ml 
+V= 100 ml (*) 
+A= 20 ml 
+V= 100 ml (*) 
+10 ppm 
+A= 10 ml 
+V= 100 ml (*) 
+1000 ppm 
+0,5 ppm 
+A= 2 ml 
+V= 100 ml (*) 
+
+
+===== PÁGINA 188 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+188 
+ 
+ 
+ 
+Na / Cu / Fe / Mn / Zn (micro-elementos en análisis de fertilizantes, 
+tejido vegetal y alimentos) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Leyenda: 
+ 
+A    = alícuota 
+V    = volumen final de la solución 
+(*) = adicionar 1 ml de mezcla digestiva + 30 ml de HCl 0.1 N 
+ 
+ 
+ 
+C1*V1=C2*V2 
+ 
+ V1     1  ppm * 100 ml       ml 
+ 
+   
+    10 ppm 
+ 
+Entonces decimos que se necesitaran 10  ml de la concentración de 10 
+ppm, para obtener una concentración de 1 ppm para 100 ml de 
+solución. 
+ 
+ 
+A= 10 ml 
+V= 100 ml 
+100 ppm 
+20 ppm 
+10 ppm 
+1 ppm 
+0,5 ppm 
+A= 5 ml 
+V= 100 ml (*) 
+A= 20 ml 
+V= 100 ml (*) 
+A= 10ml 
+V= 100 ml (*) 
+A= 20 ml 
+V= 100 ml (*) 
+10 ppm 
+A= 10 ml 
+V= 100 ml 
+1000 ppm 
+2 ppm 
+A= 10 ml 
+V= 100 ml (*) 
+5 ppm 
+A= 5 ml 
+V= 100 ml (*) 
+
+
+===== PÁGINA 189 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+189 
+ 
+ 
+ 
+K / Ca (macro-elementos en análisis de fertilizantes, tejido vegetal 
+y alimentos) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Leyenda: 
+ 
+A    = alícuota 
+V    = volumen final de la solución 
+(*) = adicionar 1 ml de mezcla digestiva + 50 ml de solución de La3O2 al 1% 
+ 
+ 
+ 
+C1*V1=C2*V2 
+ 
+ V1     2  ppm * 100 ml       ml 
+ 
+   
+    10 ppm 
+ 
+Entonces decimos que se necesitaran 20  ml de la concentración de 10 
+ppm, para obtener una concentración de 2 ppm para 100 ml de 
+solución. 
+ 
+ 
+A= 10 ml 
+V= 100 ml 
+100 ppm 
+20 ppm 
+10 ppm 
+1 ppm 
+A= 20 ml 
+V= 100 ml (*) 
+A= 10 ml 
+V= 100 ml (*) 
+A= 20 ml 
+V= 100 ml (*) 
+10 ppm 
+A= 10 ml 
+V= 100 ml 
+1000 ppm 
+2 ppm 
+A= 10 ml 
+V= 100 ml (*) 
+5 ppm 
+A= 5 ml 
+V= 100 ml (*) 
+
+
+===== PÁGINA 190 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+190 
+ 
+ 
+ 
+Mg (macro-elementos en análisis de fertilizantes, tejido vegetal y 
+alimentos) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Leyenda: 
+ 
+A    = alícuota 
+V    = volumen final de la solución 
+(*) = adicionar 1 ml de mezcla digestiva + 50 ml de solución de La3O2 al 1% 
+ 
+ 
+ 
+C1*V1=C2*V2 
+ 
+ V1     5  ppm * 100 ml    50 ml 
+ 
+   
+    10 ppm 
+ 
+Entonces decimos que se necesitaran 50  ml de la concentración de 10 
+ppm, para obtener una concentración de 5 ppm para 100 ml de 
+solución. 
+ 
+A= 10 ml 
+V= 100 ml 
+100 ppm 
+10 ppm 
+1 ppm 
+0,5 ppm 
+A= 5 ml 
+V= 100 ml (*) 
+A= 20 ml 
+V= 100 ml (*) 
+A= 10 ml 
+V= 100 ml (*) 
+10 ppm 
+A= 10 ml 
+V= 100 ml 
+1000 ppm 
+2 ppm 
+A= 10 ml 
+V= 100 ml (*) 
+5 ppm 
+A= 50 ml 
+V= 100 ml (*) 
+
+
+===== PÁGINA 191 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+191 
+ 
+ 
+b. Las escalas a usarcé en la calibración del espectrómetro debe ser las 
+siguientes: 
+Matriz 
+Elemento 
+1ra Escala 
+2da Escala 
+3ra 
+Escala 
+Dilución 
+Suelos (Olsen 
+Modificado) 
+Ca 
+2 - 5 – 10 
+10 - 20 - 50 
+50 - 100 
+10x 
+Mg 
+0,2 - 0,5 – 1 
+1 - 2 - 5 
+5 - 10 
+10x 
+K 
+1 - 2 – 5 
+5 - 10 
+ 
+ 
+Na 
+1 - 2 – 5 
+5 - 10 
+ 
+ 
+Cu 
+0,5 - 1 – 2 
+2 - 5 - 10 
+ 
+ 
+Fe 
+2 - 5 – 10 
+10 - 20 - 50 
+ 
+10x ó 50x 
+Mn 
+0,5 - 1 – 2 
+2 - 5 - 10 
+ 
+ 
+Zn 
+0,1 - 0,2 - 0,5 
+0,5 - 1 -2 
+ 
+ 
+Fertilizantes, 
+tejido vegeta y 
+alimentos 
+(macro-
+elementos) 
+K 
+1 - 2 – 5 
+5 - 10 -20 
+ 
+10x ó 50x 
+Ca 
+1 - 2 – 5 
+5 - 10 -20 
+ 
+10x ó 50x 
+Mg 
+0,5 - 1 – 2 
+2 - 5 - 10 
+ 
+10x 
+Fertilizantes, 
+tejido vegeta y 
+alimentos 
+(micro-elementos) 
+Na 
+0,5 - 1 – 2 
+2 - 5 -10 
+ 
+ 
+Cu 
+0,5 - 1 – 2 
+2 - 5 - 10 
+ 
+ 
+Fe 
+0,5 - 1 – 2 
+2 - 5 - 10 
+ 
+ 
+Mn 
+0,5 - 1 – 2 
+2 - 5 - 10 
+ 
+ 
+Zn 
+0,5 - 1 – 2 
+2 - 5 - 10 
+ 
+ 
+ 
+c. El tiempo de vida de las soluciones preparadas son las siguientes: 
+ 
+Matriz 
+Concentración 
+Tiempo de Vida Útil 
+Olsen Modificado (suelos) 
+<10 ppm 
+3 meses 
+>10 ppm 
+6 meses 
+KCl (suelos) 
+<10 ppm 
+3 meses 
+>10 ppm 
+6 meses 
+Mezcla Digestiva (macro-elementos) 
+<1,0 ppm 
+3 meses 
+>1,0 ppm 
+6 meses 
+Mezcla Digestiva (micro-elementos) 
+<1,0 ppm 
+3 meses 
+>1,0 ppm 
+6 meses 
+ 
+ 
+
+
+===== PÁGINA 192 =====
+UNAS /FRNR /Ing. CSA         
+ 
+ 
+A.F.Q.S 
+ 
+ 
+ 
+192 
+FUENTES DE INFORMACIÓN 
+ 
+ 
+BAZAN, R. 1996. Manual para el Análisis Químico Suelos Aguas Plantas. 
+Universidad Nacional Agraria la Molina, Fundación Perú. Fundación 
+para el Desarrollo Agrario. Lima-Perú 
+ 
+BRICEÑO, A y PACHECO, R. 1984. Métodos Analíticos para el Estudio de 
+Suelos 
+y 
+Plantas. 
+Universidad 
+de 
+Costa 
+Rica. 
+Centro 
+de 
+Investigaciones Agronómicas. San José-Costa Rica. 
+ 
+CAMPOS SEGURA, R. 2012. Manual de Suelos. Guías de Laboratorio y 
+Campo. Universidad de la Salle. Facultad de Ingeniería. Programa de 
+Ingeniería Ambiental y Sanitaria. Bogotá-Colombia. 
+ 
+CANO, TORRES, VARGAS, MORENO, CRUZADO, HUAMANI y CASTILLA. 
+1984. Análisis de Suelos, Tejido Vegetal, Aguas y Fertilizantes. Centro 
+de Investigación y Promoción Agropecuaria. Lima-Perú. 
+ 
+CHAVEZ MATIAS, J. 2012. Guía de Practicas de Agrotecnia. Universidad 
+Nacional Agraria de la Selva. Facultad de Agronomía. Departamento 
+Académico de Ciencias Agrarias. Tingo María-Perú. 
+ 
+DIARIO EL PERUANO, 2010. Reglamento para la Ejecución de Levantamiento 
+de Suelos. Decreto Supremo N° 013-2010-AG. Métodos de Análisis 
+de Suelos en el Laboratorio. Lima-Perú. 
+ 
+INSTITUTO DE CALIDAD DEL SUELO, 2000. Guía Para la Evaluación de la 
+Calidad del Suelo. USDA. Departamento de Agricultura. Washington-
+EEUU. 
+ 
+MANSILLA MINAYA, L. 2012. Guía de Practicas de Edafología. Universidad 
+Nacional Agraria de la Selva. Facultad de Agronomía. Departamento 
+Académico de Ciencias Agrarias. Tingo María-Perú. 
+ 
+MEYER, O y SYLVIA, S. 2009. Documento de Calidad para Métodos de 
+Laboratorio. Instituto de Cultivos Tropicales. Estación Experimental 
+Juan Bernito. Tarapoto-Perú. 
+ 
+PRIMO, E. y CARRASCO, J. 1981.  Química Agrícola. Madrid-España. 
+ 
+VASQUEZ, A; VASQUEZ, I y VILCHEZ, G. Principios Básicos del Riego, 
+Universidad Nacional Agraria la Molina, Facultad de Ingeniería 
+Agrícola. Lima-Perú. 
+ 
+VILLON BEJAR, M. 2005. Drenaje. Instituto Tecnológico de Costa Rica. 
+Escuela de Ingeniería Agrícola. Cartago-Costa Rica. 
+ 
+ZAPATA, R. 2003. La Química de la Acidez del Suelo. Universidad Nacional de 
+Colombia. Bogotá-Colombia. 
+ 

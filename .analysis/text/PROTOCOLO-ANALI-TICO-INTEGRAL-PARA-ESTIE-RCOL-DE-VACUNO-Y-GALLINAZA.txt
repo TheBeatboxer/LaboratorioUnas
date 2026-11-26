@@ -1,0 +1,499 @@
+
+
+===== PÁGINA 1 =====
+PROTOCOLO ANALÍTICO INTEGRAL PARA ESTIÉRCOL DE VACUNO Y GALLINAZA 
+Laboratorio de Análisis de Suelos, Agua y Ecotoxicología 
+ 
+Matriz: Estiércol vacuno y gallinaza seca o semiseca 
+Objetivo: Determinar humedad, cenizas, pH, CE, N, P, K, Ca, Mg, Na, Cu, Fe, Zn y Mn para 
+evaluación agronómica y caracterización de abonos orgánicos. 
+ 
+1. RECEPCIÓN Y PREPARACIÓN DE LA MUESTRA 
+Recepción 
+Registrar: 
+• 
+Código de muestra 
+• 
+Procedencia 
+• 
+Tipo de estiércol 
+• 
+Fecha de muestreo 
+• 
+Fecha de ingreso 
+Homogeneización 
+Eliminar: 
+• 
+Piedras 
+• 
+Ramas 
+• 
+Plásticos 
+• 
+Material extraño 
+Mezclar completamente. 
+Secado 
+Secar en estufa: 
+60 −65∘𝐶 
+ 
+hasta peso constante. 
+Molienda 
+Moler en molino de cuchillas. 
+Tamizar a: 
+< 2.0  𝑚𝑚 
+ 
+Conservar en frasco hermético. 
+ 
+
+
+===== PÁGINA 2 =====
+2. DETERMINACIÓN DE HUMEDAD 
+Principio 
+Pérdida de peso por secado a 105°C. 
+Materiales 
+• 
+Cápsulas de porcelana 
+• 
+Estufa 
+• 
+Desecador 
+Procedimiento 
+Pesar cápsula vacía: 
+𝑃0 
+ 
+Agregar aproximadamente: 
+5𝑔 
+ 
+de muestra. 
+Pesar: 
+𝑃1 
+ 
+Secar en estufa: 
+105∘𝐶 
+ 
+durante 24 horas. 
+Enfriar en desecador. 
+Pesar: 
+𝑃2 
+ 
+Cálculo 
+%𝐻𝑢𝑚𝑒𝑑𝑎𝑑= 𝑃1 −𝑃2
+𝑃1 −𝑃0
+× 100 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 3 =====
+3. DETERMINACIÓN DE CENIZAS 
+Principio 
+Combustión completa de la materia orgánica en mufla. 
+Equipos 
+• 
+Mufla 
+• 
+Crisoles de porcelana 
+Procedimiento 
+Pesar: 
+2.0𝑔 
+ 
+de muestra seca. 
+Incinerar gradualmente. 
+Mantener en mufla: 
+550∘𝐶 
+ 
+durante 4 horas. 
+Enfriar en desecador. 
+Pesar. 
+ 
+Cálculo 
+%𝐶𝑒𝑛𝑖𝑧𝑎= 𝑃𝑒𝑠𝑜  𝑐𝑒𝑛𝑖𝑧𝑎
+𝑃𝑒𝑠𝑜  𝑚𝑢𝑒𝑠𝑡𝑟𝑎× 100 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 4 =====
+4. DETERMINACIÓN DE pH 
+Relación 
+1: 10 
+ 
+Procedimiento 
+Pesar: 
+10𝑔 
+ 
+de muestra. 
+Agregar: 
+100𝑚𝐿 
+ 
+de agua destilada. 
+Agitar: 
+30 minutos. 
+Reposar: 
+1 hora. 
+Leer directamente con potenciómetro calibrado. 
+ 
+5. DETERMINACIÓN DE CONDUCTIVIDAD ELÉCTRICA (CE) 
+Utilizar el mismo extracto empleado para pH. 
+Medir mediante conductímetro. 
+Expresar: 
+𝑑𝑆/𝑚 
+ 
+a: 
+25∘𝐶 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 5 =====
+6. DETERMINACIÓN DE NITRÓGENO TOTAL 
+Método Kjeldahl 
+Reactivos 
+• 
+H₂SO₄ concentrado 
+• 
+Catalizador K₂SO₄ + CuSO₄ 
+• 
+NaOH 50% 
+• 
+H₃BO₃ 4% 
+• 
+HCl 0.1 N 
+Digestión 
+Pesar:0.5𝑔 
+Agregar:10𝑚𝐿𝐻2𝑆𝑂4 
+y:5𝑔de mezcla catalítica. 
+Digerir hasta obtener líquido verde transparente. 
+Temperatura:380 −420∘𝐶 
+ 
+Destilación 
+Agregar:50𝑚𝐿  𝑁𝑎𝑂𝐻  50% 
+Destilar. 
+Recoger en:25𝑚𝐿 de ácido bórico. 
+ 
+Titulación 
+Titular con: 
+𝐻𝐶𝑙  0.1𝑁 
+ 
+Cálculo 
+%𝑁=
+(𝑉𝑚−𝑉𝑏) × 𝑁× 14 × 100
+𝑃𝑒𝑠𝑜× 1000
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 6 =====
+7. DETERMINACIÓN DE P, K, Ca, Mg, Na, Cu, Fe, Zn y Mn 
+DIGESTIÓN HÚMEDA 
+Método Nítrico-Perclórico 
+Este extracto servirá para todos los elementos. 
+Reactivos 
+• 
+HNO₃ concentrado 
+• 
+HClO₄ concentrado 
+Procedimiento 
+Pesar: 
+0.5000𝑔 
+ 
+de muestra molida. 
+Agregar: 
+10𝑚𝐿 
+ 
+de HNO₃. 
+Dejar reposar toda la noche. 
+Calentar suavemente. 
+Agregar: 
+4𝑚𝐿 
+ 
+de HClO₄. 
+Continuar digestión hasta obtener solución transparente. 
+Temperatura máxima: 
+210∘𝐶 
+ 
+No llevar a sequedad. 
+Transferir a matraz: 
+100𝑚𝐿 
+ 
+Aforar con agua desionizada. 
+Filtrar. 
+Ésta será la: 
+Solución madre 
+
+
+===== PÁGINA 7 =====
+8. DETERMINACIÓN DE FÓSFORO (P) 
+Método colorimétrico Molibdovanadato 
+Reactivo vanadomolibdato 
+Preparar según método AOAC. 
+Procedimiento 
+Tomar: 
+5𝑚𝐿 
+ 
+de digesto. 
+Agregar: 
+20𝑚𝐿 
+ 
+de reactivo molibdovanadato. 
+Aforar a: 
+50𝑚𝐿 
+ 
+Esperar: 
+10 minutos. 
+Lectura 
+Longitud de onda: 
+420  𝑛𝑚 
+ 
+Curva estándar 
+0 – 50 mg/L de P. 
+Expresión 
+%𝑃 
+ 
+y 
+%𝑃2𝑂5 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 8 =====
+9. DETERMINACIÓN DE POTASIO (K) 
+Absorción Atómica 
+Longitud de onda 
+766.5  𝑛𝑚 
+ 
+Rango de estándares 
+0 −20  𝑚𝑔/𝐿 
+ 
+Dilución 
+Generalmente: 
+1: 50 
+ 
+o 
+1: 100 
+ 
+del digesto. 
+10. DETERMINACIÓN DE SODIO (Na) 
+Absorción Atómica 
+Longitud de onda 
+589.0  𝑛𝑚 
+ 
+Estándares 
+0 −10  𝑚𝑔/𝐿 
+ 
+11. DETERMINACIÓN DE CALCIO (Ca) 
+Absorción Atómica 
+Longitud de onda 
+422.7  𝑛𝑚 
+ 
+Supresor de interferencias 
+Agregar lantano al 1%. 
+Estándares 
+0 −20  𝑚𝑔/𝐿 
+ 
+ 
+
+
+===== PÁGINA 9 =====
+12. DETERMINACIÓN DE MAGNESIO (Mg) 
+Absorción Atómica 
+Longitud de onda 
+285.2  𝑛𝑚 
+ 
+Agregar lantano 1%. 
+Estándares 
+0 −5  𝑚𝑔/𝐿 
+ 
+13. DETERMINACIÓN DE COBRE (Cu) 
+Absorción Atómica 
+Longitud de onda: 
+324.8  𝑛𝑚 
+ 
+Estándares: 
+0.1 −5  𝑚𝑔/𝐿 
+ 
+14. DETERMINACIÓN DE HIERRO (Fe) 
+Absorción Atómica 
+Longitud de onda: 
+248.3  𝑛𝑚 
+ 
+Estándares: 
+0.5 −10  𝑚𝑔/𝐿 
+ 
+15. DETERMINACIÓN DE ZINC (Zn) 
+Absorción Atómica 
+Longitud de onda: 
+213.9  𝑛𝑚 
+ 
+Estándares: 
+0.1 −5  𝑚𝑔/𝐿 
+ 
+ 
+ 
+
+
+===== PÁGINA 10 =====
+16. DETERMINACIÓN DE MANGANESO (Mn) 
+Absorción Atómica 
+Longitud de onda: 
+279.5  𝑛𝑚 
+ 
+Estándares: 
+0.1 −5  𝑚𝑔/𝐿 
+ 
+17. CONDICIONES GENERALES DEL EQUIPO AAS 
+Tipo de llama 
+Aire-Acetileno 
+Relación recomendada: 
+• 
+Aire: 10 L/min 
+• 
+Acetileno: 2.0 L/min 
+Corrección de fondo 
+Activada 
+Linealidad mínima 
+𝑅2 ≥0.995 
+ 
+18. CÁLCULO GENERAL PARA AAS 
+Si el equipo reporta: 
+𝐶= 𝑚𝑔/𝐿 
+ 
+entonces: 
+%𝐸𝑙𝑒𝑚𝑒𝑛𝑡𝑜= 𝐶× 𝑉× 𝐹𝐷
+10000 × 𝑃 
+ 
+Donde: 
+• 
+C = concentración obtenida (mg/L) 
+• 
+V = volumen final digesto (mL) 
+• 
+FD = factor de dilución 
+• 
+P = peso de muestra (g) 
+ 
+ 
+
+
+===== PÁGINA 11 =====
+19. CONTROL DE CALIDAD 
+Por lote analítico 
+Realizar: 
+• 
+1 blanco analítico 
+• 
+1 duplicado cada 20 muestras 
+• 
+1 muestra fortificada 
+• 
+1 material de referencia certificado 
+Recuperación aceptable 
+90 −110% 
+ 
+Diferencia relativa duplicados 
+< 10% 
+ 
+20. REPORTE DE RESULTADOS 
+Macronutrientes 
+Parámetro Unidad 
+N 
+% 
+P 
+% 
+P₂O₅ 
+% 
+K 
+% 
+K₂O 
+% 
+Ca 
+% 
+Mg 
+% 
+Na 
+% 
+ 
+Micronutrientes 
+Parámetro Unidad 
+Cu 
+mg/kg 
+Fe 
+mg/kg 
+Zn 
+mg/kg 
+Mn 
+mg/kg 
+ 
+ 
+
+
+===== PÁGINA 12 =====
+Otros parámetros 
+Parámetro Unidad 
+Humedad 
+% 
+Ceniza 
+% 
+pH 
+---- 
+CE 
+dS/m 
+ 
+VALORES REFERENCIALES FRECUENTES 
+Parámetro Estiércol Vacuno Gallinaza 
+N (%) 
+1.5-3.0 
+2.0-5.0 
+P₂O₅ (%) 
+0.5-2.0 
+1.5-4.0 
+K₂O (%) 
+1.0-3.0 
+1.5-3.5 
+Ca (%) 
+0.5-2.5 
+2.0-10.0 
+Mg (%) 
+0.2-1.0 
+0.3-1.5 
+pH 
+7.0-8.5 
+7.5-9.0 
+CE (dS/m) 
+3-12 
+8-25 
+ 
+Este protocolo integra metodologías AOAC (Association of Official Analytical Chemists), 
+APHA, TMECC (Test Methods for the Examination of Composting and Compost) y 
+procedimientos rutinarios utilizados en laboratorios de fertilidad de suelos, fertilizantes orgánicos 
+y enmiendas orgánicas. 
+ 

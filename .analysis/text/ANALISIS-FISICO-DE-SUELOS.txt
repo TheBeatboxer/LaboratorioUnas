@@ -1,0 +1,155 @@
+
+
+===== PÁGINA 1 =====
+ANÁLISIS FÍSICO DE SUELOS 
+ 
+Densidad Aparente (Da) 
+ 
+ 
+ 
+ 
+PRECIO POR MUESTRA: 30 soles 
+ 
+Método técnico: Método del Cilindro (Cilindro de volumen conocido). 
+¿Qué evalúa? Determina la masa de suelo seco por unidad de volumen, incluyendo el espacio poroso. 
+Unidad: g/cm³ 
+Importancia para el usuario: 
+• 
+Permite evaluar la compactación del suelo. 
+• 
+Determina la facilidad de crecimiento de las raíces. 
+• 
+Influye en la infiltración y almacenamiento de agua. 
+• 
+Ayuda a definir prácticas de manejo y conservación del suelo. 
+ 
+ 
+Densidad Real (Dr)  
+ 
+ 
+ 
+ 
+PRECIO POR MUESTRA: 30 soles 
+ 
+Método técnico: Método del Picnómetro. 
+¿Qué evalúa? Determina la densidad de las partículas sólidas del suelo, excluyendo los espacios 
+porosos. 
+Unidad: g/cm³ 
+Importancia para el usuario: 
+• 
+Permite calcular la porosidad total. 
+• 
+Caracteriza la composición mineralógica del suelo. 
+• 
+Complementa los estudios físicos del suelo. 
+• 
+Apoya la interpretación de retención y movimiento del agua. 
+ 
+ 
+Porosidad Total 
+ 
+ 
+ 
+ 
+ 
+PRECIO POR MUESTRA: 30 soles 
+Método técnico: Cálculo a partir de la Densidad Aparente y Densidad Real. 
+Fórmula: 
+Porosidad (%) = [1 - (Da/Dr)] × 100 
+¿Qué evalúa? Determina el porcentaje de espacio ocupado por poros en el suelo. 
+Unidad: % 
+Importancia para el usuario: 
+• 
+Indica la capacidad de aireación del suelo. 
+• 
+Evalúa el movimiento de agua y oxígeno. 
+• 
+Influye en el crecimiento radicular. 
+• 
+Permite identificar problemas de compactación. 
+ 
+ 
+Capacidad de Campo (CC) 
+ 
+ 
+ 
+PRECIO POR MUESTRA: 30 soles 
+ 
+Método técnico: Método de saturación y drenaje libre en columna o cilindro de suelo. 
+¿Qué evalúa? Determina la máxima cantidad de agua que el suelo puede retener después de eliminar 
+el exceso de agua por gravedad. 
+Unidad: % 
+• 
+Importancia para el usuario: 
+• 
+Permite conocer la capacidad de almacenamiento de agua del suelo. 
+• 
+Ayuda a programar riegos más eficientes. 
+• 
+Determina la disponibilidad hídrica para los cultivos. 
+• 
+Contribuye al manejo sostenible del recurso agua. 
+ 
+
+
+===== PÁGINA 2 =====
+Punto de Marchitez Permanente (PMP)  
+PRECIO POR MUESTRA: 30 soles 
+ 
+Método técnico: Estimación mediante ecuaciones de pedotransferencia a partir del porcentaje de 
+arcilla, materia orgánica y densidad aparente. 
+¿Qué evalúa? Determina el contenido de humedad por debajo del cual la planta no puede extraer agua 
+suficiente para mantener su crecimiento normal. 
+Unidad: % 
+Importancia para el usuario: 
+• 
+Permite estimar el límite inferior de agua aprovechable. 
+• 
+Ayuda a calcular la frecuencia de riego. 
+• 
+Contribuye a mejorar la eficiencia del uso del agua. 
+• 
+Facilita estudios de balance hídrico en cultivos. 
+ 
+ 
+Agua Disponible (AD) 
+ 
+ 
+ 
+PRECIO POR MUESTRA: 30 soles 
+ 
+Método técnico: Cálculo a partir de Capacidad de Campo y Punto de Marchitez Permanente. 
+Fórmula: Agua Disponible (%) = Capacidad de Campo - Punto de Marchitez Permanente 
+¿Qué evalúa? Determina la cantidad de agua que realmente puede ser utilizada por las plantas. 
+Unidad: % 
+Importancia para el usuario: 
+• 
+Permite optimizar programas de riego. 
+• 
+Reduce pérdidas de agua y energía. 
+• 
+Mejora la productividad de los cultivos. 
+• 
+Ayuda a seleccionar especies adaptadas a las condiciones del suelo. 
+ 
+ 
+Humedad Gravimétrica 
+ 
+ 
+ 
+PRECIO POR MUESTRA: 20 soles 
+ 
+Método técnico: Método Gravimétrico (secado en estufa a 105°C). 
+¿Qué evalúa? Determina el contenido de agua presente en una muestra de suelo al momento del 
+muestreo. 
+Unidad: % 
+Importancia para el usuario: 
+• 
+Permite conocer el estado hídrico actual del suelo. 
+• 
+Ayuda a programar el riego. 
+• 
+Facilita estudios de almacenamiento de agua. 
+• 
+Complementa la caracterización física del suelo. 
+ 

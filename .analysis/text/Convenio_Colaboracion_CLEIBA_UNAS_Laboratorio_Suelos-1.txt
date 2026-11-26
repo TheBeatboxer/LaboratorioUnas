@@ -1,0 +1,35 @@
+[Normal] CONVENIO DE COLABORACIÓN CIENTÍFICA INTERINSTITUCIONAL DE ÁMBITO NACIONAL
+[Normal] ENTRE: El Centro Latinoamericano de Enseñanza e Investigación en Bacteriología (CLEIBA), a través de su grupo de investigación BIOLIFS (Biotechnology and Omics in Lifes Sciences), con sede en la Facultad de Farmacia y Bioquímica de la Universidad Nacional Mayor de San Marcos (UNMSM), Lima, Perú.
+[Normal] Y: El Centro de Investigación en Biodiversidad para la Salud (BIOCENTRO) en la Amazonía Peruana y el Laboratorio de Análisis de Suelos, Agua y Ecotoxicología de la Universidad Nacional Agraria de la Selva (UNAS), con sede en Tingo María, provincia de Leoncio Prado, región Huánuco, Perú.
+[Normal] I. Antecedentes y marco legal
+[Normal] El presente convenio se establece en el marco del proyecto “ADQUISICIÓN DE UN SISTEMA UPLC ACOPLADO A UN ESPECTRÓMETRO DE MASAS DE ALTA RESOLUCIÓN (QTOF) PARA EL FORTALECIMIENTO DE LA LÍNEA DE INVESTIGACIÓN EN FOODOMICS: ROL Y FUNCIÓN DE LOS COMPUESTOS BIOACTIVOS MICROBIANOS Y VEGETALES PROCEDENTES DE PRODUCTOS NATIVOS DEL PERÚ, SOBRE LA MICROBIOTA INTESTINAL”, cuyo Contrato Nro. PE501085468-2023 Prociencia-BM, el cual:
+[List Paragraph] Fue adjudicado mediante la Resolución Directoral Ejecutiva N.° 062-2023-PROCIENCIA-DE.
+[List Paragraph] Se rige por el Contrato N.° PE501085468-2023-PROCIENCIA-BM (convenio con el Banco Mundial).
+[List Paragraph] Se encuentra oficialmente reconocido por la Resolución Rectoral N.° 000311-2024-R/UNMSM, habiendo iniciado actividades el 23 de diciembre de 2023 y continuando actualmente en ejecución.
+[Normal] Ambas instituciones son entidades públicas peruanas de educación superior universitaria con fines de investigación científica, y reconocen el interés común de articular sus capacidades analíticas y de campo para el estudio integral de los recursos bioactivos de origen nativo y de su relación con el suelo amazónico de selva alta.
+[Normal] II. Objeto de la colaboración
+[Normal] Establecer mecanismos de cooperación científica, técnica y académica entre BIOLIFS-CLEIBA (UNMSM) y la Universidad Nacional Agraria de la Selva, a través del BIOCENTRO y del Laboratorio de Análisis de Suelos, Agua y Ecotoxicología, para desarrollar investigaciones conjuntas, actividades de capacitación especializada, caracterización analítica avanzada y producción científica relacionada con compuestos bioactivos, metabolómica, microbiota y calidad de suelos asociados a recursos biológicos nativos del Perú
+[Normal] III. Áreas clave de trabajo conjunto
+[List Paragraph] Caracterización edáfica y ambiental: intercambio de protocolos para la caracterización fisicoquímica y microbiológica de suelos (pH, materia orgánica, capacidad de intercambio catiónico, nutrientes y comunidades microbianas) asociados al cultivo y la procedencia de las especies vegetales de estudio.
+[List Paragraph] Producción científica: generación de publicaciones de alto impacto (Q1/Q2) derivadas del análisis de datos obtenidos con el sistema UHPLC-HRMS-QTOF y su correlación con variables edáficas, con autoría compartida entre investigadores de BIOLIFS-CLEIBA y de la UNAS.
+[List Paragraph] Asesoría técnica especializada y metabolómica: optimización de protocolos del sistema QTOF para la identificación de metabolitos secundarios y perfiles foodómicos complejos, integrando la huella metabólica de las muestras con su contexto edáfico de origen.
+[List Paragraph] Capacitación e intercambio técnico: colaboración técnica remota o presencial en la interpretación de espectros de masas de alta resolución, el muestreo de suelos y la caracterización de biocompuestos, incluyendo el intercambio de estudiantes de pre y posgrado en el marco de tesis y proyectos conjuntos.
+[Normal] IV. Compromisos institucionales
+[List Paragraph] BIOLIFS-CLEIBA (UNMSM): brindará acceso a los datos y a las capacidades analíticas del sistema UHPLC-HRMS-QTOF financiado por PROCIENCIA-BANCO MUNDIAL, así como soporte experto en metabolómica, proteómica y procesamiento de datos moleculares, para el logro de los objetivos del proyecto conjunto.
+[List Paragraph] Centro de Investigación en Biodiversidad para la Salud (BIOCENTRO) en la Amazonía Peruana y el Laboratorio de Análisis de Suelos, Agua y Ecotoxicología de la Universidad Nacional Agraria de la Selva (UNAS): brindará soporte experto en la caracterización edafológica, el muestreo y la conservación de suelos y muestras vegetales en su ámbito de selva alta, así como acceso a sus instalaciones y al conocimiento agronómico necesario para contextualizar el origen de los biocompuestos de estudio.
+[Normal] V. Disposiciones generales
+[List Paragraph] El presente convenio no implica la transferencia de recursos económicos entre las partes; cada institución asumirá los costos derivados de sus propios compromisos, salvo convenio específico posterior formalizado por escrito.
+[List Paragraph] La titularidad de los resultados, desarrollos tecnológicos, bases de datos, publicaciones científicas y demás productos derivados de las actividades conjuntas será definida de acuerdo con la participación efectiva de cada institución y conforme a la normativa vigente sobre propiedad intelectual aplicable a las universidades participantes..
+[List Paragraph] El convenio tendrá una vigencia de tres (3) años, contados a partir de la fecha de su suscripción, y será renovable por convenio expreso de las partes mediante adenda.
+[List Paragraph] Cualquier controversia será resuelta de mutuo acuerdo, en el marco de la buena fe y la cooperación institucional que inspiran el presente convenio.
+[Normal] VI. Confidencialidad
+[Normal] Las partes se comprometen a mantener la confidencialidad de la información técnica, científica y documental intercambiada durante la ejecución del presente convenio, salvo aquella que sea de dominio público o cuya divulgación sea requerida por disposición legal expresa. 
+[Normal] VII. Resolución anticipada 
+[Normal] Cualquiera de las partes podrá dar por concluido el presente convenio mediante comunicación escrita dirigida a la otra parte con una anticipación mínima de treinta (30) días calendario, sin perjuicio de culminar las actividades que se encuentren en ejecución. 
+[Normal] FIRMAS DE CONFORMIDAD
+[Normal] Fecha: ____ / ____ / 2026
+
+===== TABLA 1 =====
+Por GI BIOLIFS – CLEIBA (UNMSM) | Por la Universidad Nacional Agraria de la Selva – UNAS
+Prof. Arilmi Rosa Gorriti Gutiérrez Directora del Instituto CLEIBA | Ing. Darlym Reategui Diaz Coordinador Centro de Investigación en Biodiversidad para la Salud (BIOCENTRO) en la Amazonía Peruana - UNAS
+Prof. Celia Bertha Vargas de la Cruz Responsable del Laboratorio del CLEIBA Coordinadora de GI BIOLIFS | MSc. Jimmy Alcides Ocaña Reyes Jefe del Laboratorio de Análisis de Suelos, Agua y Ecotoxicología - UNAS
